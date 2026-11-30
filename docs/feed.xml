@@ -1,50 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 29 Nov 2026 00:44:53 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月15日のニュースブリーフィング</title><description>11月15日 ニュースブリーフィング
-
-■ 世界情勢
-1. 同床異夢の首脳外交始動（下野新聞社）
-   https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZNDhud3V0TmdLdXRSZlVhTElULUZ5OU11QlZmNlp1VzctX29RS0lCbnlhYjBtcHY3VGUwanpITzNPbFJWTGsxUDdRNlJCdE1nbkJZS0I5SnFVMkk?oc=5
-2. 安全保障広報に関する政府説明と批判 - 政府の「漫才安保広報」に反発 SNSで批判拡大、「軍拡プロパガンダ」「不安あおる」（西日本新聞me）
-   https://news.google.com/rss/articles/CBMiV0FVX3lxTE16ejJqLVdtQWdTNnZOX24xTkQzWGNQWkxsc1c4MUtpZktIZDhhbDZqYkltY1FXVk5ZQkFWTEthZm5VTDVpbUVTblBmcF8zZnFEdmVSbklXUQ?oc=5
-3. 戦前日本を戦争に向けさせ破滅に導いた｢希望的観測の外交｣､ウクライナ戦争で繰り返される歴史の危険な構図（東洋経済オンライン）
-   https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5cHEzZDdaQ1lNaTJTYTV0YVN0NDdoZjhaTFdrT1hvMkNJRVJnUkRFZWsxWldGSk1iVWpUOHVZUlBUNmVGbjJ2akRPSWJtZWItOHkyX2hlZWVXWVdsNFZ3?oc=5
-
-■ 学校教育
-1. 高知初の“私立”義務教育学校、2028年度の開校を目指す「イエナプラン教育校」 どんな学校に？【やまもも小中学校】（au Webポータル）
-   https://news.google.com/rss/articles/CBMibkFVX3lxTE84VnEwMlpyeUN2TEpuV1dTTUhPcjQyQWczVFo1MHU3RUdqenBXMkFDU1NfZ0Zsdm9JMU5iWFE0ZlJocHMxeS10TUc0MEIxcTl6REUyX2JOUHBfZkMtWkFCVV9mQmN6NWpoYXdhVUln?oc=5
-2. 県高校生即興型英語討論 藤島Ｂ制す | 学校・教育（福井新聞社）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NbnZUeDJxREFHVDI5OU1vZF9wRXdmUnI3WC0wZnkzX2hvZ3N1T3ZxREZNWGVtbmI2cURuZXVDckt5di1zWUZtNWVYbmFnQ0R6X0lhWWFqcmxmRU4tU2c?oc=5
-3. まちづくり提案に磨き ＳＮＳ映えスイーツ、外国人向け生活マナー講習… あわら・金津中生 地域の社会人が助言（福井新聞社）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTFBubzV5LVVKWUV4c196SDV2UldNMjFOZ05XSDJ2XzV2SDFMQ3lTTzBnR0xTVFNuRjVxTGFQbTFkVVN1MjRDUkRJVUstenRKeDRtOTNSdjFfZmZxZ185OGc?oc=5
-
-■ 倉庫・工場・物流
-1. リフトテーブル市場2035年予測：倉庫自動化と安全規制が拡大を後押し（IndexBox）
-   https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUXZlVWNORUgtdkJwNXlvVDZEbS1UXzVKWUowYmRMV1QweVJpRVp1eGFpNnVWekVtQ0taZllRcEt5b3FwT1BDTmlsaHBQWWI4eThYMlFSTjd4MEZ2RllQSF9FNjlrVTJyTDVOLW9FUEJadGU5MFJVTHZqMUlqMnRBU2ZrYTJGQkhvd0xkS1VOSHJHOVllSmFEWUxtcnc2XzFjb0I4NmI5NXZEUng3ME5fMlZrRW9YbEZaalI5aXJudEpfYWhWRVViQ2N3aDU1YnNscVE?oc=5
-2. 韓国SKハイニックス、龍仁の新工場を2027年2月に稼働へ…3拠点で正社員募集（AFPBB News）
-   https://news.google.com/rss/articles/CBMickFVX3lxTE5VX2ozYm5YZG9CdlVMdWItN2hQTkl0ZTdBdFNaSG9XMEtfZVpfRDd5TF9ic2RKcTNuTk1Jbmw2ZzZYSkQ4MW56eGNORDR3el9DdjNmdjBhUjR2UVRzZVk3eXVNTEo2YmJ5TTVQLWtzTG9JUdIBVEFVX3lxTE5jd2tQYXZzak1jS1lGaGFqbmlwVE9YTTNEZlhUcFNCRUpiSXpWQjlRX1Vwd1lwQlJ5aTV1Sm5WcjRjQWZZMkR6dmM5eU1NV2dHaEZ3Rw?oc=5
-3. 韓国SKハイニックス、龍仁の新工場を2027年2月に稼働へ…3拠点で正社員募集（KOREA WAVE）（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTFBRZDRkVk9jV2VQUWRhMWxPMkFXRkRxWmI5YXZBMUtHQzlMbjlsQnBfM2N6U3dIS3ZjWS1XUUx2bUtXYzA3S3d5WkllSEctVGxtNldweXpVS2tFQk8zd0JBRy1nZk1lZUlyNHFOZW1sSy1IS0NGYUZ2eUsxWGY5ZFU?oc=5
-
-■ WMS・WES・WCS・RFID
-1. 物流DXは「導入」から「内製」へ。創業97年のヤハタ、AGV×WMSで入出庫生産性150％を実現（山陽新聞）
-   https://news.google.com/rss/articles/CBMib0FVX3lxTE1maks5N010WmZHWUgtZ1B6QU9NMEI0UGZfSWM4aWg0cmRZRTBzYVo4TXpUMXlIM2RaTXNHNndqZXhrakpMcVhMR044bDhQd2FJY0ZtZFF6b0w5Zjk3WW1Sa2FGM24wQ05DOVNrUzFtUQ?oc=5
-
-■ 日本の社会
-1. ラグビー日本代表、イングランドに大敗…ジョーンズＨＣ「きつい教訓になった」（au Webポータル）
-   https://news.google.com/rss/articles/CBMibkFVX3lxTE1yVnJ4azBXckxFZ2ZoZHd3NExsMkd6eDBUOHRtTTlXN3NrZ2d0UUt1TVJ2aDczdkNpdHhPQmhWN1JtSWlueFV0Z0tjbzREaTJlLU1rT3ZOODIzXzBtbG4xVTh3MFZ0VGFUbEFFcDh3?oc=5
-2. レアルが望まぬ結末か、バルセロナのネグレイラ事件新局面…審判買収証拠なし・説明裏付け証言も（조선일보）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTE9PUWMxRTUxbllscmc4Yk5zM3RZeGJ4VkRDanl5dVlhcVhsSmFtb0U1dDB0ZHFpWkIwRGpOcFMtMTUtcUJnZWYzXzYtcm5KTS03UDUxN0U0ZWZuRFdWeFdGNmp5aDJ0b1dpWkhCYU9CS21YSm1XUGpKSTZXQmJEMDg?oc=5
-3. 目を覚ますと複数の男が… 82歳女性が暴行受け重傷 愛知・小牧市の住宅で強盗致傷事件（2026年11月14日掲載）（日テレNEWS NNN）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTE42WEoxNmxPZ1ZRSU1WTkZ2dHpmYnFfQUVwTlBVcnhKSE8xT2thMklRWEJGZDdTb1RxODI1TDBqMWMwRlgyckRuZms0OGJFV0dVOWFNcGVXWXhPczkwaEJnTVFwQkt6M3planVhMUlOYVhPN2ZucGtlRDNXREVmUjA?oc=5
-
-■ 政治
-1. 13人出馬の福岡市長選、投票始まる 異例の選挙戦、再選挙可能性も [福岡県]（朝日新聞）
-   https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGUxeXJRR0dzYUh2OFdSZEF5UHA1bnkta3ZNOFlKWlAxNjNDb1BlTEhQWXhnSFlxa091N0N5VS1Jc2V3MU80QTZxcjhoVi1kbE9jZ2NFLXJuV1NaWVY0Tm5zZThnRktqcG8tYS0wMzVOMlY4OGxqcGtIRUs2V3pBUlhuSzRVMVU0dTkwTVpVN1NyUQ?oc=5
-2. 議会は「政治＝空間」 『国会議事堂』佐藤信著 評・井上寿一（学習院大教授）（産経ニュース）
-   https://news.google.com/rss/articles/CBMidkFVX3lxTE10NW9JYjRXSDRqNUg5Vks5cHBvanVWQ05jcFdRdWpTOXV4V3U2WFRVb3FUNzg1YW9IaU5ZemgzbFc1ZDk2M1VNVkFGTmRaWlc0c0lUZnpIUmNjNHRDV3pPS2JpZG44dW9CTVRFVHJ0UmdMYURJVFE?oc=5
-3. 共和党支援のマスク氏逆風 中間選挙で民主党勝利「巨大IT企業を標的」規制強化か（産経ニュース）
-   https://news.google.com/rss/articles/CBMidkFVX3lxTE9WbjBOZjRxZTZVNzdXTi04NXgxdU1PSEhOWmQ5eTBScWswcTB1TkluOWNVb052aVM0WmdUOXlEMDJScF84WF9NdERCcUZ5WUEtcFZ2R0ZfUDc0SWphS29CcEhuWGozRnB4NWdaYjl2dGNHYjVtRWc?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-15.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-15.mp3" length="1634976" type="audio/mpeg"/><pubDate>Sun, 15 Nov 2026 08:10:33 +0900</pubDate></item><item><title>11月16日のニュースブリーフィング</title><description>11月16日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Mon, 30 Nov 2026 01:30:48 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月16日のニュースブリーフィング</title><description>11月16日 ニュースブリーフィング
 
 ■ 世界情勢
 1. ウィリアム皇太子夫妻、インド首相と会談へ フェイク外交のヘンリー王子に、本物の力を見せつける？（ELLE）
@@ -635,4 +590,45 @@
    https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xcDRCXzFxWmUtamcySE0xYXd3NVlFTWRlT0E0S21FRHdTRWViQi11RjNmTDl1azZxTGd0OTkwOXpYbXo3MlZvV3BzVXpWcEpBUUxDR1ZPYXdvRVRtc2Jv?oc=5
 3. 【公約点検・下】目玉政策 知事選２０２６ 投開票まで１カ月（宮崎日日新聞）
    https://news.google.com/rss/articles/CBMickFVX3lxTE1XWW5FbE54LXBZNi0tQTZ2c0RVTzNFdS15WktnSWpnY3A1TXkwbU5ZQW8zTWxWWkdOaDRJWlFzT2ctcUV3RmZkZWN1ckt1N3FldkJrbzlXM25leEJFbEg2QlozVnBXdUMzUExuTl9keDRkUQ?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-29.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-29.mp3" length="1437984" type="audio/mpeg"/><pubDate>Sun, 29 Nov 2026 09:42:55 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-29.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-29.mp3" length="1437984" type="audio/mpeg"/><pubDate>Sun, 29 Nov 2026 09:42:55 +0900</pubDate></item><item><title>11月30日のニュースブリーフィング</title><description>11月30日 ニュースブリーフィング
+
+■ 世界情勢
+1. 【第１４２３回】「自由」を擁護した高市外交（公益財団法人 国家基本問題研究所）
+   https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5Z0UtMU5mcHY4ODNjdG5aMzhaT3Znbzg3eUo0WDd0cnA5NV9EWUhDREttWDhSSUctMHRFeUFKbm5Da0N4QzdCNG1heE45UQ?oc=5
+2. 堺で古墳サミット、里中満智子さん「わが国の力を巨大古墳で大陸へ誇示。これが外交」（ｄメニューニュース）
+   https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2d6RWRWMHpmSzVfQ21DZklfUHdSY2NxcW5nT3dWVmIwQkFfei0wV0tOZGlieFMxNl9kMkkzY0NsMEtLUE5xTXJPNHlaMFAwbXRkUFhBZUhJdmpudHZYc3M0N25tc1dhVTd3a3hQWTFvb1Y1V0NhSk8yRlBBMXdKdVFLOHM3aE5oMGh5dmRaRGVFTnY5R25kZHdST2ZHQm500gGmAUFVX3lxTE1VY0dEdmoyVG9nZ090MUotbjhzQXc5ZUNlektMdXpuZ3pjT2RPMVpnRW1KOXFpSlJYby1YTmcxeGlpU1Nqdkl0WHI5UjBiWXFIdEJyNExhaklwcmdEejQ4SEdFUG9XOW5xbDhOOWM1SHI5M1VHeUpzeVBlUXpBeVlPQmtjdnBmMksyeE9EMnQtU1FucjVKZUxCem9BNXlTYmYwcTdUcnc?oc=5
+3. 駐リトアニア台湾代表処の名称 外交部：二国間関係に有益、変更の計画なし（Rti 中央廣播電臺）
+   https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DblVjUWI2YlpCeUxnMXAtWWRBYS0zd3Y3bUJaeHVpMnJwV3BseHJxVVQ3M1NHVHBXOTlaSTdtT21iUnk0dTN5TF8zejZVMkVVeFBURHotSUxkQ01M?oc=5
+
+■ 学校教育
+1. VIVANT女優「頭がおかしくなりそうなこの現状」関文科相続投の高市政権「恐怖でしかない」（Infoseek）
+   https://news.google.com/rss/articles/CBMieEFVX3lxTE1OYXFLVGFQMW45al9palo5dElVSmVVcXVhTmFndHZTMk5JbFVRdWI2Q0F3eUFlR2J3VnVaU0pIS0h4ZlA0eGhfSG81S3oycDFxUG84a3ZfUmY1ZWR6RVIwdHcyWThUR01SMUZHdDl6djNwZFM3Mk9PWdIBeEFVX3lxTE1OYXFLVGFQMW45al9palo5dElVSmVVcXVhTmFndHZTMk5JbFVRdWI2Q0F3eUFlR2J3VnVaU0pIS0h4ZlA0eGhfSG81S3oycDFxUG84a3ZfUmY1ZWR6RVIwdHcyWThUR01SMUZHdDl6djNwZFM3Mk9PWQ?oc=5
+2. 文部科学省に不正アクセス １６万件漏えいの可能性（山陽新聞）
+   https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TS0FOMGluc1M0d1pMLXF6UGNiemZRR2stRThEY0l4bFlqbGU5YndjeW9sUjA2WVROTW5HZmlEb1NySC1OWFlzOUZtaDlWcEpGaHc?oc=5
+3. 次期教職課程、共創を ２０大学、福井大でキックオフ会議 制度改革へ知見共有 「強み専門性」方針など議論（福井新聞社）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqeW1mX0xfbG45Ujk3UTB1OGotczZJSVFXYTF2U08wenpjNG16RFc0Y1BLN3hQZmdNNXQycEt6eFNWX3pkWVFHbU1tR2V3cERONXE4WmxuRmxBdV80cHc?oc=5
+
+■ 倉庫・工場・物流
+1. Neolix、日本法人を設立し、Smart Logistics Expoに初出展、現地サービス体制の強化へ（Infoseek）
+   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tUUlFRjJ5LXVwZXpfdi16NUl2WUx3UUZpUnJLYW9yVXNDYWdhUkk3V3J5MzVVMmxkSXptdWJBT2o1TmZRN24xcWlEem85dk81Nm1sMkRTQUJQazREWEhWZ2FlTGVwWVU?oc=5
+2. 太陽パーツ株式会社の「RECOG」導入インタビューを公開。本社と全国の営業所・工場をつなぐ称賛文化づくり（ニコニコニュース）
+   https://news.google.com/rss/articles/CBMie0FVX3lxTE9UQmpYVHB3TWNjbXNFaGM3cUI5YUl5cmI2a0liVWVBR3pIZ0JfYTd3R3dtb2dYNks0MkJIMDNlbmpHelRienZ5OTF0a21ZYi1tU3NfQ1E1OElfcmpHZS13aldBYXQ2bkpkUDlJc2p4SDVnOUNGbjJvTUU0QQ?oc=5
+3. 株式会社マルマサフード、川越市場内に「川越プロセスセンター」を12月稼働開始～製造・商流・物流の一体化でカット・ホール（ニコニコニュース）
+   https://news.google.com/rss/articles/CBMie0FVX3lxTE54Q0tiV295OExUcWtGRndITDhzZ2lhZUZFSk9YTjRtT252ZDh4Q2hZeHBraWF4ZUhnS21EU1U0ZjYyX2RjYUE2NG40YVRoX2hkVzBrVHlXU1R0dU5mbU9DZnRlZlFkQnFUWGV5N1F2NUdvQUpVMXJUU3Vhaw?oc=5
+
+■ 日本の社会
+1. 強制労働訴訟、和解後の「それから」を本に 被害者、遺族を訪ね歩く（朝日新聞）
+   https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQX19nWlN0OXJMLTh0dGVxN1FLcDBBUnNwcFd5dS1tNTNQUG9icWNoUXBZUmJyYnZCNnVEUGl3NlQ1bUcwMHdxMFBHRmc5ZDdXdkdDaEdwdGN4bmdrajU3NDh2Vm9aZ2c?oc=5
+2. 日本の交通ルール知って交通トラブル防止へ 外国人観光客に呼びかけ（KFB福島放送）
+   https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lUjk3dUdnal9KQmtlcFhHSy1PYUFzTmMtM1gwakF4WnZGSnhueTJxMFR2QWM5Mm5peGw2emVWbVZxelRNb1JzYklaZTQxQ0V4Wi12Ti1n?oc=5
+3. SNSデマや暴行事件も…在日クルド人の苦況を報告 安田浩一さんらが千代田で来月13日、講演会（東京新聞）
+   https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaOHVDYkl5Uzl2djduU3M2a0MwWFRvMno2cDhRa0ZCQ2F0c3pONzFZcmFhM0RVYzFjV3ZQMHJrdkxnM0huRXBUamFCUERfRU9vbHc0?oc=5
+
+■ 政治
+1. 西脇ひろき 【福岡市長選挙 立候補者】 福岡市長選挙の9つの疑問！ 西脇ひろきが選挙無効を求める理由（選挙ドットコム）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wMV9EQ0NtVnFJZzdzRTRHcllmMjhyQUI4MEJucTZ2anBzZnI2QlAtdnViSTE0OXlzQ0ZRQjRyNkVHMVJhdGRzUl90dWtvZ04xU2xjb3pGYy0tbzdoTVBF?oc=5
+2. 画像・写真：スペイン総選挙、右派が過半数制す：時事ドットコム（時事ドットコム）
+   https://news.google.com/rss/articles/CBMiZEFVX3lxTE90aU1CV3VKVTJ5NmtOc0FzSk9lY2hpd2pwV3pjbkREZGd2VlJGckVVS0h0SkR0RG81LUZMN1ZLdGpjNlJWcnNqd3FieGRDYkFlcE5TSUpPeUwzal80NHVrOHpVMEE?oc=5
+3. ◎スペイン総選挙、右派が過半数制す（時事通信ニュース）
+   https://news.google.com/rss/articles/CBMiVEFVX3lxTE5manpvcGFib0h0WVY4Q3pfMThqS3lZOHlKXzdXRjR2eEtkQ0FhOWdtT1Znb3VCanlSU1AxRDFfbmx2MWpTcE1oN3hqNThpOVBhRmZOTQ?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-30.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-30.mp3" length="1343808" type="audio/mpeg"/><pubDate>Mon, 30 Nov 2026 10:29:07 +0900</pubDate></item></channel></rss>
