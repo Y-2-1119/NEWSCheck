@@ -1,46 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Mon, 30 Nov 2026 01:30:48 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月16日のニュースブリーフィング</title><description>11月16日 ニュースブリーフィング
-
-■ 世界情勢
-1. ウィリアム皇太子夫妻、インド首相と会談へ フェイク外交のヘンリー王子に、本物の力を見せつける？（ELLE）
-   https://news.google.com/rss/articles/CBMilAFBVV95cUxNVURtVklDMFhnNGJQak9nSk4yaEhQTDV5dE51RVMxelgwYnctTkxOS3o0UGlKOEVDU29BY242T29JajVxeTJZbXNuakk1R05GUG40RFdBZVJkVTJSaF93S3BvS2JZdThYc1doRV9kUmtBQmUwWlY0dGtPS0tVNVdUNEUwOUlkQjBuVU1Oc3Vhcy1qekJ5?oc=5
-2. TSMC、現・元従業員の情報が外部公開 「4万6,000件・3BTC」での売却を主張、経済安全保障に懸念（合同会社ロケットボーイズ）
-   https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUVlLWhKVDFTdTJuMm45V2pSZzRaUXlCYkdIM3ZkOTBPOEExdlpWNFJKMDd5cC01Nmw3RDZxNlNmT0tfaHdUYVgtWVB3M1FCak5PbmsydV9uOC04ZFZUVjlIOU1IZUcySjVCTmg0WldYT28xZTh5Q0FPR2Q1OEVIekYzSkhWbHdzY3o5WmRobWV3QmY2VFduZi1aY2psVVF0?oc=5
-3. 偽情報だけではない「認知戦」 人の判断を変えるナラティブの脅威 [高市政権の安保見直し][安全保障関連3文書]（朝日新聞）
-   https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOUXo2MmJuVXZjRUhpUExsaVZmamhGRW5YeU9WMUFxdWJfRDFaQ0JkdnNqN0V6YUxlVTh1YnJQQkJDVXBYWTgxYV9TcnY4NUpwbkhINThEZlpXUWdncTFkN19qSzBlTk0?oc=5
-
-■ 学校教育
-1. 鳴門教育大、次世代の教員養成を考えるシンポジウムを12/5にハイブリッド開催（教育家庭新聞社）
-   https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IN256N0VSWnlZU010UnFiN2RrbWkyUjFKeWp0TjBsd3lzQ2JteXJjUHhscUVsRVpSa2Z3YWVKcnhQTzNaZmxldTZOVGRaVjBjem80?oc=5
-2. ４２大学が理工系女子枠 来春入学の国公立大入試（山陽新聞）
-   https://news.google.com/rss/articles/CBMib0FVX3lxTE5aRTRGVEYyOFh2UzE5SG1JcUUzZlZOUFY3bUR6MXFvbVZjbUFuc3hxWFhjQ0RBdHhvVHp5NXhHc0lvdVROc0VCUFdSMmNpZkhodDdKX2dscF9MaGVvdzB4S2w0NzZTZkNSOVF6d2h4VQ?oc=5
-3. 高校改革の拠点、新たに６０校 ４３道府県、計１３５校に（山陽新聞）
-   https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3MklneDM3YnBYdFBENldpSHVORVVnbHZLcjh6V21HcWNIS2N6b2Eta0x5UzZ4eWoxdmhxamtKWnhpRms2UnVYQmFkMlhCV2MzX28tTXBtNG5tTWtvaWl3?oc=5
-
-■ 倉庫・工場・物流
-1. 【EC物流最前線2026】競争力高める「中核戦略」へ 市場拡大やコスト増、法改正で構造変化（日本ネット経済新聞）
-   https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fQUJxX1BwRlhOUlNjQUItUUdydG1kaDdDWk1XMjdVMDAyUGVMM1d6V0RWLU1sWnltS1FhdGxPNnRXa0lSSzVSWWxtcHAxTFlVekM5ajdn?oc=5
-2. 【独自】「業界けん引した前任の偉業を進歩につなげる」／プロロジス ダニエル・レターCEOインタビュー（LOGI-BIZ online）
-   https://news.google.com/rss/articles/CBMiS0FVX3lxTE13U2J2T1J6VFF4RXpJcjdaWF9uOWYwYWFHYW1KbWhJd1RuZ1RCRERKOXFadUJicEMxZzRDazRfRWNnT2xzbTc0VklaQQ?oc=5
-3. オムロンとNTTドコモビジネスがセキュリティで協業 「止まらない工場」を目指す：産業制御システムのセキュリティ（1/2 ページ）（MONOist）
-   https://news.google.com/rss/articles/CBMib0FVX3lxTE5rOGtKSXlLN2UxRWFhYU43V1NEZWVlVFhLano0MGUzc21mb3lJc2VkZGluY3oyOUFad1ZvMEpNYU90SlhzY05iUlA1cW8zM1VDV1JoaXA1aktYV0pmRklWYzkxRFYyNl9leVdjN1ZCMA?oc=5
-
-■ 日本の社会
-1. 外国人労働者を増やす前に、日本の人手不足を疑え（アゴラ 言論プラットフォーム）
-   https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LQmM0ZnlrNkZnQXFWYUpVNE1KeUdETEtwX1VaQWpSbklCRjkwanFUdldDX0U0ZmRQRTc5WURRdGFFTzZBUVNad1d5S2FfUzZaTW5sdF9SQVpSeTQ?oc=5
-2. 「大谷よ、大人になれ」水原一平事件で米紙記者が放った容赦ない苦言…日本メディアが作り上げた“大谷翔平の聖人像”への疑問と、背景にある日本人のコンプレックス（ｄメニューニュース）
-   https://news.google.com/rss/articles/CBMihAFBVV95cUxNZVROdEFSWlpMUkZtLU15XzJPZHRORmVtcXgwSTg1RXlJUjhXS3BKa1hOVXJWOVZTc3N6Wmt0MXc5U0hhNDl3c21qenh6QUh4cDFvT3hGa3ZmcmZvRUhiTzR4X0tJZktNTnFTeEswTko3OTJmdzF4bmlXUjF6QUZzeUh3WGTSAYABQVVfeXFMT19ROHZneWVEcWQwbFhkNGprN0ROM0VlSkxVQW1MVC1jQUJ2RnBtbzZ3MG1VaVE0Z2doakxOVFBocjFKdXljeG1MUXA3RjdEZmI1el8zMDY0SXVIYUFiVFczWHhCcU5kTUtKbGdfLVVpeFlDbmtWR2NPVHVwT3VmVy0?oc=5
-3. NNNドキュメント｜日本テレビ（日本テレビ）
-   https://news.google.com/rss/articles/CBMiRkFVX3lxTE1hMjRGYXFadmxVNDlwSVc1RXU0Q1gwZEhCS2FCd3VNQ2dIUnRITW9hdWd5bmpvUDdFX3hRYkdHUkEwSFFPWlE?oc=5
-
-■ 政治
-1. 福岡市長選は再選挙、過去7例で首位6勝 唯一の逆転は3位から…わずか6票差での決着も（産経ニュース）
-   https://news.google.com/rss/articles/CBMijAFBVV95cUxPUkU5bnNOMTQ5dUIxWDNWODZQWGxPd1hOVXdrcGlqYUlLVnN6Y3YzN3hURWRVQjB5cWEzVThIaVU0MHJtV3JBNVNDUDBqWDUwX1RHUUR1TUt2ZUQzeWR2NlN4bEZXQW0xa2x1MXhHdlY5V2UzdDU1QzN6WllOcUt5QTRLWUNKZjJxSnlfaA?oc=5
-2. 15日投開票の主な地方選の結果 福岡市長選は再選挙が確実に（朝日新聞）
-   https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5NVhqR0lqZko4d1RQLXpHTkdFVWlCVjd2OW5WYmtHRW9idjJqMXBVUlNxWGlNS0pGS2FieXRuNFY4N200RnpWWHd4RjRNT2NCaTVKbTd0U3pteFV0YXhJYnNUWm4wbkk?oc=5
-3. 再選挙の福岡市長選、各候補者どうする？「挑む」「まだ決められず」 [福岡県]（朝日新聞）
-   https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUY0YycFRVR0h2YjZfZy16UXNyRFVKemhmbUNDU2JfNjBBeE94VnQyTzVvOUxSODk0UGZsMkNxb19iYUhfcldhaEhZQ2pLZU1RWlI1eTZlel9KdXJQUHFqU0txV3V4dm8?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-16.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-16.mp3" length="1354896" type="audio/mpeg"/><pubDate>Mon, 16 Nov 2026 08:25:33 +0900</pubDate></item><item><title>11月17日のニュースブリーフィング</title><description>11月17日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Tue, 01 Dec 2026 09:02:59 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月17日のニュースブリーフィング</title><description>11月17日 ニュースブリーフィング
 
 ■ 学校教育
 1. Helical Fusion、高温超伝導技術で文部科学省SBIRフェーズ３事業（核融合分野）のステージゲート審査を通過（PR TIMES）
@@ -631,4 +590,53 @@
    https://news.google.com/rss/articles/CBMiZEFVX3lxTE90aU1CV3VKVTJ5NmtOc0FzSk9lY2hpd2pwV3pjbkREZGd2VlJGckVVS0h0SkR0RG81LUZMN1ZLdGpjNlJWcnNqd3FieGRDYkFlcE5TSUpPeUwzal80NHVrOHpVMEE?oc=5
 3. ◎スペイン総選挙、右派が過半数制す（時事通信ニュース）
    https://news.google.com/rss/articles/CBMiVEFVX3lxTE5manpvcGFib0h0WVY4Q3pfMThqS3lZOHlKXzdXRjR2eEtkQ0FhOWdtT1Znb3VCanlSU1AxRDFfbmx2MWpTcE1oN3hqNThpOVBhRmZOTQ?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-30.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-30.mp3" length="1343808" type="audio/mpeg"/><pubDate>Mon, 30 Nov 2026 10:29:07 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-30.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-30.mp3" length="1343808" type="audio/mpeg"/><pubDate>Mon, 30 Nov 2026 10:29:07 +0900</pubDate></item><item><title>12月1日のニュースブリーフィング</title><description>12月1日 ニュースブリーフィング
+
+■ 世界情勢
+1. NVIDIA、国家安全保障と輸出管理のコンプライアンス プログラムの拡充を発表（NVIDIA | Japan Blog）
+   https://news.google.com/rss/articles/CBMitwFBVV95cUxNeUJ3dEpiUVZiMVNVc1JYQ0tjM0hXTUVyMXhnUmZ4VmJ1N1M0dVNfV1dDUHA5VkhnUUo4d1J5aW95VVZBemE0aFRhWVZVbXJYSjJBamh6X0szRnpQMzlnQXoxYWVuM2oyZ3VXTFBPeGRlSUlvQlliVEJUUVdiVTlLN2lMbUFocTJLb1dYTm5scjMtZVFxeXVyU2toTDFmQU02WXJfV3NCdTlDZ0VKdlB6VUNVcWh6M0k?oc=5
+2. 農林商工常任委員会委員長が「食料安全保障の強化及び持続可能な水田農業の確立に向けた提言」に係る要請活動を実施しました／委員会・本部／全国知事会（全国知事会）
+   https://news.google.com/rss/articles/CBMieEFVX3lxTE1hanBWanU4WTRiVjhldWw2NzY5Z3lxak1oZUxmTDA2SXdsVmVKaEl6YWFjcUFYN1V5Q3FUeDhoelVBTTdzRWVLYTZNU204djVtSXdCdjMxRTBSUnp3ZjNJd0lESnZHNE1ibTJDcm43SjYxU3NBNkJCUg?oc=5
+3. 共産・山添議員 小泉大臣の政治資金問題を追及 外交防衛委員会（ABEMA）
+   https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XZGo1bVk5TENDQWNpVmxkMjVPYzdUUmRvaDNhMVA5RjhpZjVYcHhHeFNNMFhOcVFMOUkwMjNQX3RPYU5DVTY1dDFia0kxYm1pR19KYmNjRHBvY0E?oc=5
+
+■ 学校教育
+1. 関文科相の政治資金パーティー問題 見過ごされる文科省の問題点（文化放送）
+   https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Pb2ItWVJZeVN1QmotbWFZNDdNT2ZjaGVpcVZESnhjR2ZjY1YtVGJlYWhBb0ZXX1Rmb1YwMVN2RnZZUlZRY1pxVS1lNjlxX01RTjBmUXh3?oc=5
+2. 【動画】新教科書、大臣指針を策定 デジタル併用、紙中心 文科省（時事通信ニュース）
+   https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GRW9WSHJvd0tFZWRVN2RVNVJrSzRoMnpJZjNpdXE2MG9nWTJ6WmxaWHBCT0dqWU4za0daOUhxdGFfR0otdXBEeTNhV0hRM3c?oc=5
+3. 教科書、紙とデジタルのハイブリッド「基本」 30年度以降、国指針（朝日新聞）
+   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WTXdVUUctdm56Zl9zTGtVNFotdXpWX3VQb0pMWUdNVlFGT1RQRFI0WS1BaW1GaERkYTk5QzA5dUhyc3BPYXNGZzVUczhqUC1iXzAwblFoSnhiekN3bHBrZWswQkd1a3M?oc=5
+
+■ 倉庫・工場・物流
+1. 宇宙物流の「帰りの便」構築、JALなど4社連携（LOGISTICS TODAY）
+   https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kT2JRdHhmcXRManFOSVoxZjF2SWR5ZjRReklaN2pucVVOTFkta1k5TWlJaUpSLXZzMFF2QTV1Qm91RDQ5ak9DWlB3?oc=5
+2. 釧根ビジネスＮＯＷ！＞三ツ輪運輸＝釧路市 道東物流の中核企業 創立95周年 港湾運送の維持に力（北海道新聞デジタル）
+   https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XTk9uaHA2aTJXYXhpbkNPTzZ4YkhDYXRoM0tSMlU2T3BFbjd3dWFyZzZSc3dvNkR3eUNYUXd6LTdGRHJhNVN3amRuUnpBWW9vdnJmejY0ejczdw?oc=5
+3. ベトナムEVメーカーのビンファスト、メキシコ工場買収で中南米進出加速へ 中国競合勢に先行（ニューズウィーク日本版）
+   https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ROTE3OFFJVjJuem9GRDU1cWw2WnRKeGJVUUhHVHJMT1g4Tm5lVkZDT3ZtSElKYzk5a1gtekFQMU9ldTU2VE1NNnZra2VpQ0FLNDNscGk0NjIxdw?oc=5
+
+■ WMS・WES・WCS・RFID
+1. 三越伊勢丹ビジネス・サポートがWMSのCOOOLaを導入 事例を公開（Dellows News）
+   https://news.google.com/rss/articles/CBMiRkFVX3lxTFA0dkZJajFLeXlsQ1YwaUNjZ29PWEFWNlNRdWVINDAyZWh3dEVvLUdmdC1ybUhDUjZLRU5oMkpTeU5JU201UkE?oc=5
+2. オムロン デジタルとSmart Craftが協業、クラウドMESと構内物流連携へ：FAニュース（MONOist）
+   https://news.google.com/rss/articles/CBMib0FVX3lxTE85VW90NXZxM3VGVnlZQWRYTHBnWVJNbG1aNHNuUk0wVGNlYUk2R21KU2o0eWVKT0xaVEtMaFVpR1g1bjJHbFIyZzJJQUZ1ZXFCUkRQYy1rYTdyWlFpYmJEeFowMGJ4YTEtNnkwNHRidw?oc=5
+3. 物流自動化やAI図面検査など4つのソリューション、ブライセンが紹介へ…RoboNext2026（レスポンス（Response.jp））
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BZ2xrUVpYUUNzUGU2c25ES1FoYXBUVmlZWC1DWlU0bldZQ2ZyRU5nRk5QY1kySlBYazk0SUhkSXhUeTNIMVNOd2t5VnFqNzhBamhzc2Q2MlpoSHpsT1pR?oc=5
+
+■ 日本の社会
+1. 『アストリッドとラファエル 文書係の事件録』最新シーズン7（ニコニコニュース）
+   https://news.google.com/rss/articles/CBMie0FVX3lxTE9zZ05NLTJXaHJpWHluSW9SMFlWUkp4UWlSZ25XME9nbjRTYlAxNWxYeW04SUREYkdZbGNnaXZnV1FrQU1yLUJuZkR4SUYyWVlrM29UYWoxeE9nZVU4c3RjNHUyLUFHbjdTNkV3MXZucURXRTlqcFRMbVJfaw?oc=5
+2. 別の社員も個人情報を漏らす 加重収賄事件うけて日本郵便 「探偵の男の助けになりたかった」 北海道（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTE1kNEtwYnFBdG9CVzNUNVBadmxLWEs4TF9GQkZxWVVsTDdLSlNkVTN1c0NkWFd0TkhBb3BaeS1RQVpEY1d4Nk1TMVJ1blpNS09GUWkzOExERVgwYkxqa1V4TWlBbXFmUDk0dG9SaV9IeW02blRZZzN0YU5mc2M5cHc?oc=5
+3. 「ホームドアない駅選んだ」 逮捕の男、無言でいきなり両肩押す―ＪＲ馬喰町駅突き落とし・警視庁（時事ドットコム）
+   https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fTDBaek5Zc3dmM2phSnVpdDdCcHpQRWw4MHZwbURCLThSSW50RFFsZGZISzFtaUtvNy1qSVA0Tl9ZNm83d3NQZ2JEeFFHVHFnVWJqbC1NSjFwdUNfc0ZyancwRQ?oc=5
+
+■ 政治
+1. 「ニッポンエール全国ご当地グミ総選挙2026 AKB48が行く！ ４７都道府県エールの旅」がゴールイベント・報告会を実施（全農）
+   https://news.google.com/rss/articles/CBMiZkFVX3lxTE56T0VQRDV1azY1aUlVX0xodUNhY1FCQ0tiMXVlUy1jUEUtVTBVdGo1UGZuOXJNQVZVUDZET25QS3V5Vld5Ymp6SFJ3RlV3Z2F6Y2ozSmR4UW5Pbms3V0FCeG1jbUNpZw?oc=5
+2. 立憲辻元氏「政治とカネ疑惑まみれ内閣」と批判 野党 高市総理出席の集中審議を要求（テレ朝NEWS）
+   https://news.google.com/rss/articles/CBMic0FVX3lxTE4tZXRkOG1XVGNCd29UTVNSWEZyemZDNW50TjJIZ2t1Sk5uMmI4M2ZST0pweFZfTjBBUjA0VUwzbGREYWZGZENqUUxrTW9veHJxWWFfaVRGUU1yMnlwYkRwQklMZVdEYnRYalA1c0p2ODFOc3M?oc=5
+3. 国連難民副高等弁務官、タイの政策進展を歓迎～ミャンマー難民のための地域協力と解決策の強化を呼び掛け（UNHCR - The UN Refugee Agency）
+   https://news.google.com/rss/articles/CBMiSkFVX3lxTFByaEgxTTluSUJIZWQtdVhKNDgtYkRialdwUEk4aGJaazZ5MjIwd1p3ZFdsX041aHpCZUN4Z29tdHNudko4SFEtZ2d3?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-01.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-01.mp3" length="1617840" type="audio/mpeg"/><pubDate>Tue, 01 Dec 2026 17:59:57 +0900</pubDate></item></channel></rss>
