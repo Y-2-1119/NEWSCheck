@@ -1,30 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Tue, 01 Dec 2026 09:02:59 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月17日のニュースブリーフィング</title><description>11月17日 ニュースブリーフィング
-
-■ 学校教育
-1. Helical Fusion、高温超伝導技術で文部科学省SBIRフェーズ３事業（核融合分野）のステージゲート審査を通過（PR TIMES）
-   https://news.google.com/rss/articles/CBMiakFVX3lxTE1fSTVyNXJmTnJSTE1SNG14V2FWQzRYVTFFU3dEdURVSWdvTmQ5bWVQcFBWSTF6Q3dPTmRsT1JLdTNkQkFKRXQ1bFNsRmZXcndoLVZZdGdwa0ZRUTh2OWZaN3JWdV9LUDYxeEE?oc=5
-2. ６割超、授業でAI活用 大学、指針策定も７割近く（日本教育新聞電子版 NIKKYOWEB）
-   https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDWm0xY0EyS3ZmaW80VjRacWlRNC1pQk9SNzBQTHVrVmhXRW04Tks1QkhrWV9KcnJ6OEpQejNyYXJwMFlMTW9GX3dVX1p2UGZ2TVY4?oc=5
-3. 高専、農業分野に拡大へ 公私立の新設を促進 文科省が機能強化策（山陰中央新報デジタル）
-   https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JTmRscGpMY0xwZkI5Ulltd20zdDVNdUtpQzRXMkctN2RicmZJT1NRTzVpenJPSm1Xa1dtMklXUlljd2tUamNXUVloOTYyQ3dMWjdsdlNKVjQ1RXc?oc=5
-
-■ 倉庫・工場・物流
-1. 1本36万円！ 高級ゴルフクラブの秘密に迫る 清須の金型製造工場で見学会：ニュース（中日BIZナビ）
-   https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBeXBueWNCeFhLRHJ6ZllDaV9WRGJ3aEFNRVlFUU5telZKVzJFOHNxaFY0NmIySG1yNjk1R0dXbjdKNHcyaldVamdWXy13VE5YWFFQWWZQTko5NWNsZW93?oc=5
-2. 自動運転トラック・ロボタクシーに自動充電を 物流拠点とデポで始めるワイヤレス給電実証（MRI 三菱総合研究所）
-   https://news.google.com/rss/articles/CBMibEFVX3lxTE9lSGE0YzhLSWZIQ21fbGJaTkdfVFpyT0UtckxLZVRiWEtOZ080RlJUNHFReGM4bTZyY1ZIbU4xQl90M0gxM0J4d0dVOWpKOHhlMms3bkl1Mk1ydURIaEdEZVdMQV9uNHE2Q2FBcg?oc=5
-3. 海から宇宙へ、日本郵船Gが物流力訴求（LOGISTICS TODAY）
-   https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vdW1xYUhSV19kek0wRUJ3VVZINTBSSHZNWWRkME1tRnJtQ1FKdndRd1RDRmh4cFZTa24yM2VuVW5LSUg0TWlYQXF3?oc=5
-
-■ 日本の社会
-1. 「日本にも警察の協力者」 ルフィ事件幹部が語る“組織” レンタカーでの職質回避か（ABEMA）
-   https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEpjdzFiRDgwT1VkQUxrTjRPZ3lZa1FjeUgtUWg0NWQ0SW5ZN2U3YUJKQWNwSVJnTzQ1UThjYUdFM1BQcGFZN05wM1prbU9VQlpRME9DenhpR0FOSzZwcms0ZlZQYXFZbXBqaWtUVVV1a2NYRUR0NWNRcF9MUDZMS2xpbFlPS0oyNnpGSFBQV3lNc25BTGlNMy1LVFY3TUlzcGhsYU55RXphNnI4OGhLVkQtNUE?oc=5
-2. 労働者の安全、安心があってこその運輸産業ースペインCC.OO.鉄道部門から連帯メッセージ（全国労働組合総連合（全労連））
-   https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QV0RHS1RoQUJKTEx6ZUVVUFZISmhvV2hUSklEeHBkYmhYc1EzSHhVUThQQ2F3Q1FkVFUxZVBXeWRVYXV0XzVuX2ZRMl95V0xPZE9tZ1FaVQ?oc=5
-3. 「闇バイトに応募し仙台から来た」中学生ら5人“トクリュウ”関与か 高齢女性「肺に穴」……愛知・強殺未遂事件（日テレNEWS NNN）
-   https://news.google.com/rss/articles/CBMifEFVX3lxTE5LOWowQjRnY1EzeVhZT0VhN0VOR2lwQVFCX0kxUy14bUFpNVE5QmxhMEhnR1ByTjNNUGZ6ZHlldkJwSWlGMER3M0txM202QnFvZlVEb3k5WHJ3VjFqYllEOC03X3NTWVpjLVpGRXdTNGp2QlQyUkxyTW5BMzE?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-17.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-17.mp3" length="877104" type="audio/mpeg"/><pubDate>Tue, 17 Nov 2026 11:31:19 +0900</pubDate></item><item><title>11月18日のニュースブリーフィング</title><description>11月18日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Wed, 02 Dec 2026 15:42:17 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月18日のニュースブリーフィング</title><description>11月18日 ニュースブリーフィング
 
 ■ 世界情勢
 1. ［インタビュー］ 千英宇元外交安保首席秘書官「問題は中国、韓米『乱気流』から抜け出すのは容易ではない」（2）（Yahoo!ニュース）
@@ -639,4 +614,49 @@
    https://news.google.com/rss/articles/CBMic0FVX3lxTE4tZXRkOG1XVGNCd29UTVNSWEZyemZDNW50TjJIZ2t1Sk5uMmI4M2ZST0pweFZfTjBBUjA0VUwzbGREYWZGZENqUUxrTW9veHJxWWFfaVRGUU1yMnlwYkRwQklMZVdEYnRYalA1c0p2ODFOc3M?oc=5
 3. 国連難民副高等弁務官、タイの政策進展を歓迎～ミャンマー難民のための地域協力と解決策の強化を呼び掛け（UNHCR - The UN Refugee Agency）
    https://news.google.com/rss/articles/CBMiSkFVX3lxTFByaEgxTTluSUJIZWQtdVhKNDgtYkRialdwUEk4aGJaazZ5MjIwd1p3ZFdsX041aHpCZUN4Z29tdHNudko4SFEtZ2d3?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-01.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-01.mp3" length="1617840" type="audio/mpeg"/><pubDate>Tue, 01 Dec 2026 17:59:57 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-01.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-01.mp3" length="1617840" type="audio/mpeg"/><pubDate>Tue, 01 Dec 2026 17:59:57 +0900</pubDate></item><item><title>12月3日のニュースブリーフィング</title><description>12月3日 ニュースブリーフィング
+
+■ 世界情勢
+1. 米中間選挙と米中ロ首脳会談の衝撃 最も利益を得たのは習氏（日経ビジネス電子版）
+   https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TVEROWkhLQnIyZHpNdlNyZnF6bEh4WVFZU0pPOUs3TXRoWlBoOVdPN2dBYXpWZ3VsY2FmOGpYU3lUVDg1UGY4Xy1IcG54ZUZoNERZbzFoMFpGZi1fTUJwNWhn?oc=5
+2. 外交官のＩＭＥＩ登録手続き、デジタル化（NNAアジア）
+   https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3S0FZcUsxY2ZaQ3dHLU15ZkhsS2Fpem56RzBOOVBVVUV6XzM4ZmtGNm5Oc2ppX1JZNnlvbFFCZEFOaFBoZWc?oc=5
+3. 対イラン軍事行動「現時点で理由なし」、湾岸の部隊防衛継続＝米国務長官（Reuters）
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEQ2Z2MtN3Z2SVdlMGtLWThMOWhIRzR1V1FwYjREM3AzLTRSazV4dHd4NzNaby1EM0QwUG9zU0FoVUoyQ3Q5ZkV4M2RSemFQemtRcmtmYUFkdFJVWG1SY2E3b3NfTU05MmRJc2tldVZoQjc1NlpBTEdLekFvZHNfQTdwUU0zeXM?oc=5
+
+■ 学校教育
+1. 文部科学省 - 私大の入学金負担減、実施は2割 「二重払い」で文科省調査（西日本新聞me）
+   https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpbm9kYjFPZEVQRUxSS0lhV3NfcXN1TmhwSlFWZHN4dGhXTm5SS2dZenhOeEsybUltRjJxTEtnQ2JpTlN3NDVuSHBYeHUySkJlemFaeVNvWQ?oc=5
+2. 私大の入学金負担減、実施は2割 「二重払い」で文科省調査（ｄメニューニュース）
+   https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUthWHAzYUNqVzVya3lTMFlCazdQMUlCekpaUFJZOXhtZ3gzQy1OcDYtQlR6RHl0cEZBek9IM2RLSXhsQWNBTWM1YkhSel8wS2M2RzBmT0ZkZ3c2aEpKUWdIOGdsTXNacENUQ0cyY0RqMEdLV01aOHlBS3JQMi1MQnlKcHUwMUktak530gGQAUFVX3lxTE0zZ1hsTUhUdGJlVFBOVUNkQk4wUXVqY0p1MUh4ZmNPWkoxTWpJS0l4d0VWUWFwTlJZbUxkX3dwVGdFMVhWMUtuaS15NzZ2RWdYZ0d2S25XaFFRVWN2NDRRV0ZtcW5mbzlPMUxRRU9OV0dENFNSbU5tT053TUhxbVo4dlo2QXZZbTZQdkZCVGd6QQ?oc=5
+3. 入学金負担軽減実施、私大短大の2割に留まる 「二重払い」受け文科省調査（産経ニュース）
+   https://news.google.com/rss/articles/CBMidkFVX3lxTE5rZFBxYm5JWjZXSERGS2tqVkpGUTVVNXpETGJPMmNYSU1RcGFJdUNweTBkWEFFd2V3N3dLMDJCVHg0QVNqM2FzbjFjLS1JZS1pNDhSeGpLdDg4cW14RV9SZC1XRzNsdUI0VVNNS0RrTGJwcDE5ZlE?oc=5
+
+■ 倉庫・工場・物流
+1. 物流拠点でのトラック積み込み 人型ロボット活用の実証実験（NHKニュース）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FdmxoOTh0MVRjdWwtNEF2alJoZWhPaFotTWc2cGlzZkpqNXRFVWlkbXhYVGljaS13NE1vRVlZcWZLbFQ2cG1qeV9zeWp5NVkyRmx0djcxOE40cDU5ZXBV?oc=5
+2. ローランド・ベルガー 物流事業者のグローバル戦略で報告書 | ロジスティクス（Daily Cargo電子版）
+   https://news.google.com/rss/articles/CBMiakFVX3lxTE5hbmxIdF9LazgtVHBXQnZXbmxDNkJBbUI0N3FkUUU2SFZ1SDYtX28zSEY0ZTNNRHlla3EyNzRZNHE2Yjc5dzFDaUQ2ejdOeFlISDU1cGFNNnR6NzZqV0paa05HQjBWeXpvLVE?oc=5
+3. 中国送電設備の神馬、北部工場を拡張へ（NNAアジア）
+   https://news.google.com/rss/articles/CBMiRkFVX3lxTFBjME1DX1kwNEVoYl8zdEFRQzJwQUtfRm9fQTRoWXk4XzNlY1ZxTjdvd3MteDNmSTNuckJOUHZHVUpESHRzRXc?oc=5
+
+■ WMS・WES・WCS・RFID
+1. 『物流の各工程はシステム化したのに、なぜ全体最適が進まないのか』というテーマのウェビナーを開催（イザ！）
+   https://news.google.com/rss/articles/CBMiekFVX3lxTE44c19nWDFhOG91R2lJXzQyU01ldVpwNDVobTdHeThVVi1vOW82S3BkLWdkblc0MGx0d2I0T0NBWUxyQXE5M1VaOFJSNFdVbW5nYlJNNjBYUTQ0bkcySUlGN0lzZnpZVXVOUTZ2SHNtU2dHWVdfYnRCemNR?oc=5
+
+■ 日本の社会
+1. 【市川市から日本を変える！】馬喰町駅突き落とし事件から考える犯罪抑止と行政・司法｜本八幡駅南口（選挙ドットコム）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PZlBENExib24ySDZWM1lCQ3hFTk5idU8xWC0yUjZWNDJuQXNYYlpDTmRnVGsyRzZocGswUDY0bVN0aTVfVTgxcXAtcTNVazc3MUlGNUczLVcxUW1CMWpJ?oc=5
+2. 【馬喰町駅事件】「中国の印象が悪くなる」「人間じゃない」容疑者に対し中国人も激怒、厳罰を望む声続々（ライブドアニュース）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTE43QTR0dngyVG1fbjBDX0ZjLTc2b0twX2dkeWpTV2lvMmNfY1QwS3A4b2doV3hGWWNtaTBadDVHWDhYdUZsS1cyWTUzY1pqV29OWEhGaXNad0xzOGJ6dWJF?oc=5
+3. 中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で捜査（BBC）
+   https://news.google.com/rss/articles/CBMiYEFVX3lxTE53Rk0ycU01OWhFOTJBdU8wb1dWMElHeFNZSmtmN0V4aHRaNXNvV1M0SDBtQTFMcXlicW5HdGw2c1AwRnFSZFFNNkYtdmV4YzRfYVRhdGZFZ1dJeGFiMXdlQ9IBZkFVX3lxTE9HZVl4OURkanlzVmhKWmlPeFhpNzFVQzZWdWZvQ1pHb0dGMmFfbHREODFMbW5pWGozTTdldFpEMi02cUpTa2o0VmFiUk04STdNYzVGNGZvQ0RkUElFeW5HejdvcE1Fdw?oc=5
+
+■ 政治
+1. 立法委員８選挙区で補選へ、来年の春節後（NNAアジア）
+   https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEcUlLSG5IQkU3SzVyRi11VzhOOW04MW5tRld0UHp0c0Z2NjVjTkkzMGNFSjJSdEpibXZwc3Qwa0w4bW1Kc1E?oc=5
+2. 宮崎県知事選 告示前解説 ３人の政策・活動は？（NHKニュース）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxcllieDM5ZU1GWnhtd3VkNXUtNHBPcW5Ga2hpMWs0VnpydmhPYlhwa3FSS3dQLWQ3d0xiaC1ocnJKckVHMDZDSDFJZVVKdEMteVhCb0FKNmlWUElKal93?oc=5
+3. 関文科相 政治資金パーティーを“後出し”説明 野党から追及やまず「情報を小出しにする姿勢は国会と国民を愚弄」（日テレNEWS NNN）
+   https://news.google.com/rss/articles/CBMifkFVX3lxTFBCaENuTzV2aV9SaW9KV0M4RklBRl9fUUVuRWZSREtTT2QzMEN4RURIRV83d1loWHdWeVZlSldCR3lBNTVXLU5jcXlTNGhBVHF5TW4tTHpiemNxRV9Sei0weFo2RjRUVjlCZy02UGZ0c3pNY3RvQkVDT19pMnl1UQ?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-03.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-03.mp3" length="1660032" type="audio/mpeg"/><pubDate>Thu, 03 Dec 2026 00:41:04 +0900</pubDate></item></channel></rss>
