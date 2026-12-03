@@ -1,54 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Wed, 02 Dec 2026 15:42:17 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月18日のニュースブリーフィング</title><description>11月18日 ニュースブリーフィング
-
-■ 世界情勢
-1. ［インタビュー］ 千英宇元外交安保首席秘書官「問題は中国、韓米『乱気流』から抜け出すのは容易ではない」（2）（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTzlQSkRPaTRhVUcxSjNPV2NCb3RiN3l0ei1kR0s5THE0WUtwOFc2X3RUcUhTOEdlZWNza1RuQ1FNX0dMWUZFMl9WSEd4eVJLT0xHVkVMd2NTdGNwd1d5eTVFRTZVdW5HUFA0djBObk1JYjFNMDI0UzdYZmRaNU0?oc=5
-2. ［インタビュー］ 千英宇元外交安保首席秘書官「問題は中国、韓米『乱気流』から抜け出すのは容易ではない」（1）（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTFBmMXBVMl9JczRFVnNlZmxTd29qOGtfRC1OUHUxTjFLWTJ6dHJucUdtVjhxRkpZbmJNNVE0blBOdllJRHFMb2o0UEZ6YV9HQUVwLXBLMEhsZllqQVNBb2xfVl9FQVhuN1ZMTWgyS1JKS3pwM2hSM05rWDV1RFBHcjQ?oc=5
-3. アメリカ・バイデン前大統領の回顧録が出版 日米韓の連携強化を外交成果として強調 戦前の日本は「朝鮮半島の人々に残虐行為を強いた」指摘も（TBS NEWS DIG Powered by JNN）（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTE04My1ndUdzYjdmaFZJd2FHWXdZNEtjUGdPcXZ5aVlPWUF2cllPMWk1OU42c3had0pjWUhxS1F0bXZyUEZZSEItZUxnVEZnZUhsNldXOS1FNS1CZl9tc3FHRldqR01FSnJuTTJjM2Q2VnBYQlRldjRXbjJGanhsNzQ?oc=5
-
-■ 学校教育
-1. ２６年度県中学校長会学力診断テスト 国語 | 学校・教育（福井新聞社）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CZHhNT3NfaC1ZNDIxUmNCd1BYeUR5MndPU29ScHJESHBSNEZIMGZtOFVWQmhMa1g2d2ltUDNXUXdxa2xsNW1OVVRoQUFVZ1c2bUJfZ3VUMk9CYkRBSEE?oc=5
-2. ＜高校再編・教育改革／検証編＞（上）新時代ＨＳ 手法転換２０校へ「再構築」 学校名が今後の焦点（北日本新聞webunプラス）
-   https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxd1RxZmdRNVVZWnlYUHFra2daWmtxakhUUzlzUmdIX3ByOTl3cVpUUFJCNVF4ZVM4NmpQMWZ2TU1meUJmdGNtWk1Lcw?oc=5
-3. 学校の医ケア児対応、有識者会議が始動 文科省、来春まとめ（MEDIFAX web）
-   https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwR0dNT1Jwdm1mSHFnX0VISXdfWk5FWTFIN3BfMnBaN3M2ZXFhdnJhM1NDM1JheHBKMU93WUU3RVBsekFXN19ZbWE2LTJMQdIBTkFVX3lxTFBwR0dNT1Jwdm1mSHFnX0VISXdfWk5FWTFIN3BfMnBaN3M2ZXFhdnJhM1NDM1JheHBKMU93WUU3RVBsekFXN19ZbWE2LTJMQQ?oc=5
-
-■ 倉庫・工場・物流
-1. SGHD／統合報告書2026発行、2030年に向けた成長戦略を紹介（物流ニュースのLNEWS）
-   https://news.google.com/rss/articles/CBMiVEFVX3lxTE56TDJUdVhjRnVQV2lGZGJWSXhvUXZQeEVZdzNaOGNVSkJKRzQ4bkxkSnZmUkluVEJ2OWNnT3IzTU5lQ2ZSMWZTTF9PNVFyMFE4aXZVRg?oc=5
-2. 「工場全体への導入から始めるな」…AIエージェント導入の条件【オートメーション・フェア2026】（매일경제）
-   https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZcEZVZU5sSHlrZG5uOU5MeTJzTVhUcWg2ekhDMmNnbmhrX2hYNXRsZ3NEMG1GUzNEM0hFUlJhNXdjWnNmVXJMb2VDUjdMeThSMHRJ?oc=5
-3. 三井倉庫／DM三井製糖から明糖倉庫の株式取得へ、食品物流の専門性と総合力を強化（物流ニュースのLNEWS）
-   https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4ckh1ODlNamgtb0czaVlwOUJieGQwZndtSmdoeDJvSkMwdHcxRm04SkU5ajRlQjFFWTEzZFpGNmRQQnFmb2pLMXU0YlZMaXk1Rlc2eQ?oc=5
-
-■ WMS・WES・WCS・RFID
-1. Phoxter、既存工程へのスマートな増設を可能にするAMR群制御やローコードWCSを「名古屋ロボデックス」（11/2（ニコニコニュース）
-   https://news.google.com/rss/articles/CBMiekFVX3lxTE1KcjY2WF9UVlRtcU1meHB2U1F6XzZFbjFNZkVfVHVoSjljY21rMlUwX1BNZzdBTkJzQXhNT1l0X2JsMk1nOURvQ2g1SVA4M01wYmVfYTQ4LUJmeWdNYVl4dUxGcFFpdjVHblh3SG52T0dfbnp6SjNOUWxn?oc=5
-2. ロジザード、『物流DX＆取引適正化カンファレンス』に登壇（ニコニコニュース）
-   https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wS0trcWVHRzV3U2VJSmlWR2NEazl3ZXlzZUotU1RLa2gxNzVYVlRTWU5YcHQzblFBU1RKQkNialdhWDV6bGdQLTdURWNtZnNETkdkenVBY25ITGJrSm1TbVAzVURnaG1R?oc=5
-3. ロジザード、計測・分析・AIで物流改善支援 現場データ活用を高度化（日本ネット経済新聞）
-   https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VTzF5TkU5QWtxQ2Rmd0U1WlctRE5SRjRlMHlyR3ZTZEZzTVdXRzdWbzRoUF82QmxIb2xPT1g0OWU1YU00QnhVM2JKeHlCamI0ampvNk1R?oc=5
-
-■ 日本の社会
-1. 伊藤かずえ、35年乗る愛車「シーマ」を点検⇒タイヤに“大事件”も、洗浄で輝く姿に「全然違う」（ｄメニューニュース）
-   https://news.google.com/rss/articles/CBMivwFBVV95cUxNaksyZEFUWG5PLVRYcWlpeGFJaW92OGJ1REY5Sl9uMTNFaWRLbzJvUWlWTEVBY3JhSnZzTmZUN3dsdi1TMlNuUzZFRU1wR2VrQWZ4dVBoTGNxN0JIZjduLUNJeFFBQkZheDZsVFAzaWF4VlJ5d2Rvb1Y1NU13eEFBYkJyYVdYYS1UOFFDTGNERGxvZ1lCS3haYTNLZHNMSGZTR0lKb2RrR2hkQnRlajRfQ3R3a0V0SzBudHlLTWhIUdIBsgFBVV95cUxPdHJHVUlIYVNCYWhGRnFDbDlFc09SdFlrYWxIMmpyRVlkZlUyREZDUWVqNGw5Q3dwcm1MTlpLMUtLdjNoczRHWG5qczZSSUJhSVJSSlMtSkhDNU5iTzZ6ckJTU1BpTGQ2VTVwTTZncnBuUTdBclpPdFBCMDNXZkFQNEFiVXBEU1pGX0R2VnpBcDhhNnNyZ1FPb2IyRWJUOFZfTHItcS1fS1B6SDU5Q1piam53?oc=5
-2. 仏極右ルペン氏、大統領選に向け労働者退職年齢の前倒しを訴え（ニューズウィーク日本版）
-   https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fU3hIMWI1N0lrb3ZMOGxxeW1DSVJtWGxESF9qVHJ1cXhTRlVqemoyRVFoaXc5aGVaeUZ5Tkc1RkZkU3NEcUFVQXBKTl9tSU1qQVdncnpOSXotUQ?oc=5
-3. ジェンスン・フアン氏、12月1日に米議会公聴会に出席…下院「安保上の脅威となる事件について聴取」（中央日報日本語版）（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTFBsaTdPSE4tSE1HMkJNazZKbXJEcTVvQTNia3I5di1LLW81aGVXWkhxb1pUNS1uS21wQVRUN0h0YjZSODhybnQ4UzhOZ29Wb2x3MnU2RTM2Y0RuVHJkUy1nZEJOM3c5elA3T002ME5DSXhZS0FaYVRfMnpWVXdpdlE?oc=5
-
-■ 政治
-1. 本日の朝駅頭☀️（選挙ドットコム）
-   https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tVlptTzZXTUptV3lnUGN5MjhYalpBOVFkNmlHX0drSFdxa2hvYXFfTG1veTRSWWhXV1czOXFfclFyV3dGR3RKM3dQOTJOdnlGUVVhWEdSWjhBWTctN1M4?oc=5
-2. 議会近し（選挙ドットコム）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLanVlTy1FWnBvWFlQdGFfUmFGNDJVRzdjNFl0QmZsSUxNVmt0NnhWM0ZORW0zdDdQYTR5OHcwT2xyQ0V4aDJOTWZoZDgwQTRTcjVXU3hZSThOWEtMUEE?oc=5
-3. 植田日銀総裁、政策金利を引き続き引き上げ－金融緩和の度合いを調整（Bloomberg.com）
-   https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkRFa3Faa21QbkRkWExHcWpzQUpobHpRTG1USXZBYy1ERzhGSDFzWUIzTmZEQ2R0aWYwNzIzWDhNTVJKOW1ocVE0RFBUblRjUlZvanliM2VoSWFDWjltWHR6QjZ1UUc5RHRRLW1HY1NsYzdoOFcxQVg3MWIwcFJnRWIxY3A5SmxYeTd6VDRB?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-18.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-18.mp3" length="1635408" type="audio/mpeg"/><pubDate>Wed, 18 Nov 2026 10:43:02 +0900</pubDate></item><item><title>11月19日のニュースブリーフィング</title><description>11月19日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Thu, 03 Dec 2026 20:15:04 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月19日のニュースブリーフィング</title><description>11月19日 ニュースブリーフィング
 
 ■ 世界情勢
 1. 米中ロ3カ国首脳、初会談へ 国際情勢担う地位誇示 異例接近、戦後秩序に試練（47NEWS）
@@ -659,4 +610,45 @@
    https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxcllieDM5ZU1GWnhtd3VkNXUtNHBPcW5Ga2hpMWs0VnpydmhPYlhwa3FSS3dQLWQ3d0xiaC1ocnJKckVHMDZDSDFJZVVKdEMteVhCb0FKNmlWUElKal93?oc=5
 3. 関文科相 政治資金パーティーを“後出し”説明 野党から追及やまず「情報を小出しにする姿勢は国会と国民を愚弄」（日テレNEWS NNN）
    https://news.google.com/rss/articles/CBMifkFVX3lxTFBCaENuTzV2aV9SaW9KV0M4RklBRl9fUUVuRWZSREtTT2QzMEN4RURIRV83d1loWHdWeVZlSldCR3lBNTVXLU5jcXlTNGhBVHF5TW4tTHpiemNxRV9Sei0weFo2RjRUVjlCZy02UGZ0c3pNY3RvQkVDT19pMnl1UQ?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-03.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-03.mp3" length="1660032" type="audio/mpeg"/><pubDate>Thu, 03 Dec 2026 00:41:04 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-03.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-03.mp3" length="1660032" type="audio/mpeg"/><pubDate>Thu, 03 Dec 2026 00:41:04 +0900</pubDate></item><item><title>12月4日のニュースブリーフィング</title><description>12月4日 ニュースブリーフィング
+
+■ 世界情勢
+1. 「力の支配」時代に仲間づくり 日本外交に「ソフトパワー」が重要、アニメ・漫画を発信（日本経済新聞）
+   https://news.google.com/rss/articles/CBMibEFVX3lxTE5yYTM1Z0doOHllVi1zTTZyRlBQeWsxaG9lNVc4NVNYUDNEdS1vaW1mbHZpb0luY2k0R3BOdFUtZkpvOFRQanRDNTNBa2ExTlpSd2N2SHhmZWJGMHltcjR4TkgwOG04TWtCUGN5SA?oc=5
+2. アメリカ国土安全保障省がロシア政府系テレビ記者を拘束（FNNプライムオンライン）
+   https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ua3pmcmdhZ3BXTkFKSWxSTkEwZnZPUTlNUnh5d3RTY29tTVdmdXBzRHFTbEdXQVhGUXF5YmFPVEZXTThYUm9qb0NrbE1EUQ?oc=5
+3. 核軍縮、厳しい国際情勢の中でも前進―核兵器禁止条約の５年間を検証（INPS Japan）
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWNfRFhoMkMwUE5ieFZfdUFidWFMbWhtazNWYlZyOU1YNHI0LUhYaG9WbnB2dzBqM19XRjExWjVyckJ1RXpVWU9ZdWJMeERnQmVoQUM3a09ROS1MSXZOR0ZpSGIwUm0xeC1KRWZkaG52b1dWVTVMUzhfUHZ5R0lWN0kwWGI4T28?oc=5
+
+■ 学校教育
+1. 全国中学生人権作文コンテスト 県大会入賞作品 | 学校・教育（福井新聞社）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iQWZWTFNYaDU0OG4yaTI3bG5XMktKTThhUDNCODFMSmZkcGNBdVZkNTVidDJRRkFDZ19iU2tvbUFjRGdkQjI1UnpSMFhCTDNfaTByN3NqQ0tJS1F5Y3c?oc=5
+2. 経営破綻の恐れのある私立大、「学生募集停止」勧告可能に…文科省・従わない場合は学校法人名を公表（au Webポータル）
+   https://news.google.com/rss/articles/CBMibkFVX3lxTE93b0h5R1JjY01KUnE1S083OGx6NW5mV0JHOUduRlkzOFIwR2xfYVB6SXhRb0ZsWnZwNDh4ckw0WnBpWU94LVRPQm5sc3VULUpwMUZqWWl1dEpoeFA3elZHM1pIUUxaYldWTVdrRjN3?oc=5
+3. みらい翻訳、文部科学省「令和8年度 次世代の学校・教育現場を見据えた先端技術の利活用推進」実証事業に採択（ニコニコニュース）
+   https://news.google.com/rss/articles/CBMidkFVX3lxTE5lSkIwbU1LVTJBVlZvQWZfaG5ISExxSWxzVUFMWkNGaVRCOXMwNVhNWGpnbko0NGpJNkJ5bzRsempDSG5vQUFIb2g4OG1kQTVfWFc2XzZqZkxmekdyRGp3bktwQ3I2aHp0dTZGemxtOVo4aW1WZkE?oc=5
+
+■ 倉庫・工場・物流
+1. 東ソー物流、ベトナムにＭＤＩ関連の現法設立（化学工業日報 電子版）
+   https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PZV9aRVZrS1Jfakc1LU1IdTVzSF9xNnVFRExVaWxKeDI1aUNDeXo5bDhPTXMtSC1ublA4blJGWjNMUUl1RGxHRENoak1pRXVkYzdr?oc=5
+2. セイノー情報サービス、物流ＡＩエージェントにβ版（化学工業日報 電子版）
+   https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NQkFHNGRUNEkxeVYxeFpnMTk3VldpVW5CT0VJdmtqX1dFaEctLXlvS09KNUtHbW4ydGRib19ZMVhhMWpQTWc1b050ZVpOcVRYNHJv?oc=5
+3. アステナＨＤ、中国・浙江省にＰＣＢ製造装置新工場（化学工業日報 電子版）
+   https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IQV95bkNUeXhHRWtpWVJMdmhhTXl3NnBVMkRqSGtDRHZtMnFtSWFSU2V6UllvcF9idUk5ZFVhUm9MUU1kRHRCanMtc0ExNzl4TXM4?oc=5
+
+■ 日本の社会
+1. 日本の外務大臣政務官、シリアの社会労働大臣と会談（アラブニュース）
+   https://news.google.com/rss/articles/CBMi4wJBVV95cUxOSmJjbkpjaWdGX2VGX3JOUklDTEQwSjkzOVd4cjVTVDB4UDVIZ0FvZHZfdzF0TzFTeEU4SE5icEQyVTBJaF90azREelJ5eFliV1UwdG9wWGxUa2d1NHlucUN0LUdqSXVvRmxGbTRmNlJ2WkZMNG5UNmpYb2FRbjhqMk03VVA2Ul9OaktxRV8wZ3A3ZkgtNGFEaDhlemhlc1Vwbmxpak92dnRTR0FrWWY0RG9qRWpDRVNsVHUxN1ZtWXROMUlqbmdCQ29TZG9Nbzg2aERWaTB1UHNvcU03UVB4VnN0dWxlcGtmckdXbHhhcXNCaE1SbE5Idjl4eC1KYkhWUVJabWpnanRBOFJIeVRJeWg0TDBQZEVFUnUtdklXU25MbWxFekNDaHg5cUFsVC0wMjZPM3NnVnZodUNhQU9tYkgwNHdPNTcybnZobjR1OWFGMndaVWcwalhOZGZIYV9iUlBV?oc=5
+2. 中国人留学生による無差別殺人事件、19歳の女子大学生が犠牲に…日本の悲劇は韓国にとって対岸の火事か（폴리타임즈）
+   https://news.google.com/rss/articles/CBMibEFVX3lxTE5TZFZHWElfM3ZPb2ZBdENnLWNXdS1ZRnFETlFMQmV5S2FMMnJhWjdXck1HaUxPZS13UURhUVl1N0dXNWptY3IyUFdjQlNXZjNUNEtRalB5LXVCRTFaWWpjcHY2T2NSdlcyRkNBVA?oc=5
+3. 【情報まとめ】JR馬喰町駅 ホーム突き落とし事件 逮捕の中国籍の男 来日前に「母親に暴力」 「男性だと自分も道連れにされるかもしれない」 SNS上には真偽不明の情報も（テレ朝NEWS）
+   https://news.google.com/rss/articles/CBMickFVX3lxTFA4MzdCdEZYRzJqYXZYZmRHOVhNVnk2UjRWUHlGczNFYXZTZUFGM0k4NjJESUlLQm10Yk96UHlsTy1lYXFGVHBUVzZMNURYWkRnMEZLSG10WWtsT3R6TENwOEo2UUFuQnZiSGgtTWRaaWQtQQ?oc=5
+
+■ 政治
+1. エマニュエル元米駐日大使が分析、米民主党が最優先で取り組むべきこと、過去の中間選挙からも見えることとは？（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTE9MLW81XzYxc3hkTW9LSWphZFRIQXI5MW5QUkRFX1k0c0MxcG5JamdTY3Z3UHdZM2VXMjMyNmVQeGVVR19yLXdQMWxDZWdhRlhXWkRWSk1kczUzTkVqLXBteG1QU05VSUZUeEFmdDV4dmFMYXBHMlZUWElrYkV5Zlk?oc=5
+2. 新水田政策要件の複数年契約 全中会長「ＪＡ仲介も対象」（日本農業新聞）
+   https://news.google.com/rss/articles/CBMiV0FVX3lxTE80eDVxMm1ScEswcGpVSGctVWVhOXhJcFpvcmx1d3F2SUp2dGx3bENuQ3JCRUxVNEFKdFh3Q1diUDRZTzh2dTVQYXVLbDZPU2Y1dGtVNHJpOA?oc=5
+3. 新水田政策てこに転換推進 主食米１割減目標堅持 ＪＡグループ方針（日本農業新聞）
+   https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ISGR2MWVSQzA1dHhZMEYtM2Itd1ZBb09fVDNCWmJuVC1QTE5qQWwzd1EwRDlxQlZVVkJqcWVHVGktZ0Vudk9uSDNaU1hnM2lXMmNDajNYOA?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-04.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-04.mp3" length="1649376" type="audio/mpeg"/><pubDate>Fri, 04 Dec 2026 05:13:29 +0900</pubDate></item></channel></rss>
