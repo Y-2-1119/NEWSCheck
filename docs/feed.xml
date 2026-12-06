@@ -1,54 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 05 Dec 2026 01:58:47 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月20日のニュースブリーフィング</title><description>11月20日 ニュースブリーフィング
-
-■ 世界情勢
-1. 外交・安全保障 第31回：防衛施設が地域経済に与える効果 防衛大学校の予算に基づく分析（MRI 三菱総合研究所）
-   https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCYTJCdFNEckhyeHV3M1FoRW53TnU3TU5vaWpOT3JjNXVON1Ayd3Y1YW94bmtzUkdNclNySHBmNnk3d0VxZi1jRzlybVgzaml6Ykd3N2Q5ZXJJNVNYNHpoV1lB?oc=5
-2. 重要鉱物資源の再創出 ―経済安全保障を支える資源循環システムの俯瞰―｜報告書等｜研究開発戦略センター（CRDS）（科学技術振興機構（JST））
-   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Vlp6N3E4RGkyenF1NF91NEhSaUJ0cFZfSWxjQjFpbkc0b2NSMU0ycE91VHotQkxSc1FURUUxWnlSbzgzSXJEdThpb3JBUE5wc1BiTXJnV2w0aFFUTVlESF85VUtFSG8?oc=5
-3. 米国家サイバー長官が退任へ、相次ぐシステム障害の中（Reuters）
-   https://news.google.com/rss/articles/CBMihwFBVV95cUxPeXJud2F0M3J4RllaaW5aUjhxd2RzbTRMOXBXOGxtN1U3bTl6UHBEelNlNFZDYzdQc3pPVXVOakdtS3k5REFVR2pWWjBJa3k2aHZxeEpjS252RjFxb0ZUNWxwT2Y0RWQxczdnWUJkM2ttci1KSlZDYTh3VW5rZkdTbUxKVldBeFk?oc=5
-
-■ 学校教育
-1. プレスリリース：［岡山大学］文部科学省・JST「先端研究基盤刷新事業（EPOCH）」のJASISコラボレーションセミナー及びキックオフ会議で本学の取り組みを紹介（PR TIMES）（毎日新聞）
-   https://news.google.com/rss/articles/CBMiaEFVX3lxTE90dXZFcXMzcjBMR1p1OWFkOTFrM2xUeFFSbmJfMER5QmM0Z2dydkEzaXlWekNwS1dQQ2R4MVBldjdMZ0YtTnhtQU94U2M4b20tSFNFZ1BWSmtFcGNsMi1wZ1haTm9jak94?oc=5
-2. 文部科学省、小中高生の「情報活用能力調査」の結果を公表 文字入力数は全校種で増加（こどもとIT）（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTE1KUFRuVDlNejFSRDB2eFZVVjVYNlNrQ1RmblJUaC1QQ05sV3k1a2FVcWQwU1pMejJoT1NFU3NMZzhaX2ZVcUhIQ2xadklfbmVEeVl1d2hPd2g2WGthLThfSGVfMGRHV3R0VG9ET2o2LUlueEdGV2tEcTNXenVWWEU?oc=5
-3. 文部科学省、小中高生の「情報活用能力調査」の結果を公表 文字入力数は全校種で増加（千葉テレビ放送株式会社）
-   https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVZ3U0MmJ2T3I0bDM0OXpvTDdaaEZGQUxfamszNTkxdmw1RGJoamlfVHNjSkY5ZUVJWkFhSTNkZnhrMEY0SzNkVnVZTlpCMzdMcTNUU2xFNUUyNnZaR2lB?oc=5
-
-■ 倉庫・工場・物流
-1. ケアリーバーに食料支援 鈴鹿のＮＰＯ法人、フードバンク倉庫開設 三重（伊勢新聞）
-   https://news.google.com/rss/articles/CBMi3gJBVV95cUxQNkhRbXlpWGcyV19RR2l2bi1adTBhTXlBSFNvNVVZWE53N0hNY2owUk9qdVBuREFhN2dGVzZvaUZZNGhLaEVEWFItQUNaM2lZODNoam1scy1kZjJobXlkTzhGQk5mRUtaeDFTUHhONjZtVTdoZDd1WjdKbmtnM3dGVUpxRVl5T3BhLUNZU3F4ZHZBS2N4ZTV6QnljdlVhUXBoN1k2X04wRy1PLUloeHFvNzkyT0o1MGZ5YzJIX095QmxlR29xd0l4dER2dVpuQlBteG1XQnRBYmJZT21JcXFMZjE2X2NoV2VuTVdHdTVLN2RGS1puS004Z0N6eC1HbUhfSFlob3pEN3lJYnpPZWpUeXAySjhCVlFzNEQtVWtBUktxcXJUS1JCWHRkekVDNTZ6Y19aMy1tQkZib1pwY1hRM2k4TVJIQ2VhbTRmUnlCSGVFT2F1cXhYY1VWQzdjZw?oc=5
-2. セメント工場内道路で大型車が側壁に接触 運転手死亡 病気発症か＜新潟・糸魚川市＞（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTFBFX25zaGdTYUlGcC1oZ2pFYnNQX3FKRXZ5MHNhTTVKRi1uYldlY1pzcWFEWlNRZm1rd3YyZ0ZPZ2hxN2U4ZTNhR1pVRU1vaVFIN2tmMTYwN1BvcTB3aWpsZFFGYlRJZFAtWTZwZHI1Tk02T09oWHVqejRRT1NpVjQ?oc=5
-3. 朝日ラバー[5162]：中国子会社（東莞朝日）の新工場賃貸借契約を締結 2026年11月20日(適時開示) ：日経会社情報DIGITAL（日本経済新聞）
-   https://news.google.com/rss/articles/CBMizAFBVV95cUxPeFU3eEFZNVhEbW1EOFNlV01NZmVVZWtlRDRaQVFKNHFCU0VjRHpUaVBhZmlseTdFM25yUGhOQW5jWFlTSUF0SzRqQmZHczZyU0FSZWRlOENNeEdNd3ByYXBfZUpBZFVuVEhlQnh4d2dodDlwSFFWcWNZUUhxc19DemxtTUt0Q2xuZ0tteUIzRXFWbjZQd3hldW81dldJXzlGOU1DR0F4WUgyLXgyanVwdVhVV2pJTFNWaGRIOXdtZVZaQzZCZjFkVmJwbmw?oc=5
-
-■ WMS・WES・WCS・RFID
-1. RFID電子ラベル市場規模分析レポート：2026年は5262百万米ドルに到達予測（アットプレス）
-   https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Db3ZqZFI0cFlGRzdnOUFicmw5SzNQaDlsZUhRZlFrcFFBTjY2U2ZZWjMteG5jbXRGX3MwRklwRFlCbi1ONGQzWkk4MWxNTnM?oc=5
-2. 埋め込まれたRFIDリーダー市場の上位10社と動向（pando.life）
-   https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UMFQ0ajFYRzBxbXlvOXlwSzVTMkc0cVBpSWZxUTNwaTlMaS1UOUtMVmcwR3FRenl2akRJekVmN3NDR2lQRTJqdklR?oc=5
-3. 『ロジザード25周年 特別編集「ロジザードZERO」活用事例特集』資料を無料公開（Excite エキサイト）
-   https://news.google.com/rss/articles/CBMidEFVX3lxTE9UdGFiWVJkS3dZRDBWVWRVbjZRVThDX3N5T1EtSUo3M0JfYkZsNVBGSmc4d1lUc1hFU3haUko3aHByb2lDU3l0Y2RDNUw5Y2tNR09MSXNzNF9RRUV5bldobmtfVTdLSmtFb2tUOWlFbC1lTzct?oc=5
-
-■ 日本の社会
-1. 「浮島丸事件」遺骨返還求める映像公開 韓国教授＝人気俳優がナレーション（聯合ニュース）
-   https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nS0x2elZja0VKdlQtQlJpYk81UENDeG9qNXljWkdOWnZsc25LeXUxRkJiaHJtN1QxbTVnWHB6ME1XTVhOTlM2ZWwzd0twczNFOXRrbm16V2NEZw?oc=5
-2. 息子の事件の被害者である15歳少女を殺害した50代の男を拘束送検 : 社会 : 財経日報（재경일보）
-   https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlS0tJbmg5eXhZVU5EbVRFZjd4cHRBQWR3aDFWT1ZIUi03ZDFaNHBzU1Ywa0dFeEk5S0JlemIxQWEyX1pOWUFfalhKR1ZrNURSdW5zSW5rOFEtellvVmI1M3ZuNA?oc=5
-3. ＶＷ、労組へ2年間給与据え置きや週35時間労働の見直しを提示（ニューズウィーク日本版）
-   https://news.google.com/rss/articles/CBMiWkFVX3lxTFBURUV6dm9SSlhwWEpHUVRQcUlENlFjTmJ0dFRsOXVnQTBGUEF6ZER2dzZxLTRSazZBdVgtR0hkNnN3Y2VxeVBkWExmWDhBUk1uYkZKcThpMTBfZw?oc=5
-
-■ 政治
-1. 岩手県議選奥州選挙区 菅原亮太氏が再選出馬の意向（岩手日報）
-   https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MX19yOVpSMVU1b24zcFB1TXp5SVJtSklWcDZoV3JOTjg2dG8tRldlaUtVcDNjQjlaWEswODhnaXpCaHhXclRTNDRxNnE4Uk1wZzlYZVBVWmZUaGZWYjI1YnpR?oc=5
-2. 砂川高生が市議会に政策提言 街灯増設や空き家活用など43人が課題解決を訴え（北海道新聞デジタル）
-   https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uNEtuSWx1eDZUV2tuNFNKUFN5SXlWMHBzT2hKamZyV2h1b29RaFVDcjNyRlFqODEtcktjU3B4X1dWTHRScE16bERRUEYxQVNwelVuUFJMY2c4UQ?oc=5
-3. 南ア中銀が政策金利据え置き、利上げ支持派と僅差の決定（ロイター）（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTE9NdmdpNFZxaWR2Q280cWJKcGJkdDE1V3NNa2E2OTVqNTNWSW5nTjJQM25MMVU1MmRLdUJoSFhLRjFkVjVoTFJLMjFZV3VZM2loM3A2RGFPUnZTWDRFb1N4bURWYk44cVJSWnhNaXBzNzFBbWd4UVk1TTlFa2JpQzA?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-20.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-20.mp3" length="1722096" type="audio/mpeg"/><pubDate>Fri, 20 Nov 2026 10:21:15 +0900</pubDate></item><item><title>11月21日のニュースブリーフィング</title><description>11月21日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 06 Dec 2026 01:04:40 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月21日のニュースブリーフィング</title><description>11月21日 ニュースブリーフィング
 
 ■ 世界情勢
 1. 米中ロ「外交史の重要な１ページ」との自賛に…国際社会「歴史書の小さな脚注」と批判（ハンギョレ新聞）（Yahoo!ニュース）
@@ -649,4 +600,45 @@
    https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sOXhabFA4REZRc0pCejUzTGNGRnNESWQza21nTFRCdHU0TzNwMkVLRkhmdmFIVWZDVlBmN0c3UUhwRFJCREo4d09wdEhxUElhZXl2WXFJaW00d2NBamQw?oc=5
 3. 今日の朝宣（12月4日）（選挙ドットコム）
    https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pRkFxVnVkaXBYVjgweEdkT0V4aUNpUFhHMHlreGNweXdJLTg3a21GTXF4RW1FMkZubi1SVHRkdEZ0VWhkWFJMNlRYNTl4VFpBc1kwZUh3RVd6X0tJdHpj?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-05.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-05.mp3" length="2116800" type="audio/mpeg"/><pubDate>Sat, 05 Dec 2026 10:56:34 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-05.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-05.mp3" length="2116800" type="audio/mpeg"/><pubDate>Sat, 05 Dec 2026 10:56:34 +0900</pubDate></item><item><title>12月6日のニュースブリーフィング</title><description>12月6日 ニュースブリーフィング
+
+■ 世界情勢
+1. ラブロフ外相は、ロシアの外交戦略を「我々を放っておいて」というメッセージで要約しました。（Laodong.vn）
+   https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjJBSjBmeV9iZkVUYTljQUV4Z1Bsbnd5RXdDa0dqNzVIWEIza2E5RVQ1aHQtRkE0TUp1a3NNZkhGZHRldTBub1BPdDZfSTRiYnAzN2ZBQ2ZSaGlzSlRIVnNkQTlfbmtFdl9FN2RfM3QzOTlnSS1KMGdCLWpGM2pXcjlOZFg1c09tUzNYMWdVMGo2b2JUWDB4cUtiYmhnc2E4bEN1ZG1RZlVCbTk0ckctRmtnWjRBeUFyMnBR?oc=5
+2. インドネシアの外交官らが市役所訪問（株式会社 三陸新報社）
+   https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4SjJUcFE5UC0ydkRpMk9kdndaSkRMVmNYNzBkM3ZCcVgxdkJaTkhFb09UNmRmSEN0XzJlR1ZMZFJNMXl3WlpjengxLXNIakNVSk03WU5ERi0?oc=5
+3. 日本とウガンダ、驚きの“外交交渉”に反響「本当にすごい!」「これ以上ない瞬間」 在ウガンダ日本大使館が紹介（オリコンニュース）
+   https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIWWNRY3VTRlJLWFlyZEJkY0tqdERqbkFZZHpMRWlxa2JROWo0WWQ3V1JnUjFoTXB4NU11ckV0aUFhREIwZEhJRHA2RGc0b0RkVzNLNVJR?oc=5
+
+■ 学校教育
+1. ＜学校教育問題に関し、重大なご報告＞教育問題に対する調査結果 要は、学校は治外法権社会？（選挙ドットコム）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzYUdzczVnaFRLUEE2S2p1VzF3QnpEclB2WWFzei10a1VsaEhmamVucmxPWEp4SDhHYnRqUG9Nem1UWG54NEdMdTBucVJxb1QtX2pTWTFDcFk4MUx5bFJV?oc=5
+2. 脳科学者・茂木健一郎が指摘する日本のネットに蔓延る論破文化の正体と学校教育の欠陥（ライブドアニュース）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xZTZOWFVMLUdjU1dfTDVWc3RBWnVHNWp2UGxpVm54SmdfM21iLTJnNUpBcDV0WXIwVlZhcTVORk8xaGhyM3Vzell3UHJhbXE0UllrVGlNNzhzaFpvdnVF?oc=5
+3. 東京学芸大学と朝日新聞社・朝日学生新聞社が包括的事業連携協定を締結（Excite エキサイト）
+   https://news.google.com/rss/articles/CBMidEFVX3lxTFAxM0lzcEpMSDFSRFM3c0JtSzZVLUNHZUpxRHhZN3AtcTg3WDBPY205MklieDdQZVcyOWtjM1AtZ1YxUkNpTmo5ZU5lbnZjY3Q5cmxhNTFKajktRVZQUWI4VUkteEtidFFOLUtxb1ZvUk1ZMlBM?oc=5
+
+■ 倉庫・工場・物流
+1. ＜百花繚乱の肥前＞伊万里市・大川内山の虎仙窯3代目 川副隆彦さん、休止中の工場を引き継ぎ生地生産の拠点に再生へ（佐賀新聞）
+   https://news.google.com/rss/articles/CBMiVkFVX3lxTE52eERoYzFTYXN5eVg0aFZwaWk5NFlvNXlpTnJDaFkyaU55aURodURJbld4QXNKN2Y3a1phSzdOcjIyR0toRmtrd1ZrOGhnMDVkeHdWbkVn?oc=5
+2. AWS re:Invent 2026開幕…チャットボットを超え、工場・配送・中継へと進撃するフィジカルAI（BigGo ファイナンス）
+   https://news.google.com/rss/articles/CBMidEFVX3lxTE1iUGlRSHJZUnVpLW50MHl0LWlfTU5LWnl0eTZNNmRHOXRLazVxWWlxYUNvVC0xVXNTVF9IM29NMjdTY0NZaEZkTm90UjhiNjhCemlPaS1HQTd5VUl2ZUo4WWphaDJ6VElDMHpGVFlpRWptMzZa?oc=5
+3. Amazonの物流センターを訪ねて…ロボット5,000台・AIが梱包まで、在庫は50%増加（BigGo ファイナンス）
+   https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSWZEZGhxaVhNN2FzbkpNaS13X1hoNmJIX1YwVlNJWFY3OHR5QmdCT2RsdEFiRVU3QXZYbHVNV0ZUX1lGdlVwN25NbWwycG9SNWQ3MEZ5V3J0ZWZ0Y1ZZYmxWbTJzQy1tWmtQYU03eHBOMkVF?oc=5
+
+■ 日本の社会
+1. 大谷翔平の口座から送金を受けた賭博サイト管理人「年俸からすれば大した額ではない」 水原一平事件を追った水谷竹秀が聞いた衝撃の証言（双葉社 THE CHANGE）
+   https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZYVJiZ1V3Q1RFa2xZVklhNlNGZU1LSFpuV1paXzdJZGtSeGFzVE90ZjZqMFVPc1BCQjFieUdUU1FPcGlJS3p5QmFpdFFWd0VuQkhRcnN1VQ?oc=5
+2. 《銀座スプレー噴射》30人負傷も逮捕の中国人男性がまさかの“不起訴”、「国外退去」識者たちが求める真っ当理由（au Webポータル）
+   https://news.google.com/rss/articles/CBMibkFVX3lxTE0tUnNISmE5Y3RBVWI0R3VBcHgtcjhVa0hvbGJ4blBETmc5Y2VDWWFua3k3ZDdDdU85ckZrSFhLb25TckRGMV9la0JjdndhOE1fWDVXdFRYZkNzN3gyVzg1VngteUExTGtPMUNFS3ln?oc=5
+3. じつは「生麦事件」がきっかけだった…日本初の本格的な洋式競馬場「根岸競馬場」が横浜の高台につくられた「意外な理由」（ライブドアニュース）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTE02amRERjdnTEE5aC1wR0N0ZGxkN3FlbVU0S0pOMkxhd0k4djcxQXRYRDkwWmJQZk1NSmloN1NvRWlJS1l0bjdLYlhOb01QdDBaUV9CSVozbkc2ZEVsaVE?oc=5
+
+■ 政治
+1. 🛡️重点政策シリーズ第7回｜災害対策災害の少ない、災害に強い直方市へ！4年ごとに発行している重...（選挙ドットコム）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTE83WjdzWjJKcFFleVhvcmwwOHhWNS1GY09UcXlBak5tWUl1TVZ6cnZfMXY2b0Z3QWQ1d1NZeTh1VXlEUmZCV01qUE1YbHRPZWY3TXRaRW1vbXJxT09Pd2JJ?oc=5
+2. CES 2027の政策ステージ、焦点はAIルールをめぐる国際競争（K-EnterTech Hub）
+   https://news.google.com/rss/articles/CBMiakFVX3lxTE5FS19OVDRkX0c0angxdUstbk43WUJpMzFGWkU2aEdPQVh6OHJvbm9PRmFVMi11OVFDUnV2UHFlUll1SUl2b2hXemlFeDd3T2pxTHlBU0Z4Um50Rm1kbkNKbDV0TEpiZzlOTEE?oc=5
+3. 【いざ出陣！】三島市長選挙 告示日・12月6日のスケジュール（選挙ドットコム）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tcThhU2pWWlRZakF3Y2NxVzNDSVVETi1aa2x6Zl9iOW9rcGtORkV6aGhnQXE5aXhyQlRpOXI5XzJrQWNyX1l3UXFOeTU3TnZGSUh4VUMzOU1Remo3N3c?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-06.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-06.mp3" length="1973520" type="audio/mpeg"/><pubDate>Sun, 06 Dec 2026 10:03:10 +0900</pubDate></item></channel></rss>
