@@ -1,54 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 12 Dec 2026 10:12:46 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月28日のニュースブリーフィング</title><description>11月28日 ニュースブリーフィング
-
-■ 世界情勢
-1. ロシアは情報セキュリティに関する西側諸国との接触を回避しないと断言（Laodong.vn）
-   https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVZwSUtGOEVQcDVSWkI2YmNNYlhwVVRhclZYOUZhdnFNeWtfSF9TT0UxT0U2WVhmblFQYkpZcjVxc3F2SUlfa0IxSzFrLThsRXQtY3ZLQlg0bnZjQWJYSk1sR1VKeTNhQ3lMOG14WmZzWThyVjhXeXE0MEU1bXR2ZjZLT2NYdmc4RDkwSk5HTnN2ZVlLZWJpbTRCRV9scWVnV0d3U2s2Z3hUTmdGcjdoV1hmVGN3Ui1VUDV3QkdyanlscGtx?oc=5
-2. 【ウクライナ南部停戦１カ月】米大統領妻、裏ルート外交 立場に差、異なる合意文書（沖縄タイムス社）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vWTBBck9NRDlmcXdJaFM5VXRvdklpNHQ2b0RXRXlEYXRhOExaRnU0N3dReVBIcXhPUl82c2RiOXV5Q0NIMFBjcTkzdHRmY2pJVHJZLV9td1Y4SW4tU1E?oc=5
-3. 【ウクライナ南部停戦1カ月】米大統領妻、裏ルート外交 立場に差、異なる合意文書（信濃毎日新聞デジタル）
-   https://news.google.com/rss/articles/CBMia0FVX3lxTE04T0tIYXdXMTE1LXhwV01RVHVwUGc5NUZjdUJiRy1Ed2Z2V09QSmk2THdGYlVQb2JwVERuMzdqN3psRHlZVG41Y2VSdThNSTAtLW5VTDFIOWpUdmxtLWpvdXQ5QlRJR05oLVJJ?oc=5
-
-■ 学校教育
-1. 文部科学省がJAXA宇宙飛行士候補者の新規募集を予告 2027年4月頃から（ｄメニューニュース）
-   https://news.google.com/rss/articles/CBMiekFVX3lxTE9qQWhDNTFuSWNiNUJZQjRRQWZuUWtsTmg0eEduRTh5d291XzZsNmk3YzNFTnE5WDJZT3ctcjN4cUxnbHRvc1JtUDV0dkRISkRucFlqdVdRcG1Fc3dCeGFEYjQtblBEVTRCZUMySG1kSS13a1FzNTdIaFhR0gF_QVVfeXFMUHVFenBjUjZKcl9sdWhrWmdSVEVEWUdxOXV0dzZxd2V0QWVtTXRfbzQxRnhHZXJrM0xLdUJuYzBrbUUwNWw3endDSUt2d1Vyd2VFTWRUZjdlTmE3ZjFRel9BSHlucGdIQWNmQUFsVi00TkZtcFk1eGNQc2Q3dlR2RQ?oc=5
-2. BC政府が教育改革に着手 SOGI123廃止、レターグレード復活、国歌斉唱など（https://www.japancanadatoday.ca/）
-   https://news.google.com/rss/articles/CBMikwFBVV95cUxQZzZqd1FuTWpESE5odnNEaWQxaE1POUpya0Ntd0pyVnQ5NXRMU3ZMcTMwODBnRjd0Unl0RVc1Z3FBc2FvVEEyV0dBaTB1Z25UY3pabFlKdmZkZ1FyUndBZzJQeEZPNUk4bmpDd18yMjd1U1ZWam8wWmZUblNNd0tfZng4RngycUJZalNhWU1LSG1XdjQ?oc=5
-3. 文部科学省のシステムに不正アクセス、個人情報などが流出した可能性があります（やさしい朝日新聞）
-   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RUDFQeG9rb09ZZTVlUzF3SWxqeTBTZ3VGOTZfVU9WRjJlTDV5OWQyWFF5bks1X3FlVnQxaDlLSHU3TzhYeDhlYm9tRk9RS2gxdVVieEtUSU05OVM5M3ZKdWxMTzRwTEk?oc=5
-
-■ 倉庫・工場・物流
-1. 「からくり」で工場カイゼン トヨタやデンソー、展示会で生産性競う（日本経済新聞）
-   https://news.google.com/rss/articles/CBMibEFVX3lxTE1hblAtSXdZVEVfT2pFWG4wYWFHN0JGdjhFSUE0U3pzUWVzY0gxTnpzdjhVZXdzZE42Q0x1M1FWM29tQjd4MEFZakZnajhsUUlpbk01Qll2QXZ5ckNjTDFHazJ6ZXlhWFJIdi1qUQ?oc=5
-2. スリープ・ノー・モア 不眠工場 (2026)：映画短評（シネマトゥデイ）
-   https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fT0tuSGg2X2FRTkhSeTVjNWYzLW85U2RYX2xUTmQ5bnJHYm5HNWtkaVJkaVhVUzlMWXJkVnlrQTcyUU1uTnlyREp1b2tVV0xiX2RBazN0Vmt6RU5j?oc=5
-3. 【フィジカルAIの事業化戦略】アマダ・日立・パナソニックHD、工場の自律化と熟練技能の継承へ（財経新聞）
-   https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SaHpRdmZoV0xac3RUSFQtdUhiRHNCT0luZUNVS0dYX3RHZ2ROVkh6QjJ2M0YzZy1SX1ZNLVIwNWdQRGJDOUIyYzFZdHJldklYdkFyX0NXMGdWMl9oRl9hYndLc9IBaEFVX3lxTE42eUFIbWljZVpzNDJsWUNva2RwRnlVUjVCVzZzaktZN2xrOUxkS2c0b0tva2xHamN1NTRBaDhYYVFZeElwMnZtTndtNC1ZVjJBNzFBTFZFQl9NaFJFN3ZKUHpQcjV3TGI5?oc=5
-
-■ WMS・WES・WCS・RFID
-1. スクロール３６０、配送先と希望日から出荷拠点・出荷日を決定 月間約50万件の繁閑差に対応（コマースピック）
-   https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zUnNzb2hoNWdMY2dRMHFwVW1xYndqZVh5anJNVjdzLUM5ZW8tN0hWd011MS1pUWpESDRzdFVPQnFaUno5U05KTElvU3ZVNmU3d0FlaWNRTQ?oc=5
-2. 物流倉庫の外国人材、受入れと定着のカギは？特定技能・育成就労の最新要件と教育事例をまとめた無料資料を公開｜船井総研SC（PR TIMES）
-   https://news.google.com/rss/articles/CBMiakFVX3lxTE1BOWIzSzRTdGEzRjQwSS1JQ1V2RnQtWlZDNjhLWGNZSXdSRGtmLWs1SERwN1Fpek1xMHFJNGY3S0xKTlZqV2JLMllYVVBCS05FMG1ET2YxUXRveEVVakVBbF9rb2JTT0tBaHc?oc=5
-3. スクロール360、WMS刷新で出荷波動を吸収（LOGISTICS TODAY）
-   https://news.google.com/rss/articles/CBMiSkFVX3lxTE5pVlQ1bWlaVHZ2eFMyRTdzUUMzSFNrUHduMXB6TWFodDJLNUJiTmUxcnVzT05lUWltRGY5MkNfZThpaWxaVW5CWS13?oc=5
-
-■ 日本の社会
-1. 労働生産性を底上げする現場のエコシステム（TVer）
-   https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GVkRMNGxFNDQwSTQ1QXYtRmRmN3FqMVVYUHBLZ3FLMTBfOTNIMG5wZHZZY1YySGVDcW93RFA4clczelJhd3JyaGNtMA?oc=5
-2. 36年前の“長州力・北尾光司事件”三澤威トレーナーの証言で浮かび上がった“狂犬”の存在…新日本28年ぶりの十和田大会の記憶【週刊プロレス】（BBMスポーツ）
-   https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wczV2LTlzSVQzelUzMEFfNFBWQ2NIWTZnMi0wTEZYSHRnSEtNWm1LQUQ5b3llUmJDOEVMVTNZbnpJYmVIQy1GRmxMUzBFZHV0LXRoTjVxQUtoUQ?oc=5
-3. 「あの人は一生許さない」西武時代に江夏豊氏がライオンズ黄金時代を作った日本一監督を激怒させて2軍落ちした“都市伝説級事件”の真相を広岡達朗氏本人に聞く…そこでは何が起きていたのか？（au Webポータル）
-   https://news.google.com/rss/articles/CBMibkFVX3lxTFB5eENuRThTSm5veWt4MHE4elBqNXBjY2lOVC1vRklkTWUxTkxPQ0tJLTRjRW5jeUh6bHV4cTluWHBmVWtiUUdsN1FPSEdJX2dITExTV1NYVkVvTG82aDN1dlJScU11ckh2QVNwQzR3?oc=5
-
-■ 政治
-1. 台湾で統一地方選挙投開票、2028年台湾総統選挙の前哨戦 頼清徳政権に中間評価、焦点は台北市長選挙（日本経済新聞）
-   https://news.google.com/rss/articles/CBMibEFVX3lxTFBINkZDWjB4TU80Tkt5R2FNTUNhMUwxN1VKWnljcU1XX2x2MWRIR1E1WjdPT3dRdU52VzVyZ0NmT3lfcEJaRjFndTNneWhNSk5wVGk4TktDeGFzdlRYYTNwY1F6Rkh5RlJ6dFdLSA?oc=5
-2. １３人出馬し「再選挙」となった福岡市長選、２月以降にずれ込む可能性…「市長不在」長期化の恐れ（読売新聞）
-   https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wUkhmX2lvTHgyYXBnWEJodVpLdXlqVlNWSHhhY1Y3c2FfZHZBSjJIbWtVZk1CRUlKQjNXck9pbkNLVWhZRzk3VDFvdUlBRUFBMFdnUVp1eDA2bG5UWVBPNjlwUjJTZw?oc=5
-3. 問題だらけ比例定数削減 多様な民意切り捨て 制度の根幹崩壊、国政のパイプ細く 2026.11.28付（公明新聞電子版プラス）
-   https://news.google.com/rss/articles/CBMibkFVX3lxTFBzbFZVR292eXM3bERqeU1iWGRiNXRrdHhOSHEwQWo5X193MWJoTHMxZlp5amVsdTZZU1MwcmJjX2tSRGZraFpyNm5CcUV1VWhHRnZ3WFdtaC1mdTJ1YlZKTWFzN2txTG9iV2hVdExR?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-28.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-28.mp3" length="1705392" type="audio/mpeg"/><pubDate>Sat, 28 Nov 2026 11:03:01 +0900</pubDate></item><item><title>11月29日のニュースブリーフィング</title><description>11月29日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 13 Dec 2026 08:01:00 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月29日のニュースブリーフィング</title><description>11月29日 ニュースブリーフィング
 
 ■ 世界情勢
 1. 豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦（金賢）（Yahoo!ニュース）
@@ -625,4 +576,45 @@
    https://news.google.com/rss/articles/CBMib0FVX3lxTE9oRmk1XzJpS0lrUEVxaXFicTV0VzhTcnNaaW9DODkwd0pnQVhvRkpJQjd2NFVBa3BQWkRhU05sU0pHTjdXY056TmZRelZFYlp6N1Y5UkZ3NGRlVVhoSUdnME5rOWZKVWpNM0Jnb0dUWdIBd0FVX3lxTE04N0drLThDRjYtaHp3ZGpYcTd6QlJVd25pak8wNnBqTGYwcE04WjRDUEtzY2JnVDBYdUhuXzA3eTM3OGxTdmo5ODJQZTRQMk9PVkdqZEI0RE9iSTRpbG9KeE1vbG9fcG95RnY0MkhTdmM4S3k1Wmgw?oc=5
 3. 強盗殺人事件の容疑者、かつて登録者10万人を抱えたユーチューバー？韓国報道番組で知人証言（ｄメニューニュース）
    https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkgzQ2NuT1RYZkdaQ0pZSWs5ZndCZGhMdTJfSmcta08zMzBWQXpuYkpZOS1PRTcyMWRMbTdneEFuZGxPb25vWUJRZXZrNHY0RW1VWmpUY3ZnN3ZCdFlwZjlLZTNMNFFMNmRLcDJrS1dSckxrMmNKSHZ2X010dWpOS2x5QTBFa09Ka0cyN2YtN1FNYmc5UXBZZ21B0gGaAUFVX3lxTE9GSDNDY25PVFhmR1pDSllJazlmd0JkaEx1Ml9KZy1rTzMzMFZBem5iSlk5LU9FNzIxZExtN2d4QW5kbE9vbm9ZQlFldms0djRFbVVaalRjdmc3dkJ0WXBmOUtlM0w0UUw2ZEtwMmtLV1JyTGsyY0pIdnZfTXR1ak5LbHlBMEVrT0prRzI3Zi03UU1iZzlRcFlnbUE?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-12.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-12.mp3" length="1315008" type="audio/mpeg"/><pubDate>Sat, 12 Dec 2026 19:11:44 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-12.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-12.mp3" length="1315008" type="audio/mpeg"/><pubDate>Sat, 12 Dec 2026 19:11:44 +0900</pubDate></item><item><title>12月13日のニュースブリーフィング</title><description>12月13日 ニュースブリーフィング
+
+■ 世界情勢
+1. 米政府、先端AIの「ソフトな国有化」を検討 トップ研究者は安全保障審査で足踏み（BigGo ファイナンス）
+   https://news.google.com/rss/articles/CBMidEFVX3lxTE1BUXdfdU9NY1ZvV0VGeE1LbjdncHhCYmpYaC1ENi1ONnotVEVIXzN6Wm1weS1XTE1BbzJXelFVYVM0N1Vsd1diQVBNdE5HanZJdVhURTlrV3V1Mk9PVkpELWRrZHk2SnBMU3l1WDNiTFBSN0kw?oc=5
+2. ルーマニアとポルトガルの大統領、ブカレストで地域の安全保障について協議（Informat.ro）
+   https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVEzckJsTXVnM3VjSWFrNGZGSVByNkRFQXk0ZlU4aGVBRHppMmZ5SXl0aC1xb2Y1SF8wTmhFRkhONFdVSnBObXpmQWdTLV8tbkF6YjZPS082b1RYY19neDN1YVVTRnNNcTVyQ3lUTmNzWGhLMWU1WHpHWE04S1RLWG9iTFdxQk84cGMzTEhfSms0MEdQR3RuOUVZUmxpdWJUellfZHU4ZEJrZ0xjeVRhek9acUpCVU9YZkNUUUFqUQ?oc=5
+3. 杉村太蔵氏、防衛費増大の原因に「外交の失敗があるんじゃないか」高市首相の責任を指摘（日刊スポーツ）
+   https://news.google.com/rss/articles/CBMilgFBVV95cUxOd2cxVXc3cl9ULVNQUFZQd2xSQXY1LVBfdmtpRnUyOUxpVkpFVTBzTmQ3YlhQeE5lbmpUOWNLa1VoRHZEWE51dmp6U2VsaGswd2x5T3A1bmFMcV96OWFSeld6eFhuYlp3N3pQLUotaU5tc2psQVdrbi00MzlLT3BidkplX2tfYTVyeWlqaFYzY0lqUXkyZ0E?oc=5
+
+■ 学校教育
+1. 保育士や管理栄養士、理学療法士…中学生が仕事に理解 福井で進学・就職ワークショップ（福井新聞社）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSUHk0bEgxU3dhQ0lOa0RMN2p1alVqcHNtX2VEMG5aMkg0REpSTUk3QlNSd0duaGNwOG1hT0ZveHdtdzhJd1ZtNTg4eU1HNWRMekhaSkh0ZDNpZnN5NHc?oc=5
+2. 中教審が「教員養成改革」答申案、“免許取得の負担軽減”などポイントや疑問を解説 明治大・斎藤一久教授（胎内市出身）（47NEWS）
+   https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxeFVnRVp3NHZMUGlwaUNxNXNVWlRRM2t6YVNYd0pmeWZGc0MtU0xoRHBtWDZGMU4taElaYThxQXlRUnhiLVVLTkJJbw?oc=5
+3. 「大学をどう残す」岐路に立つ地方私立大学の模索 公立化や共学化 地域に必要な学びの場とは【岡山】（RSK山陽放送）（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWC1CSm9xejBFX25oSGpFTU5rRDJKTm50U1ZQa0JMWFlhVjE1NXFzLWhvdEZkUzhQb0xicHdTMmZ3Ty0zOTF2RmtMTWdQYV9FSk1IREx6TWltYmxrUU44QVRnSk1XNlhCX3FUbHB2dURkWi03c3MzSHU4T29SSG8taEJQX1BGdml6?oc=5
+
+■ 倉庫・工場・物流
+1. 宮古製糖、3工場で今期の操業開始 サトウキビ19万トン超を見込む 社長「安全第一に操業したい」（沖縄タイムス社）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xbW9iV2R0bE1XbVo0aXVzZkhJQW56cWs4TzRoVDlzZ1RCa0JkX1BmOHpFOWhXekptd21OV05LbFdPNElnYlJURkpRNEJtTjlVUm5UREpGVjVCMEYtYmc?oc=5
+2. 再処理工場の完成目標、２年程度延期へ（京都新聞デジタル）
+   https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVRXBOQ3lGSFlrZWJ6Z1R5SkdjZzF5dmhFMEN3VW5Ma0NLRndITmZEX3RydXlnNHYzdzl1Q3g3NUk1MGk4M1J3b1QxSXFXV1BwNkFieE11MTI?oc=5
+3. 再処理工場の完成目標、2年程度延期へ（ｄメニューニュース）
+   https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ3QwdXgyTkRxSENkQ2NPSUo2Y1JBYXpqM0t0SzAxenExbUhMZ3MyanBDUVlCTGY4bjhKZHFveFRjV1VsQ3g2Q3V3LXlIR1pvN3RTSUpILU52MFZzLW5QRlF3eG1OUkxrVkZwdW5YM29DRW5TS2hMa1NiTTg4NHlycFgtUHlhdms1YnfSAY8BQVVfeXFMTlMwY3hYellqZGRoTlgtWHJhemFabEpVaTZVTXhuTmJuUGJwYTNCd1A0NjBiWjRxcHlpakNsMmpsQ3EtdVNBaU42cTVKbEtCdk1VVGxMVlk5LUlHT2tmNThFNEpKS2RfMFFvMFRURlRHRkEwSmlGVzFVa2JDczZ3VHZ0SjJ1MnAzWmxuSEsyYVk?oc=5
+
+■ 日本の社会
+1. 「南京事件」から89年 中国で追悼行事 現地の人から日本に対する複雑な思いも（UQライフ）
+   https://news.google.com/rss/articles/CBMigAFBVV95cUxQNnN5bFcweTdvSDlNSW9sVlNKOW5oUWduTjZSOEJzdXJhQXBOajNxR25lelZDclhZclR1TlhiYzFTTTJiaGxabXFwWndpLUszVTViTG1HQTg5clhqQ0tPV1VZSkt2RWFhMVFPMjkzUWRnU0FtM0o0dy1CVElSOWtoZA?oc=5
+2. 「南京事件」から89年 中国で追悼行事 現地の人から日本に対する複雑な思いも（日テレNEWS NNN）（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTFBOcVdrbVdkd0k5TFJkWU1sUEEtLW5wajBQN1hRVmF1ZGZyM0JtZktWYXZ6Y3ZMeDRucUE0ckV4ZG00RnIyY1QtSUNRMkpFLWRkMHc4SkpKQmk1ZUJPbThoUFJDR2NhaHpHRVlOa1FEcVRxM1p4Y05NOXYtWk9sM0E?oc=5
+3. 南京事件89年 中国副首相「日本の軍国主義の復活を許さない」（毎日新聞）（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTE13Qi1xRHV4MHY1ZWlFQWFzS2djYnN0b2o2S0Q1ZnpNNGlGRFVRQUJXX2ZkRm1NdS05LWcxQlZvUGd3ZjFZMHBlVjN6WkhxWlg0eGRfS0ZZVzA0QTJTM3k3U2d5bndxazk2MEh0SFF6b1JFazhzblZVd2xCLWVDSU0?oc=5
+
+■ 政治
+1. 米中間選挙 民主党は260議席獲得 下院の議席確定（テレ朝NEWS）
+   https://news.google.com/rss/articles/CBMiekFVX3lxTE9xcUdETmduN3lrRF9faHl3VUtWV011VlRBUUpfbTJLMVJZNV80U3NZYklhVlI2WldqUDdZb2VLbGVvQjJ0VTBfckxzenhRcEN1ZkFqWFkzMXh0bnd1azY0SHEyTGdtZnNXYTM5Nmx6b0V0UlZVaDNFZDJ3?oc=5
+2. トランプ氏、自身の政治資金団体に監査命令 中間選挙で巨額資金浪費か（SmartNews）
+   https://news.google.com/rss/articles/CBMi9wNBVV95cUxPZFNMYml4amd0SVZsNFEtdUFVWk5WWWZldWtJaEpnZnFsdC1UemZmdWZnU1BGYVY5dzZrWVU0aTlsZWh0Rmk0ZWR0TC1uYUlTUDlndjFYemdMYTkycGJCeDJSOUZOejVaZGNaVTdxN19pWkRmRmxYV0M2VVZ2WVRWMm1BallUaFBGVFN4NG5RNVVERUdiVnh0Z010dktuUWdvSGRfLTcyZm9uZUxBZ0xDZkstWnZHM284UEQzOTQyNHJIdkVmLXExY1htdUJpSVlqd3lNZTAzZ2RWVDVjb1EyV0NaUXI0SEtHTHA2dUZIekdrWnZlNXJuZDRqSnNhcXpzcVA4YXpNT1dCX3lNWlVHd1gyUW0zR0RFR0VoTi1nMUN1OFZ1TnFzNHNFLXFvYWZESl8ybVlTZlZjTWpQejR3Z0ZFQXFNdjhrVjRxMnBxdVo2bUxveDktSEU0OHBXU0huVTZoTmk2SWRfX0tJRHQ5c2VjQzNRLXc5enp6bW1XX3A1ZFlOOHdodVpYZVp0RGI3QThONkc4VXM2ZWdURDF1UXVEXy1DNzJMb1ZUUGZORTBvQVNsX1NhNTBjcVF1X3BBYjZ3bGxVX2FXVnBjU05BTlNiSFRvazFDcmYyZHdKajRTckE5ZTc0Z29xR1JxeHhWOFNhNDliYw?oc=5
+3. 北九州市長選挙、立憲民主党福岡県連が独自候補の擁立を見送り自主投票に…推薦や支持の依頼なく（読売新聞オンライン）（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZGxIbTZOSE9rRzJRa1A3OFBaR2VDZkVmQWk1Q3h4VHRxY0l0R2RBU24tZVdvTHUzZTNFemVDRGNBUEpGb05Rc2d4NEJUT25NN0d5WmtscDU0RldHVk9FaC10MktXa2RwWm9QSzhSaHVzZ1l0bEVyWDZXVC1zSWM?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-13.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-13.mp3" length="1903680" type="audio/mpeg"/><pubDate>Sun, 13 Dec 2026 17:00:09 +0900</pubDate></item></channel></rss>
