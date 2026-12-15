@@ -1,46 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Mon, 14 Dec 2026 08:39:24 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>11月30日のニュースブリーフィング</title><description>11月30日 ニュースブリーフィング
-
-■ 世界情勢
-1. 【第１４２３回】「自由」を擁護した高市外交（公益財団法人 国家基本問題研究所）
-   https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5Z0UtMU5mcHY4ODNjdG5aMzhaT3Znbzg3eUo0WDd0cnA5NV9EWUhDREttWDhSSUctMHRFeUFKbm5Da0N4QzdCNG1heE45UQ?oc=5
-2. 堺で古墳サミット、里中満智子さん「わが国の力を巨大古墳で大陸へ誇示。これが外交」（ｄメニューニュース）
-   https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2d6RWRWMHpmSzVfQ21DZklfUHdSY2NxcW5nT3dWVmIwQkFfei0wV0tOZGlieFMxNl9kMkkzY0NsMEtLUE5xTXJPNHlaMFAwbXRkUFhBZUhJdmpudHZYc3M0N25tc1dhVTd3a3hQWTFvb1Y1V0NhSk8yRlBBMXdKdVFLOHM3aE5oMGh5dmRaRGVFTnY5R25kZHdST2ZHQm500gGmAUFVX3lxTE1VY0dEdmoyVG9nZ090MUotbjhzQXc5ZUNlektMdXpuZ3pjT2RPMVpnRW1KOXFpSlJYby1YTmcxeGlpU1Nqdkl0WHI5UjBiWXFIdEJyNExhaklwcmdEejQ4SEdFUG9XOW5xbDhOOWM1SHI5M1VHeUpzeVBlUXpBeVlPQmtjdnBmMksyeE9EMnQtU1FucjVKZUxCem9BNXlTYmYwcTdUcnc?oc=5
-3. 駐リトアニア台湾代表処の名称 外交部：二国間関係に有益、変更の計画なし（Rti 中央廣播電臺）
-   https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DblVjUWI2YlpCeUxnMXAtWWRBYS0zd3Y3bUJaeHVpMnJwV3BseHJxVVQ3M1NHVHBXOTlaSTdtT21iUnk0dTN5TF8zejZVMkVVeFBURHotSUxkQ01M?oc=5
-
-■ 学校教育
-1. VIVANT女優「頭がおかしくなりそうなこの現状」関文科相続投の高市政権「恐怖でしかない」（Infoseek）
-   https://news.google.com/rss/articles/CBMieEFVX3lxTE1OYXFLVGFQMW45al9palo5dElVSmVVcXVhTmFndHZTMk5JbFVRdWI2Q0F3eUFlR2J3VnVaU0pIS0h4ZlA0eGhfSG81S3oycDFxUG84a3ZfUmY1ZWR6RVIwdHcyWThUR01SMUZHdDl6djNwZFM3Mk9PWdIBeEFVX3lxTE1OYXFLVGFQMW45al9palo5dElVSmVVcXVhTmFndHZTMk5JbFVRdWI2Q0F3eUFlR2J3VnVaU0pIS0h4ZlA0eGhfSG81S3oycDFxUG84a3ZfUmY1ZWR6RVIwdHcyWThUR01SMUZHdDl6djNwZFM3Mk9PWQ?oc=5
-2. 文部科学省に不正アクセス １６万件漏えいの可能性（山陽新聞）
-   https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TS0FOMGluc1M0d1pMLXF6UGNiemZRR2stRThEY0l4bFlqbGU5YndjeW9sUjA2WVROTW5HZmlEb1NySC1OWFlzOUZtaDlWcEpGaHc?oc=5
-3. 次期教職課程、共創を ２０大学、福井大でキックオフ会議 制度改革へ知見共有 「強み専門性」方針など議論（福井新聞社）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqeW1mX0xfbG45Ujk3UTB1OGotczZJSVFXYTF2U08wenpjNG16RFc0Y1BLN3hQZmdNNXQycEt6eFNWX3pkWVFHbU1tR2V3cERONXE4WmxuRmxBdV80cHc?oc=5
-
-■ 倉庫・工場・物流
-1. Neolix、日本法人を設立し、Smart Logistics Expoに初出展、現地サービス体制の強化へ（Infoseek）
-   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tUUlFRjJ5LXVwZXpfdi16NUl2WUx3UUZpUnJLYW9yVXNDYWdhUkk3V3J5MzVVMmxkSXptdWJBT2o1TmZRN24xcWlEem85dk81Nm1sMkRTQUJQazREWEhWZ2FlTGVwWVU?oc=5
-2. 太陽パーツ株式会社の「RECOG」導入インタビューを公開。本社と全国の営業所・工場をつなぐ称賛文化づくり（ニコニコニュース）
-   https://news.google.com/rss/articles/CBMie0FVX3lxTE9UQmpYVHB3TWNjbXNFaGM3cUI5YUl5cmI2a0liVWVBR3pIZ0JfYTd3R3dtb2dYNks0MkJIMDNlbmpHelRienZ5OTF0a21ZYi1tU3NfQ1E1OElfcmpHZS13aldBYXQ2bkpkUDlJc2p4SDVnOUNGbjJvTUU0QQ?oc=5
-3. 株式会社マルマサフード、川越市場内に「川越プロセスセンター」を12月稼働開始～製造・商流・物流の一体化でカット・ホール（ニコニコニュース）
-   https://news.google.com/rss/articles/CBMie0FVX3lxTE54Q0tiV295OExUcWtGRndITDhzZ2lhZUZFSk9YTjRtT252ZDh4Q2hZeHBraWF4ZUhnS21EU1U0ZjYyX2RjYUE2NG40YVRoX2hkVzBrVHlXU1R0dU5mbU9DZnRlZlFkQnFUWGV5N1F2NUdvQUpVMXJUU3Vhaw?oc=5
-
-■ 日本の社会
-1. 強制労働訴訟、和解後の「それから」を本に 被害者、遺族を訪ね歩く（朝日新聞）
-   https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQX19nWlN0OXJMLTh0dGVxN1FLcDBBUnNwcFd5dS1tNTNQUG9icWNoUXBZUmJyYnZCNnVEUGl3NlQ1bUcwMHdxMFBHRmc5ZDdXdkdDaEdwdGN4bmdrajU3NDh2Vm9aZ2c?oc=5
-2. 日本の交通ルール知って交通トラブル防止へ 外国人観光客に呼びかけ（KFB福島放送）
-   https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lUjk3dUdnal9KQmtlcFhHSy1PYUFzTmMtM1gwakF4WnZGSnhueTJxMFR2QWM5Mm5peGw2emVWbVZxelRNb1JzYklaZTQxQ0V4Wi12Ti1n?oc=5
-3. SNSデマや暴行事件も…在日クルド人の苦況を報告 安田浩一さんらが千代田で来月13日、講演会（東京新聞）
-   https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaOHVDYkl5Uzl2djduU3M2a0MwWFRvMno2cDhRa0ZCQ2F0c3pONzFZcmFhM0RVYzFjV3ZQMHJrdkxnM0huRXBUamFCUERfRU9vbHc0?oc=5
-
-■ 政治
-1. 西脇ひろき 【福岡市長選挙 立候補者】 福岡市長選挙の9つの疑問！ 西脇ひろきが選挙無効を求める理由（選挙ドットコム）
-   https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wMV9EQ0NtVnFJZzdzRTRHcllmMjhyQUI4MEJucTZ2anBzZnI2QlAtdnViSTE0OXlzQ0ZRQjRyNkVHMVJhdGRzUl90dWtvZ04xU2xjb3pGYy0tbzdoTVBF?oc=5
-2. 画像・写真：スペイン総選挙、右派が過半数制す：時事ドットコム（時事ドットコム）
-   https://news.google.com/rss/articles/CBMiZEFVX3lxTE90aU1CV3VKVTJ5NmtOc0FzSk9lY2hpd2pwV3pjbkREZGd2VlJGckVVS0h0SkR0RG81LUZMN1ZLdGpjNlJWcnNqd3FieGRDYkFlcE5TSUpPeUwzal80NHVrOHpVMEE?oc=5
-3. ◎スペイン総選挙、右派が過半数制す（時事通信ニュース）
-   https://news.google.com/rss/articles/CBMiVEFVX3lxTE5manpvcGFib0h0WVY4Q3pfMThqS3lZOHlKXzdXRjR2eEtkQ0FhOWdtT1Znb3VCanlSU1AxRDFfbmx2MWpTcE1oN3hqNThpOVBhRmZOTQ?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-30.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-11-30.mp3" length="1343808" type="audio/mpeg"/><pubDate>Mon, 30 Nov 2026 10:29:07 +0900</pubDate></item><item><title>12月1日のニュースブリーフィング</title><description>12月1日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Tue, 15 Dec 2026 14:45:56 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>12月1日のニュースブリーフィング</title><description>12月1日 ニュースブリーフィング
 
 ■ 世界情勢
 1. NVIDIA、国家安全保障と輸出管理のコンプライアンス プログラムの拡充を発表（NVIDIA | Japan Blog）
@@ -625,4 +584,53 @@
    https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hYU1qdlN5YWthbTBRT2xrb00tXzlya2ZCRFV4RFRnaHBBZDAxWjYxQWNkaElKMjRqNkxUSXF5VEhXeTFLbFNIaWhmdVNvX1JsQTJqR2xsMjZFWXpCUENv?oc=5
 3. 茨城県議選 つくば市選挙区 参政党・堀幸太さんが初当選 | 政・経（LuckyFM茨城放送）
    https://news.google.com/rss/articles/CBMiVkFVX3lxTE16SDZzWU1WVFdXcndGdERTUVFUc0U0ZXRoZmNpX01IYXlZS1Y3b1BaRVRVNlNKYkdEMzVFRDFOaEstRnhnd0V2andxXzFEcVA1Wmk3OHZB?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-14.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-14.mp3" length="1710288" type="audio/mpeg"/><pubDate>Mon, 14 Dec 2026 17:38:35 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-14.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-14.mp3" length="1710288" type="audio/mpeg"/><pubDate>Mon, 14 Dec 2026 17:38:35 +0900</pubDate></item><item><title>12月15日のニュースブリーフィング</title><description>12月15日 ニュースブリーフィング
+
+■ 世界情勢
+1. カナダ首相、米自動車産業優先の「不適切な合意」締結せず（Reuters）
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxPYVVyVC04Y01sS213Q2poMnEzNjNXcWI5LUc0S1NHY0g2cWVqQjdLWllJNElqNzkwaU9tM1dvbmR2dF83WVFQeWJmMFlibzVWQ1BZZ0NWWldIN3hLSDV3anhIN0NjcXlDNTdYOGQtOEdFc19jZjc4TUV6NlI4eC05RWFXeFBrSnc?oc=5
+2. スマホ位置情報の流出と安全保障 ～“筒抜け”の国家中枢と私たちのプライバシー（TBSラジオ）
+   https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zbTlTQnlIbnhTWDdmdEFZT3hwX1NFVnBHalY4TFlkdzJHbTQ0amY3VV9jQ3h5Nl9leU1SQ0hlTWlYS29IazZKcXdVbXBjYWdKa2c?oc=5
+3. トランプ色全開のG20開幕 高市外交の成果は?｜ワールドビジネスサテライト（WBS）（テレ東BIZ）
+   https://news.google.com/rss/articles/CBMiXEFVX3lxTE56YlQ5Qk81aEZKYVlTM2lmc3JjZklLZTNNYTE1bGpSSlJKV01vRDhFcHBNVnl5NENRUXh0RzAydURJUWtQWWdrQWdvWUZ1SjJhdFBKUXpDVlJyX0tD?oc=5
+
+■ 学校教育
+1. 高校教育改革モデル「YFL校」に4高校指定 理数系人材育成に向けた高度な探究学習の実施など 山口（ｔｙｓテレビ山口）（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTFBVTElETHlvTTFGcUVQT2tad1lWYVRsRDhibGJRNXNXNXRQWmNMaGFpRHU0eFRKSnl0RnJ0RmN5R0p3d3hkTXlzb2REMDFaU0JMaW8xazU0RE1GaUNWMXlEWDNxWVdrMk5zbnZhMTNnNjFQMFZlenozdDV1VFF5Mmc?oc=5
+2. 高校教育改革モデル「YFL校」に4高校指定 理数系人材育成に向けた高度な探究学習の実施など 山口 (ｔｙｓテレビ山口)（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0dFQ3g5dDVzYzJYZmpFWk1PSmFsdi0tZmpwV25NZktzZVdQakdoeUZSd3ZkMXd5bTQ5Vy16SzN6SEpCTWp5ZnBqUVlSVUY5NkpGbjBIUVpJci1OWWFxSk1vU2FfMGlsSXYxRU9OazIwMnRDSmtCRjYwaFZmRVFLdGdiaGZ1QzZtZjkxZm5B?oc=5
+3. 高校教育改革モデル「ＹＦＬ校」に４高校指定 理数系人材育成に向けた高度な探究学習の実施など 山口（TBS NEWS DIG）
+   https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EWDJUUWhScTVYdk94ejNtR1U5S0wyWDFZM2NNV3RGOXFuRVF2dXNxZEI3dVV0T2JMSktqUFBZdlNNZ1BnXzhzZEpBMGRvbzNZcVVwXzJrYw?oc=5
+
+■ 倉庫・工場・物流
+1. 東京ＧＯＯＤ！TREASUREMAP町工場が挑む水素モビリティ！電気の地産地消・江戸川（www.tv-tokyo.co.jp）
+   https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTR5cEZKVHFTUnQxZ1p6dWljUzJxM0owZFVQNkdvV2FZZWNLSzRLMUVZU1B2dXFXRjdaT3BEZENGRElVSE5oTFg0aXV2TE1CZzdzcXJyRnEyVDlVakxtMi1LcWFiWllSbXpXTWtpY1g1M09BSDVReEJaV3VjNlRvQTRuUjVITEEwTHJST3JMNA?oc=5
+2. 【独自】日本製紙、八代工場の配置転換枠に900人分 労組に提示 子会社、協力会社の支援も（熊本日日新聞社）
+   https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PN1ZDTHpJSUtBbVhiZzQxdkxLU0lkNGFZVGRONHZhYjI5NktNbktBV1hndWRYUEFYUGlQYktGTGZmMmFMY2s2Y0Z6QWhqZlE?oc=5
+3. アップル、ヒューストン工場で組み立てた初の米国製Mac miniの出荷を開始（BigGo ファイナンス）
+   https://news.google.com/rss/articles/CBMidEFVX3lxTE94NG5vYmZSUlFRbWdOWk9HNG1xV21VcXl5OTAzU1BWLVVlMlhrLWNNLW9aajFHYl9tRWtBeEpMUHp1bXpwdi1FYzRKUUVTTlVseXl4R1lvVm9oT2JEWG1lWm1GemhyaF9TSmcwck9xQTNCR3Vy?oc=5
+
+■ WMS・WES・WCS・RFID
+1. 倉庫管理システム（WCS）：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）（アットプレス）
+   https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxVGpQalRkWWR4U1FidjhtOEVfMVk3S1NyeXI2NlgwME5DX0RKTmw0WWZqMUVrVGQyVjloZ1dEMjRkNEFsMjhocWtNMlowNFE?oc=5
+2. 3PL倉庫管理ソフトウェアマーケットリサーチ：調査方法・市場動向・業界規模--年平均成長率（CAGR）約8.0（ニコニコニュース）
+   https://news.google.com/rss/articles/CBMic0FVX3lxTFB1aERrVHNVOUllNXY1eXZpTkQyWFoydnpwX0gxWEZ4a050YndVWlc4NHplZEx6LUl4SU1HQldZM1dFZnZ2S3pVQTZjM3dYWFpCeHI3OGp5aXVWOW02eXo3LVBtd1ZPSkNXdG54R3lIaTA5VlE?oc=5
+3. SurveyReports.jp、日本のAMR市場の動向と成長要因を分析（とれまがニュース）
+   https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQUDBVMmI0eTBqSHk0Y21YSFpFT2VCSkxUUGNDTHBybVdtVjFfY1RFMjdKc25zWHU0SjJqaXJZOW0taTF5ajJoaXhkaDhwOVlpSUYySndMb1RHV3JTMDJDNkpnaU9KQQ?oc=5
+
+■ 日本の社会
+1. サッカー界を揺るがす世界政治の闇(1)｢バログン事件｣とエヌビディアCEO復帰…トランプ介入が招いた大敗、FIFA会長選の冷酷な現実を覆す｢巨大ブーメラン｣（サッカー批評Web）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOYVExV2p1eHdxeEp1U0o4RFZjS2tzb2RjZG56ajVldWlFbGMtVXpnREtfc0NuLV9pYTJHSlVwdlRkcXVjYmVyVGRGYV84bUhKcnhlMkd5aGtsSkFxb2JF?oc=5
+2. 「日本の街中で中国語を話さないように」と留学生、排外感情の高まり懸念―英メディア（Record China）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iRlcxX09rQVJiUDB5blZSV3J4MHpwUXFrNkxpckdKcTVUMVktVE9RWnA0U3lpUkFFdVFQeFllNldxd082djVWV3AyQ1NvZzdEeE4zaTNpbTVsNVdUa0E?oc=5
+3. 三養社、談合制裁に続き労使対立…労組「経営失敗の責任を労働者に転嫁」（뉴스필드）
+   https://news.google.com/rss/articles/CBMiRkFVX3lxTE5xTTB3V0ljOEJvOVhtYXdJWElHWDk1c0xBT2NrOUpvYUtwOTNUUzB1TDZoWndjMGZVTm5Qa2lnQmkwMmxGWHc?oc=5
+
+■ 政治
+1. “選挙でのSNS投稿”ガイドライン公表 誹謗中傷やAI使用などへの対策 来年3月1日から施行（日テレNEWS NNN）
+   https://news.google.com/rss/articles/CBMifkFVX3lxTE1BVmV4X0JRaVRiRW5zV2FHN2YySGlSai1LRFpUWHBkeDUydlFLd0xxVEJiNWJINkdKYS1Pa000U3ZmNmxNQXpVZTRRSXZPY1VGYmpMalkycEdHLThMaDl5X0ZpR0xHeThqOGVQaXdTZldTYTRxX0l5LW9fUlBPdw?oc=5
+2. 連合神奈川、新人の擁立・推薦が基本 現職・黒岩氏出馬の場合、推薦せず 神奈川県知事選挙（カナロコ）
+   https://news.google.com/rss/articles/CBMifkFVX3lxTFB3ZXVOYzMzQXY3blZfc0gtdUFPZjNHNXpEYVJBMGdTUDVLMkpmb3JSNTJtS08zMzJMTUdHaDZMTzRkRnltOV82dm9nUEZrWjlDNkNrZGh6WHZnSlJfVFh5V1ZGenR1c2YxeWdwYm9ta1d2Y0JXX2RTNXpQamJ0QQ?oc=5
+3. 令和8年度産業標準化事業表彰 内閣総理大臣表彰・経済産業大臣表彰 表彰式を行いました（経済産業省）
+   https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpYy1TN1RZa1c5d1lBa0NHQVVZWmhlN2FveGxudzBTV3UxVFR1UGlqeThCcGRuLWhqSjNrTmxnY0tnTk1nbkhXTG55M3hsU3l2T3pHbkEzVmlYaE0yVDY3RDBuWQ?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-15.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-15.mp3" length="2531520" type="audio/mpeg"/><pubDate>Tue, 15 Dec 2026 23:43:12 +0900</pubDate></item></channel></rss>
