@@ -1,46 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Fri, 18 Dec 2026 22:56:12 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>12月6日のニュースブリーフィング</title><description>12月6日 ニュースブリーフィング
-
-■ 世界情勢
-1. ラブロフ外相は、ロシアの外交戦略を「我々を放っておいて」というメッセージで要約しました。（Laodong.vn）
-   https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjJBSjBmeV9iZkVUYTljQUV4Z1Bsbnd5RXdDa0dqNzVIWEIza2E5RVQ1aHQtRkE0TUp1a3NNZkhGZHRldTBub1BPdDZfSTRiYnAzN2ZBQ2ZSaGlzSlRIVnNkQTlfbmtFdl9FN2RfM3QzOTlnSS1KMGdCLWpGM2pXcjlOZFg1c09tUzNYMWdVMGo2b2JUWDB4cUtiYmhnc2E4bEN1ZG1RZlVCbTk0ckctRmtnWjRBeUFyMnBR?oc=5
-2. インドネシアの外交官らが市役所訪問（株式会社 三陸新報社）
-   https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4SjJUcFE5UC0ydkRpMk9kdndaSkRMVmNYNzBkM3ZCcVgxdkJaTkhFb09UNmRmSEN0XzJlR1ZMZFJNMXl3WlpjengxLXNIakNVSk03WU5ERi0?oc=5
-3. 日本とウガンダ、驚きの“外交交渉”に反響「本当にすごい!」「これ以上ない瞬間」 在ウガンダ日本大使館が紹介（オリコンニュース）
-   https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIWWNRY3VTRlJLWFlyZEJkY0tqdERqbkFZZHpMRWlxa2JROWo0WWQ3V1JnUjFoTXB4NU11ckV0aUFhREIwZEhJRHA2RGc0b0RkVzNLNVJR?oc=5
-
-■ 学校教育
-1. ＜学校教育問題に関し、重大なご報告＞教育問題に対する調査結果 要は、学校は治外法権社会？（選挙ドットコム）
-   https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzYUdzczVnaFRLUEE2S2p1VzF3QnpEclB2WWFzei10a1VsaEhmamVucmxPWEp4SDhHYnRqUG9Nem1UWG54NEdMdTBucVJxb1QtX2pTWTFDcFk4MUx5bFJV?oc=5
-2. 脳科学者・茂木健一郎が指摘する日本のネットに蔓延る論破文化の正体と学校教育の欠陥（ライブドアニュース）
-   https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xZTZOWFVMLUdjU1dfTDVWc3RBWnVHNWp2UGxpVm54SmdfM21iLTJnNUpBcDV0WXIwVlZhcTVORk8xaGhyM3Vzell3UHJhbXE0UllrVGlNNzhzaFpvdnVF?oc=5
-3. 東京学芸大学と朝日新聞社・朝日学生新聞社が包括的事業連携協定を締結（Excite エキサイト）
-   https://news.google.com/rss/articles/CBMidEFVX3lxTFAxM0lzcEpMSDFSRFM3c0JtSzZVLUNHZUpxRHhZN3AtcTg3WDBPY205MklieDdQZVcyOWtjM1AtZ1YxUkNpTmo5ZU5lbnZjY3Q5cmxhNTFKajktRVZQUWI4VUkteEtidFFOLUtxb1ZvUk1ZMlBM?oc=5
-
-■ 倉庫・工場・物流
-1. ＜百花繚乱の肥前＞伊万里市・大川内山の虎仙窯3代目 川副隆彦さん、休止中の工場を引き継ぎ生地生産の拠点に再生へ（佐賀新聞）
-   https://news.google.com/rss/articles/CBMiVkFVX3lxTE52eERoYzFTYXN5eVg0aFZwaWk5NFlvNXlpTnJDaFkyaU55aURodURJbld4QXNKN2Y3a1phSzdOcjIyR0toRmtrd1ZrOGhnMDVkeHdWbkVn?oc=5
-2. AWS re:Invent 2026開幕…チャットボットを超え、工場・配送・中継へと進撃するフィジカルAI（BigGo ファイナンス）
-   https://news.google.com/rss/articles/CBMidEFVX3lxTE1iUGlRSHJZUnVpLW50MHl0LWlfTU5LWnl0eTZNNmRHOXRLazVxWWlxYUNvVC0xVXNTVF9IM29NMjdTY0NZaEZkTm90UjhiNjhCemlPaS1HQTd5VUl2ZUo4WWphaDJ6VElDMHpGVFlpRWptMzZa?oc=5
-3. Amazonの物流センターを訪ねて…ロボット5,000台・AIが梱包まで、在庫は50%増加（BigGo ファイナンス）
-   https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSWZEZGhxaVhNN2FzbkpNaS13X1hoNmJIX1YwVlNJWFY3OHR5QmdCT2RsdEFiRVU3QXZYbHVNV0ZUX1lGdlVwN25NbWwycG9SNWQ3MEZ5V3J0ZWZ0Y1ZZYmxWbTJzQy1tWmtQYU03eHBOMkVF?oc=5
-
-■ 日本の社会
-1. 大谷翔平の口座から送金を受けた賭博サイト管理人「年俸からすれば大した額ではない」 水原一平事件を追った水谷竹秀が聞いた衝撃の証言（双葉社 THE CHANGE）
-   https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZYVJiZ1V3Q1RFa2xZVklhNlNGZU1LSFpuV1paXzdJZGtSeGFzVE90ZjZqMFVPc1BCQjFieUdUU1FPcGlJS3p5QmFpdFFWd0VuQkhRcnN1VQ?oc=5
-2. 《銀座スプレー噴射》30人負傷も逮捕の中国人男性がまさかの“不起訴”、「国外退去」識者たちが求める真っ当理由（au Webポータル）
-   https://news.google.com/rss/articles/CBMibkFVX3lxTE0tUnNISmE5Y3RBVWI0R3VBcHgtcjhVa0hvbGJ4blBETmc5Y2VDWWFua3k3ZDdDdU85ckZrSFhLb25TckRGMV9la0JjdndhOE1fWDVXdFRYZkNzN3gyVzg1VngteUExTGtPMUNFS3ln?oc=5
-3. じつは「生麦事件」がきっかけだった…日本初の本格的な洋式競馬場「根岸競馬場」が横浜の高台につくられた「意外な理由」（ライブドアニュース）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTE02amRERjdnTEE5aC1wR0N0ZGxkN3FlbVU0S0pOMkxhd0k4djcxQXRYRDkwWmJQZk1NSmloN1NvRWlJS1l0bjdLYlhOb01QdDBaUV9CSVozbkc2ZEVsaVE?oc=5
-
-■ 政治
-1. 🛡️重点政策シリーズ第7回｜災害対策災害の少ない、災害に強い直方市へ！4年ごとに発行している重...（選挙ドットコム）
-   https://news.google.com/rss/articles/CBMiX0FVX3lxTE83WjdzWjJKcFFleVhvcmwwOHhWNS1GY09UcXlBak5tWUl1TVZ6cnZfMXY2b0Z3QWQ1d1NZeTh1VXlEUmZCV01qUE1YbHRPZWY3TXRaRW1vbXJxT09Pd2JJ?oc=5
-2. CES 2027の政策ステージ、焦点はAIルールをめぐる国際競争（K-EnterTech Hub）
-   https://news.google.com/rss/articles/CBMiakFVX3lxTE5FS19OVDRkX0c0angxdUstbk43WUJpMzFGWkU2aEdPQVh6OHJvbm9PRmFVMi11OVFDUnV2UHFlUll1SUl2b2hXemlFeDd3T2pxTHlBU0Z4Um50Rm1kbkNKbDV0TEpiZzlOTEE?oc=5
-3. 【いざ出陣！】三島市長選挙 告示日・12月6日のスケジュール（選挙ドットコム）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tcThhU2pWWlRZakF3Y2NxVzNDSVVETi1aa2x6Zl9iOW9rcGtORkV6aGhnQXE5aXhyQlRpOXI5XzJrQWNyX1l3UXFOeTU3TnZGSUh4VUMzOU1Remo3N3c?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-06.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-06.mp3" length="1973520" type="audio/mpeg"/><pubDate>Sun, 06 Dec 2026 10:03:10 +0900</pubDate></item><item><title>12月7日のニュースブリーフィング</title><description>12月7日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 19 Dec 2026 22:24:04 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>12月7日のニュースブリーフィング</title><description>12月7日 ニュースブリーフィング
 
 ■ 世界情勢
 1. 藤井外務大臣政務官の日・イタリア外交関係樹立160周年クロージング・イベントへの出席｜外務省（Ministry of Foreign Affairs of Japan）
@@ -639,4 +598,45 @@
    https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ieHVnN2RhR1ZGbVNPWGp4RkUzd2F6SlZ2Y2pmckY3bkkzYUhaZEMtcks4TFRGSkRLREZSVV9hX3JZdUF3N3JzM3Etbk9ISUZ1UE5ZWQ?oc=5
 3. 公明は「太陽の党」 “声なき声”から政策実現（選挙ドットコム）
    https://news.google.com/rss/articles/CBMiX0FVX3lxTE40SDlDZDFHQlBBSTYxWFhoSmNydWRJR2xhQmRITEo2eHFwS2hXeTk2UkVIZDFQWll6TWNubmpaRHJ0ZEJhVjRJVWFHQklwalBRbV9OUkxzM3NpeTUzQW40?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-19.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-19.mp3" length="1789056" type="audio/mpeg"/><pubDate>Sat, 19 Dec 2026 07:55:08 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-19.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-19.mp3" length="1789056" type="audio/mpeg"/><pubDate>Sat, 19 Dec 2026 07:55:08 +0900</pubDate></item><item><title>12月20日のニュースブリーフィング</title><description>12月20日 ニュースブリーフィング
+
+■ 世界情勢
+1. 比警官2人含む7人に禁錮15年 船の故障で漂着か、マレーシアで実刑判決 外交問題に発展も（ニコニコニュース）
+   https://news.google.com/rss/articles/CBMidkFVX3lxTE5WT2FuV2twSFZ4RXh6VkNPVGtmNW5iQlc4VXlFX1lCVDB5SHVDOWRTcnlYbFlGXzNfN1N6Mm1VUWgxdXpqZGd4Wmg0TXBhSWVabHVuYTA2RE5kNWk4eWZYWXJpaVdDVVF6MG1kSVJEODFJcWZmOHc?oc=5
+2. 新たな安保3文書、徹底的な検証と議論を【26年12月20日 『逢坂誠二の徒然日記』8739回】（Howl.link）
+   https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFVHpxWG5yNksyQ012RHgzRFFPTm1ISlZXamVLOEs4U09NdVRKa3dXNUhrRVV5ZWZ3dERB?oc=5
+3. ［ワールド・ビュー］米国、危うい資源外交 アジア総局長 水野哲也（読売新聞）
+   https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lSDhjTGl5YmdKR2cydGtsekFKaXZLeDFJMXJ6ZEE3V2RHbDh1aDF3a01telV1MV9KUjJIWEZmTFI3QW9hNENIZV9NeUN5TDIybXQ2a2V6Z1JSQUFjclB3LXNoOA?oc=5
+
+■ 学校教育
+1. 《「デジタル化しないほうがよかったもの」TOP10》3位「書籍」2位「新聞」を抑えた圧倒的1位は“情報漏洩”の不安も（au Webポータル）
+   https://news.google.com/rss/articles/CBMibkFVX3lxTE9IckdoZjlNZnZkNXI3MWRqQ29OQXQ3OGltSXRWc2ZRdk1YWHVyTnVBQ1hrNTZzczV3VmRHNDN4cmo3Q1I3ZHR5MmhKdWxPanlWeWQyeTJNeTFxWlFaMUJVR211Tk1NLWt1MHQyTzln?oc=5
+2. 自分の「大好き」 誰かの幸せに 啓蒙小児童 仕事のやりがい学ぶ 福祉用箸づくりの宮保さん（福井） | 学校・教育（福井新聞社）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YRE5yMUdFT2JPb2RibVZaQU9WTjhTbzlubTNmaEJpZWdKWjNMMHRfY2JoUENLR2NJNGp0X2FudHhpMDhLcS00TEt3TUpPb1RpQjVvT2F3UXp4dV85V2c?oc=5
+3. 科研費を過去最大３８９８億円計上へ最終調整、今年度の１・５倍…来年度当初予算（読売新聞）
+   https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aRV8wbkxKODd0ZVR0Sk93TlF2THpqZGs3UU5hS2dlRThRWFI0Z2RMN0lUX1BLRWM4SDh5NVdrOHFOOXlMUmF4VlhiMk01OFBMR3Y3bWU4Qk13N04yUkctb25xLXg?oc=5
+
+■ 倉庫・工場・物流
+1. セルビアの首都ベオグラード近郊で起きた爆発事故で損壊した工場と被害を受けた建物＝13日（AP＝共同） - 米、ロシア破壊工作と分析 セルビア工場爆発巡り報道（西日本新聞me）
+   https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SMWUxeHppVjZDbXM5eERDRGxQcDB1R3RhSzFCNkJyUmpqdmxWM0JlY2RZWDRydTBhZ083TFplZzJCa3BGU3lPQmMycVR0a1FXQWw0eGpnVQ?oc=5
+2. 【一宮市】物流ドローンの国家資格講習が受けられる！萩原町の「KFJドローンスクール 名古屋会場」をご紹介！（号外NET 一宮市）
+   https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PeW81ZVpPTl9Xd1FBMFRlMVdjeHEwZnJmT0RWd2NnZS0wZGgwcHNEWEsyWnhhNFZFZ2wzSU9Rc3U0SlRDUkRNQWhia2xEeThkZlZfYVhxNjRpMDJj?oc=5
+3. 米、ロシア破壊工作と分析 セルビア工場爆発巡り報道（47NEWS）
+   https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DNmJIOUNNZjZBT0h1aXJBak0taW1oN0xham9QUkdzYjB5cmRsZlpxb05jaFlrLTZNVHBydHQ4U1FyVFEtOVNfMm9FYw?oc=5
+
+■ 日本の社会
+1. 「前回もやっていたのでは」8年前に痴漢冤罪で無罪となった大学教授が再び逮捕…東大院生が突きつける「推定無罪」をめぐる“謎”（au Webポータル）
+   https://news.google.com/rss/articles/CBMibkFVX3lxTE9BUF8tSk84bFJoc0Y5VHVNeEs2aGpuQVZNYXBubTFLNWNsR19MaDJqTUt5QS0ycnFOQ0w0OVFTcEVta2ZaLTRzV3FYOC1nWGN3cnZxUy1xU0Y0OEZHYm5LbWhET0hQQTZtcGhTTjR3?oc=5
+2. 金融機関から相次ぐ個人情報漏洩、もしあなたの資産情報がトクリュウの手に渡ったら…年末年始に見直したい防犯対策(1/5)（JBpress）
+   https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WSnVkNkh6eEVldVN6NU5EdFlDdVY4aVdRUW9Fclk0aGtJeW1FOE1pcEJUaXRTV2VnWmVhWmQ4bXJZRlhKMGpEdDU1SGxVd1lheGhDV2Rn?oc=5
+3. 茨城：【追跡・不法ビジネス】 職場 不法就労農業が７割 労働時間日本人の２倍 ：地域ニュース（読売新聞）
+   https://news.google.com/rss/articles/CBMid0FVX3lxTE83RHFqdjl2dllWT21QbEdoSmF2Rmx2ME43QU03Q1BmM2lJR3F3ekExMjNjYm1sVGdWSzRJelp5TG01enlYNjhPQnRPZWRUTlNMMmMxaFFJNzRmakFEUXJkRlRLNlR6U2tzOHBjc2NpYUJvX0NXdnhj?oc=5
+
+■ 政治
+1. 定数削減、成立へ日程窮屈 国会実質2日、再延長論も（時事通信）（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTE1iYmtnYl9wVzFmaGw2Y2VWZFEtWkZEZ3prZFQ0TktvVDFXMkZWNndQeW1TYWtEVE5kcy1TUUpPYnR6SjNadUt2V2p6UldiSlRqNVdieG9Ma1dyVWRscFB6REtoN1BWaGJTLWNIMFE1WndwVkgwUzJHSFl2NVdZNVU?oc=5
+2. [電子投票] 選挙環境考える契機に (12/20)（47NEWS）
+   https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tQXRaTzZJNGNxem1ZS1BrNmxxRXFKcHR1U190TUdNRGU5X1pWUVk3V3U3eThld3MzWTZfLXhHbkVGdWVUVXBxMlZIbw?oc=5
+3. 奈良県天川村長選挙 来年２月１９日に立候補予定者説明会（奈良新聞）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVSDhYOEhuX0UweEtZTzFKWXdvWm5vMlJuN1JjRl9NRXB3TmFVTko4bDE2X3pvNzc1dXVJbzFpZ211WVNtMmhGLVl6OTZ4dXlEUWhSMGRqREtINEN2ellv?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-20.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-20.mp3" length="1915488" type="audio/mpeg"/><pubDate>Sun, 20 Dec 2026 07:23:20 +0900</pubDate></item></channel></rss>
