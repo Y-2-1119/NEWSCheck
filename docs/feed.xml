@@ -1,38 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Thu, 24 Dec 2026 23:39:51 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>12月12日のニュースブリーフィング</title><description>12月12日 ニュースブリーフィング
-
-■ 世界情勢
-1. 安全保障3文書改定が大詰め 非核三原則・原潜で自民・維新に隔たり（西日本新聞me）
-   https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fYmp4cGloWnJCQUdCNUEwR2ZMcl9mS3FES3lxMTc0S2RFaVBpbnQ2bGdlbTY0cWU2Tl9ieVZia0VyNEQ0R0Z6MmpOaWFXRV9QelFJdTdB?oc=5
-2. 安全保障上重要な土地の取得、事前許可制へ 改正法が成立 許可基準に曖昧さ、地価下落の懸念も（上毛新聞電子版）
-   https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZ0FsazV4R3kzM3R5UmpqMzdEMGFSUElPeVJWd2JEY1VHRjlUbHlMWHFuNVFsM0RxNlhnelk3TXZndDlYMm9aWnUzbEUyd19Tc01MUUE5bHI5dw?oc=5
-3. プーチン氏の外交駆け引き “協調”するトランプ氏にウクライナは不信感も（SmartNews）
-   https://news.google.com/rss/articles/CBMihwRBVV95cUxOX1dVcnlTcEx2WHNFMm9FYW56TXltM1pubVhSTjVWR2paYVFnSzdPaHBSSV9RYzNhX3FxNkNkbjZiYzBWN3BGZlUxX2hCVVkwcTg5THhZMWhmcFNsSndOUWJGSmpvRGp0REhkRUs0ZHQ1eVFxelF2bGEzdm5HVklaejgyYWNnTXQwNTYtRFNRcThKTkNpVHBGdTlTNFZGSWVXNlVacm4wWXZ4dHFpcUVGcV9tWG94RHRkLWZtaEdNZDY2NTBCaldCWndnODBwQkVsLWM2QjBTc1ltaXRfcjdfY1E1Qll0ajE2M29HZ1NEdzJHY1Zid21CeGhlSXhNUk1yWk0taXJpZW9IMkhrUXduTGN4ZS1TbTAxRktma3hrYlFyM0ZBNC15a0JkX1VpS2lWajNfeDhGQ201VG5kMU1NXzBVM1pHeU1Rbk9qTWx4ZW5XRGI5dDVrMGlXb3MxY0pqZWE3aDlDS1dkUkl2UkJkSTl3UVFtdktzbHAzaV85RF85Q1dacjlvR194UFNtN2xLcm1hajA4bjZ5enpWQXU5eWw4NWFCWE9vd1Q1WGk1MzVUVW5jSGIwX0F4cEpSVE9qdllPd2taeTlCd242M0RYcEV0M1QwaUx3MGx2cS1OMXZ0US1GbnN3azFQYUpDNnppS3RZdVZEUlNNeS1lZmJMMmVEaEI4MkU?oc=5
-
-■ 学校教育
-1. かつて廃止が相次いだ大学の夜間学部に注目…学費は「昼」の半額、私立大の入試難化も影響か（au Webポータル）
-   https://news.google.com/rss/articles/CBMibkFVX3lxTE9RYlpyQ2JWMmZhVmpJekRhaGJqd3lxaEpzQmNjemtINGZFdHlvS3gwQ2NrS2FsNkpjR2RCZExIUWxMVFFSeWsxY2hvOGpBYUZUczlJUzJ3NjhKWVJkZDJ6eURsWXR5QTlzZTZoaEdn?oc=5
-2. 82人と3団体4校たたえる 県小・中学生科学アカデミー賞の表彰式 本社 | 学校・教育,催し・文化（福井新聞社）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJRUFKUndyRERSek9wOFlDVHdXbS11S00zX01Yb3FoSzVZS21LMUFDdTVROWVvRm5wNGlIUFNaRlItT082c1BNNy16dVRoVFdDX0UwS3A4T2Q5dUFmVHc?oc=5
-3. 坂口小閉校前に手形アートで虹 児童や保護者ら記念事業の一環 越前市（福井新聞社）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTE82bmJvUHgwVkVxOE1RQWhxZ1R1Y2xaX3RQQXFmRU1rTjRQNmJ2OW1RdFVhRHE0cnVEYzNINTNZOEt3OGlmR0wxc2o1NTgtdFVEWnJCcG5iV0xJN080Q0E?oc=5
-
-■ 倉庫・工場・物流
-1. 爆発物製造工場で大規模爆発 多数のケガ人 セルビア（TVer）
-   https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzOEs0UzRVdTRtcWNYZnNLUzgyT2RVQmVNS3dCd3I5aEw3U1JjTTFQdkx2Y3Z2S1Y4ZHI0cVZQaUFtNWZGbzItRjBaaw?oc=5
-2. セルビアの工場で爆発 600人負傷（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kejZpQ1Q5M3BPYXpnbFhpS3VyaUxZWEwyel9GdlVCdEdUbkY3NFVXV3k5d1YxUWZIUkF6LUN2akhMaW5veDhWN1ZFUnZEd1FG?oc=5
-3. 工場爆発で負傷者６百人超（愛媛新聞）
-   https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvQUs0WDczdFdjNS1rYjZZcURMbGE2Qy1LZ0plckYtSThoTmRfaTN0Vno1TFMwaTVGeEp6V01Ba0cyYlU5al9xbHBlYXI2a19EX0ljMXZIVTlUWEhvdjdHZGNSQmhndw?oc=5
-
-■ 日本の社会
-1. カントーの労働者が日本で働くための外国語の障壁を取り除く（Laodong.vn）
-   https://news.google.com/rss/articles/CBMiogFBVV95cUxQVUszWkVZb0NVaDAtSWV1VWR2b2thdjh1SGF5eFNScDZ6T25yZmNJblgzNEMxQ3Z1SjFOSVExVjZhQWs4Q0s0UTh5RGVNOUI2bEJybHFnSXh6ZHhuczgwOUYzd1dTWi1QVXFOMkpZOW80UmQycExNUVd1aFpWMEFUYWlMdWZqQ210c21pdkhueXdEb19ERUZqTExoNk9qZmpJanc?oc=5
-2. 自動運転ミャクミャクバス、実証運行開始へ 吉村洋文知事「社会課題を解決する第一歩にしたい」（日刊スポーツ）
-   https://news.google.com/rss/articles/CBMib0FVX3lxTE9oRmk1XzJpS0lrUEVxaXFicTV0VzhTcnNaaW9DODkwd0pnQVhvRkpJQjd2NFVBa3BQWkRhU05sU0pHTjdXY056TmZRelZFYlp6N1Y5UkZ3NGRlVVhoSUdnME5rOWZKVWpNM0Jnb0dUWdIBd0FVX3lxTE04N0drLThDRjYtaHp3ZGpYcTd6QlJVd25pak8wNnBqTGYwcE04WjRDUEtzY2JnVDBYdUhuXzA3eTM3OGxTdmo5ODJQZTRQMk9PVkdqZEI0RE9iSTRpbG9KeE1vbG9fcG95RnY0MkhTdmM4S3k1Wmgw?oc=5
-3. 強盗殺人事件の容疑者、かつて登録者10万人を抱えたユーチューバー？韓国報道番組で知人証言（ｄメニューニュース）
-   https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkgzQ2NuT1RYZkdaQ0pZSWs5ZndCZGhMdTJfSmcta08zMzBWQXpuYkpZOS1PRTcyMWRMbTdneEFuZGxPb25vWUJRZXZrNHY0RW1VWmpUY3ZnN3ZCdFlwZjlLZTNMNFFMNmRLcDJrS1dSckxrMmNKSHZ2X010dWpOS2x5QTBFa09Ka0cyN2YtN1FNYmc5UXBZZ21B0gGaAUFVX3lxTE9GSDNDY25PVFhmR1pDSllJazlmd0JkaEx1Ml9KZy1rTzMzMFZBem5iSlk5LU9FNzIxZExtN2d4QW5kbE9vbm9ZQlFldms0djRFbVVaalRjdmc3dkJ0WXBmOUtlM0w0UUw2ZEtwMmtLV1JyTGsyY0pIdnZfTXR1ak5LbHlBMEVrT0prRzI3Zi03UU1iZzlRcFlnbUE?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-12.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-12.mp3" length="1315008" type="audio/mpeg"/><pubDate>Sat, 12 Dec 2026 19:11:44 +0900</pubDate></item><item><title>12月13日のニュースブリーフィング</title><description>12月13日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Fri, 25 Dec 2026 23:29:34 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>12月13日のニュースブリーフィング</title><description>12月13日 ニュースブリーフィング
 
 ■ 世界情勢
 1. 米政府、先端AIの「ソフトな国有化」を検討 トップ研究者は安全保障審査で足踏み（BigGo ファイナンス）
@@ -637,4 +604,51 @@
    https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DWWdQV0tPN1JnT3RfTXpJMWZqRzEtenhLY0NKQnhpcjBRZ0JoSTR0Rk4xd1ByZDFhdXN4cjF6QUYwTWJ3VHRRQ0g2VnNmaUJ2b0dCUEhHcHpGeTI1M2JIbVFybw?oc=5
 3. 保守分裂の可能性高まる中…来年2月の愛知県知事選挙 自民・西村選対委員長と県連幹部が対応を協議も結論持ち越し（FNNプライムオンライン）
    https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wQXJiSUFOZ2ZaalBBRVZwbVJiR0lJdVIyTGluTlNlcWNneVVzWWpIYko4UzRWRERmcTdtUk5JTWR6UVRMTjVWSGFvZ0lQZw?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-25.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-25.mp3" length="2236752" type="audio/mpeg"/><pubDate>Fri, 25 Dec 2026 08:38:07 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-25.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-25.mp3" length="2236752" type="audio/mpeg"/><pubDate>Fri, 25 Dec 2026 08:38:07 +0900</pubDate></item><item><title>12月26日のニュースブリーフィング</title><description>12月26日 ニュースブリーフィング
+
+■ 世界情勢
+1. 北朝鮮・金正恩総書記の足かせとなる「ハノイのトラウマ」…2027年の米朝対話再開は困難＝韓国国立外交院（Infoseek）
+   https://news.google.com/rss/articles/CBMiZEFVX3lxTE04ekstODBCaEc1Q2E4ZmdaZExxMkV5bG1kUXh0bWpOTnBaS1Vfb19UT1NnbV9iNURNMkZtdUNkSGtibmRKTVl5LTJ0OXZsZkh1cDJhQ0doUUlMZlZiMW5pQlZSXzjSAWpBVV95cUxOQlpSUFVEb05kTWNWWTRWNVA3RjYzNjN2S2M3NGc5VWFVZm1GbTM2TC0waW52TEkyMThCbXNwMGUzZkJvRl93Ymd6WFZ2a2FvV1VzVS1FLVY0SzNjb09nMFNpdTNnemxaRFpn?oc=5
+2. トリニダード・トバゴ、キューバとの外交関係格下げ－米国に同調（Bloomberg.com）
+   https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDY4NzNhZEdXOWZyOWEyNkZ2b1p5MlNFeHRQWG1GbkNDUUlqSGJPdHdlX3JMOUhkSlQ4MGcxaUZLUlhyRXk2cXZhQ3NYa2dIemtKdGcxeUh3VVp6cm9kS3JOV2tTWVFDUHByYlJJX09pd3Nqak1BQXlvUjBDRFZtTFVaVHEyTlR1Tzl2TnFn?oc=5
+3. 北朝鮮の「日本攻撃」言及が急増…今年42回以上の対日非難、中露との連携も（au Webポータル）
+   https://news.google.com/rss/articles/CBMibkFVX3lxTE1DU2VWMkJfQTJ2SVRBWFJSZjhvbmJad1NMeVBXZ3B4T2owVEdVXzk1UV9hdUJJVTNFRWVQdVcxSW9obmF6VWtwQTZIblRHWTJWZ05fRHlHUHhrcWE5Nlhjd3lQMmJDX3ktNHotRWpB?oc=5
+
+■ 学校教育
+1. 学校教育に書道活用、表現力や感性育む 宝塚市が「日本書芸院」と連携協定|阪神（神戸新聞）
+   https://news.google.com/rss/articles/CBMib0FVX3lxTE5fbEdmSTZnS3RwNTNVT21MWEQ2S1RXb0hiNTFvMWx6b3J3OFBTd29TT2dHX3FocHNlSk0tRTI3T1J1S0JpWThfaGxpX19zYWctd2JrNWJZX1hBV09PUWUtTkpsZHVOelpxSzlzOERDWQ?oc=5
+2. ゲームに見つけた民具 歴史の扉 福井県立歴史博物館 今回の寄稿は… 西尾栄之助学芸員 （民俗学）（福井新聞社）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yMmpUazZoS1ZlWDVtVEZtTnBiZml3TXdhNm90NGVaUnpFWlMtc0REcVl2a3ZOODFfYVdVYWNMa1RCcXd1LW5ZQmtMS3lIZGpISDUxa3pDRWV4NHVLQmc?oc=5
+3. 高校生就職内定率鳥取県は７０・５％ １０月末時点、文科省調査（www.nnn.co.jp）
+   https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rRXNJaC00MWJrdXVPNGwxbEVrU3lUMXBnRHNseEFWcHpQRmFLa1B4V0k0WlRfenV1NWhtdlBKLXByRzc2UjNrUk5nNWxibmI1?oc=5
+
+■ 倉庫・工場・物流
+1. 末年始の長期休業、整備工場が今すぐ見直すべき防犯対策！ 直近の窃盗ニュースと最終日チェックリスト（MSRweb）
+   https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLZXJCbW9IdFpmd1VXb1pmMzNyVHBnbHZZVlo4WC1XVFBQNnlNbzV0MXJyNUMxdFNLaU82UTNTLVhsU3d4cUQ4?oc=5
+2. 名村造船所・新ドックの隣、地元「平和公園整備を」 戦時中は軍需工場「川南造船所」 伊万里市（佐賀新聞）
+   https://news.google.com/rss/articles/CBMiVkFVX3lxTE5obF85RFNza3hwVVkxd1l2cTctYmVSMnplR3ZXdWE0ZFh0ZlpENVhIc1dra0Q5WllBZFgtQVdiM1JzeTdoQ0tEWmtSVVBiclZRdzJFcmNR?oc=5
+3. 平和マネキン、フェリー活用で離島物流に対応（LOGISTICS TODAY）
+   https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtU1Nod1d1UGlBaG9CMzVkYmNQUTh5akV3TFhDdnBWaGVVLXlOTVBTZHN3OGVfdndrRG4yZXl4UUVsNjJJMWpNVVpR?oc=5
+
+■ WMS・WES・WCS・RFID
+1. 次世代型倉庫に財政投融資、経済安保強化（LOGISTICS TODAY）
+   https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jWUVVbHBrbE5veHdlS0V2TGRtbkJYX3h5OGpuZkhoXzRVM3R4aENFZHFmM3R6S2U0Z0x5eG5vZmloWWh3OXY3QzlR?oc=5
+2. 「売り上げを伸ばして回収するわけではない」。アスクルが明かす物流拠点「関東DC」投資の本音と物流ビッグデータ×AIを活用した戦略（ネットショップ担当者フォーラム）
+   https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiUW9LYzA3Wkh0SXNVSlRfSmdTTWRTbkw0S1U1Y3NNUlc2VmRvT19fWkpYRlBFclJpcHk5TEpXdktqVk9ldms2S2FEYUVCSVFlMzNEeGdvcUo2OTFO?oc=5
+
+■ 日本の社会
+1. ベルギー発アート・ミステリーが日本初放送！2027年1月に注目したい海外ドラマ5選（screenonline.jp）
+   https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzE1XzZTY1I3TV9ObWJmcUZGci1RblBaZnRnZzkteXdMTzU3UVJ2ZkJsVE9BbUdNWkJDaWRBQkZ1TXEybFFORUNfaktSOWlRRHI3NE5mOGVfTU1ZUDVZeFI2aHlJekhkaXBacTBTOXlrdF9PRnNxZURtS3VwYWRlRXBZc0V6MWV0c2dvaG1uaTY4ZE0?oc=5
+2. 移民と社会：労働力不足、差別…移民政策の厳格化が生むひずみ 日本への教訓（毎日新聞）
+   https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiM0RLOXZxbG1GTGpyNUsxMlBQZmtta3lPRjM4UlFmdHNNYnl5eUVKZDNrYnVGWVdJQjBQNGtvUEZDTzNMOVNHSHNHTk1fa3h4N1N6c2llV3hkZzdob19zSTE5WnlsVnFE?oc=5
+3. 【書方箋 この本、効キマス 濱口 桂一郎選集（2026年下半期）】『平安貴族の仕事と昇進』『戸籍の日本史』『破壊系資本主義――民主主義から脱出するリバタリアンたち』ほか（ｄメニューニュース）
+   https://news.google.com/rss/articles/CBMicEFVX3lxTE9pWlE1OEFHZzFkdmktOXJyYXpvNjVPWTVpUmExejBvYktucEFhSGFoWHlzMUlCLWl0MG1tUXgyaDgyWkNxdnJ3Wndia0R3Y3lsWGVQeF9PQ19wQm1OaHZjcl9wRzNZcDJ5ZHpGRXQ0TlfSAXZBVV95cUxPU0YtdU1NdmhJOWl0SU5oWU9mLVQxQTZvVER2Tk9nM0lLTzVqT2NRVU0tenZQbFN5Rmh6Sko4TWp2U0dBUWFON3NGN05PZ1Nwdk1tVGtUQ3hCa0IwS2RsVGxVNHBsdEJKYjl4M0diZUJZcDRBYnhB?oc=5
+
+■ 政治
+1. 岐阜県議選、作倉さん出馬へ 岐阜市選挙区、参政公認【統一選情報】（岐阜新聞デジタル）
+   https://news.google.com/rss/articles/CBMiVkFVX3lxTE11Tkk5OFZLaVRqRTNYNGF0d1M3ZGpqaXZjRFQ4b1h2VFJHX2hVSnZRVVAtUXNsMElqMnhoTzVtazlJeXZtYkRFcC16THcxWkl6RUJNTEpn?oc=5
+2. 通常国会 1月21日召集で調整（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GLWlkckcyXzhmNEVTZTVNTkREU243QzhCRVptMHl1WWJxZE13V09lQnVhV09CS0RCNW5lWmwzVjJxNzFTZ2dEWW9EZHVjSk1Q?oc=5
+3. 〈ぎろんの森〉選挙終われば奴隷なのか（東京新聞）
+   https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nbVFXZ2ZmR1djUUxYeWNnSTFWcFJVREFxRkt4dTR0MGFIQUk5NG1SR2w5WkJwaHNxVG16Yy03eXdTWGo2d28zZV9HcjRRYnZOa1d3?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-26.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-26.mp3" length="2206656" type="audio/mpeg"/><pubDate>Sat, 26 Dec 2026 08:28:46 +0900</pubDate></item></channel></rss>
