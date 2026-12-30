@@ -1,54 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Tue, 29 Dec 2026 02:32:38 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>12月16日のニュースブリーフィング</title><description>12月16日 ニュースブリーフィング
-
-■ 世界情勢
-1. 【G20閉幕】写真撮影から見える米国と各国の距離感、日本の存在感とは？政治外交記者・鈴木拓也氏が解説（選挙ドットコム）
-   https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQOVRpR05xVFpGVUhtcDhqWk5xZjhQMzFtZmtCUVAyUktHMjVFVVAxQzJ6aE0xM2lucTZBcjdyS1FvY1BjX1JBZTVXbTBfbFBPNXU2S1dJVk12SUtBSzJ6bWlDNA?oc=5
-2. 高市総理 習近平国家主席と“台湾有事”発言後初めての対話 トランプ大統領との会談では安保3文書など説明 一連の外交日程終えあす帰国へ（TBS NEWS DIG）
-   https://news.google.com/rss/articles/CBMiV0FVX3lxTE52bWIyb1B6dDF0ZU1WS3MzZWhVcUNyZU4tTVAwZ0RaVTVKUnNDMURSZFZ3WDQ4Tk5RWWlQVDNKLXhsR2JGMWNBS3F4VElMOWRST0p5Mzg3TQ?oc=5
-3. 【G20閉幕】年末注目の国際舞台で語られたのは？高市外交成果と新年への課題で専門家は？青山和弘氏解説も（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTFBXQTk0MUR5TE4yRVhaR1E2NWVUNjhuU3BkZ1NUdEljSFQ0aWFscUhDclo1MXhSUFlFS0xadEpEUURXOTJEZ2t1VE9ZWFBvYXItb3lGLURmcHE3MlM2TDVwZ3pRSVZ6UW9VekZ5S2lqazhoNG9pNGxYRXlWZWxRY2c?oc=5
-
-■ 学校教育
-1. 仁愛女子短大、越前市へ移転し男女共学に 福井市キャンパスから29年度、幼児教育1学科体制に | 学校・教育（福井新聞社）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZOElYWmxWQUR5NmpDQlBTVkdUODR2UDRwT29yUWxsUC1SNEVCQ19VR2hyTjlVdWEteDhJTThMNWZUb194S2JCWUdQTmtuWjdfZWxUdE1FMC0wOWZ3N2c?oc=5
-2. 金城学院大、共学化を1年前倒し…2028年4月から（リセマム）
-   https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vaGU3MHdPZ0tUUGlkeU5mVXUwU2ljeTl6RGxxWHMxbl9iOVdhWE5ILVhtM3lLZ184c2VjSHRWaUxRMkx1QVRZOEM5ZlhiSElVZG5oYVNldjFrekV4REhMQ2tWR3BTdw?oc=5
-3. 京都芸術大学附属高等学校、AIとの対話で思考を深める「コアAIコース」を2027年4月に開設（ニコニコニュース）
-   https://news.google.com/rss/articles/CBMieEFVX3lxTE04dmNCeGNqU2VpcG5WRnFYcEFPQVRZQmRmd0gtZ0ZVVklWUURoRGVQZ0RoRHpQWVgyT2VkZHpFbm1wUnlMRHVseEVaLUtEZ0NRTkMzbDBHMVVDcG9oMWFTU2swMUIxM2FzalVmQ281NkdnV3lIUEVEWQ?oc=5
-
-■ 倉庫・工場・物流
-1. 日鋼スチール ファイバーレーザー増設 生産性・品質向上 本社工場、幅広い板厚対応（日刊産業新聞）（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTE5hTE9XWlEzczZuZFEtMWIxYlRudXAtV1RJaXBBSURvN1hwcXNSNXkwYVpRTjZ3ZkNMSHFXZ09ESmczNlVLNjJ0UHJJYW9uRVZoU0dSVlE3NW51RDFWZWJ2MWd6c0ZtcUgySkFHV0sxMGFPWHBiRi12MXhqbTVOcnM?oc=5
-2. 大和ハウスなど4社／自動運転トラック、物流施設内の走行と衝突防止を実証（物流ニュースのLNEWS）
-   https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lZE8wQTl2MmRpNHNjQmg5YkNXdTBnSnhFUUR5VDh4WHhycWxXYWgwY0NtZnYtWUVndE51WWFPSEdjVGtrMXZvVlowTVpldE1YbmdacQ?oc=5
-3. くらしラボ、商品発送委託先が使う倉庫管理システムへのサイバー攻撃で16万4,519件の個人情報漏洩の恐れ（合同会社ロケットボーイズ）
-   https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0ExS0VCb0x4a1E3MXA4MEtXd1RfakZQTDQ4YUpVYWlFUkJrY240VzMzQnpabDE3bEUzZ2RMODltVzNlSU9xeEtzb3FIRG5qLWZUb0dTZGoya3hkUWhrbTU0YXdsblBoRk9JSXdTdkRjS0hESWUxcUI4MGR2QzVpd1JGc3M2YjdrSDFrejBlTktxUVhQSEdJUTBIUnc?oc=5
-
-■ WMS・WES・WCS・RFID
-1. オムロン デジタル、物流設備の異常対応をAI支援（LOGISTICS TODAY）
-   https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uWUxRdEZLQ1hNcGNFTDFfRGdRMTZUMzkybmZjbTZSQy1BMngtdkY4UlVrMXBsaUtwVkhrbDRCaHFZNW9OR3hUa0tR?oc=5
-2. オンラインファーム、RFIDで医療機器管理 供給網に拡大へ（Chosunbiz）
-   https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGFMSzRlWFJJWXRialVNcmpGX002ZFR4QUg1SFgtSVYyTTRjRVBIWVMzWm95TUlHSV8yMWtxajZRUkFwNXJyRzZMcWRIQ1FxMC0zYUg0ZW05Um1WUEdmMmdfcUlCeVZXa1NEVFUyNTVxQTF0VlV3bGhYUzJ5Y1RxR9IBlAFBVV95cUxPV2lrQ2JJY0FaX2ZNTVNST1lYbWlPTTIxUEZ4OERVSmw3NnIySDZQQnlteXFIdHZOdElQYXdheVVqcklFZ2EyTURiVzNFZVhoVzlKdE1QeVk3TF9rV3ljOTZYcHpVaUFJNXRDcDlxUXBHZGZpNTdmTElLM2JYTWVNSnNubi1UTkotdEcwalF3RG5fM01v?oc=5
-3. 工場の入出庫管理を効率化できるUHF帯RFIDゲートアンテナ「高い安全性」「工程の見える化」を実現する透明ゲートアンテナが2027年3月に新登場！（PR TIMES）
-   https://news.google.com/rss/articles/CBMiakFVX3lxTE9sWk43VGJmQ1pQUkh2VXBxYkUyUU02ek5NSzFBbFhzQXExb1I3TkplQmRudjFOdDlic3RQc29LY0p3MGc3OVd0NDhMeXhlMlhsWnV3TGpxWU9HRV9lbDZlU043U1IyUXNIU1E?oc=5
-
-■ 日本の社会
-1. Hidroservの労働組合員らが日本式ストライキを開始し、Hidroelectrica本社での抗議活動を警告（Informat.ro）
-   https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlNvSHZjYkk2a1ZhZkpwd2lhd292d1lxMjFwNnlzb014b1pVR3hkbllWbmFYZlM4dGJHVVdoWUtfYWhFbUljclFlREQ0NE9vdUFMQlVIejdpRDBYdkotdlFaVzh4SEpiRURTeDhRMG5BTG5pSVplMzBJTWwtQU80Rkk0eW9FRjA2d3hqeHkyRmk3bHFfYlptUEx1QTFEUDNtaGpyc0hQTTJCTUR4MnFIUF9IZ2NBZw?oc=5
-2. 維新・前原顧問「文民統制が問われる極めて由々しき事態」“私的訓練”参加の陸上自衛官死亡事件受け（TBS NEWS DIG）
-   https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mQkNaT3N4NVZrbkxPU2ZFd1ptTFN4bDdFUWdBdVFQdEhabXgzVTZRM0dQTEdhQThJQ1c4YUstQmNfaGM2QzlQN2YzYjVnajhXeUhTclprdw?oc=5
-3. 中国人観光客の「路上排便」をこぞって報じる韓国メディア、横浜の暴行事件報道で見えた日韓「反中感情」の危うさ(1/3)（JBpress）
-   https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUQVNXRzA3ZHNhXzlqQVlRX3VEOHlwOXo0UEdSWmN0M2I4MDhETjJ5czJVNlU4NnVlblFfR2xPbHpncTg5dlpJak5ucDNQZzlpWFVqTldn?oc=5
-
-■ 政治
-1. 各地方選における公認・推薦内定予定候補者を決定（新・国民民主党）
-   https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xZXNhV2ZpNFRkQk4yTlFmWjFCWHdxS2lST1MxellBX2FWWWlyUjJ5RmhSUGpRd1hpZGRXWGljUWRZU1NwUGk1SDV4ajk0ZnFFckFKT1ZacG9DMEg4?oc=5
-2. インドネシア中央銀行、2カ月連続利上げ 政策金利6.25%に ルピア安阻止へ（BigGo ファイナンス）
-   https://news.google.com/rss/articles/CBMidEFVX3lxTE03V2hHZ2lfRTdVc0liSWtGYV80T3RJYzNoTXpxU3dpWjlNSlB3dDJQbjQxb0ZsYUowWHg0NXM5WDV4MmtYdHBJSUJ0MzRUOEJ6bE5GemkzRjQ2NnEzcGt4UXZZZnJCb3BRczZQcERETjgwaFVJ?oc=5
-3. 第52回衆議院議員総選挙における公認内定予定候補者を発表（新・国民民主党）
-   https://news.google.com/rss/articles/CBMiWEFVX3lxTE4ta0FtRUdQTE84U21yUUw2Z01MQkdTS3NadkM0QnJqUW5faEhkdTdud2lxdTFHZEVoS2gwOHBoLU9KdnRzUENaT2ttZUxfbEw2empBWHppeVE?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-16.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-16.mp3" length="2397168" type="audio/mpeg"/><pubDate>Wed, 16 Dec 2026 17:57:08 +0900</pubDate></item><item><title>12月17日のニュースブリーフィング</title><description>12月17日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Wed, 30 Dec 2026 00:52:02 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>12月17日のニュースブリーフィング</title><description>12月17日 ニュースブリーフィング
 
 ■ 世界情勢
 1. 【長文】【防衛】安全保障３文書策定に関連し、経験から防衛計画策定と予算の確保について。（選挙ドットコム）
@@ -647,4 +598,45 @@
    https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CYTRhRmRMXzZXMHA3WXBZTFRCdlduc0w5LV9QakN5WEJLTVdwTDV6Zm1iSHhkSUxjdWNTeFZCNU5vQ2dySlRjSmk2U2Q4aGF2Q19WWmI0U1lMUjhVWWRNOHcwY3hXWjBS?oc=5
 3. 【岡山・香川2026】戦後最短の総選挙 自民党圧勝も香川は… 知事選では初の電子投票（KSBニュース）
    https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ySWU4dHhPUkMxTGVRRWNlM1pLeG5uZTJXd25GTnJzTG5Hbk9WNVZyTDduSVc5aV81RXZvdU41NEptNzI2bUdTRjBUTlFPTXo3?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-29.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-29.mp3" length="2238048" type="audio/mpeg"/><pubDate>Tue, 29 Dec 2026 11:31:31 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-29.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-29.mp3" length="2238048" type="audio/mpeg"/><pubDate>Tue, 29 Dec 2026 11:31:31 +0900</pubDate></item><item><title>12月30日のニュースブリーフィング</title><description>12月30日 ニュースブリーフィング
+
+■ 世界情勢
+1. アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ（NHKニュース）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aQ0dQNTVMck5uLTR6N2ZDcWV2TmpCWldpZXlpaWVBajNkWXJIUnRURXg1NXptQU5LSDNueXBzZVJvYmpJb1FENExHbURfSkdma2c3YXpQd2tzM21PSzEw?oc=5
+2. トランプ氏のキューバ攻撃を正当化する「ドンロー主義」とは？－モンロー主義復活の狙い（Bloomberg）
+   https://news.google.com/rss/articles/CBMijgFBVV95cUxPV2dXMlh1WUZ5SktRVl9WbFdqS1FBajdib281MUxENlJwQkZnLU9pT2N3QWJCQ2QwanpzTXo1SGdpQnl2Y2docmdQSER5NnFXSVZJWGlmQkhZMGN5dVMtWDFmOWZJc19JWGRMSjlMQXpfY1l2OGxkOE1jQzRaMVdpaVV4bFVKSF96U2ZSS3R3?oc=5
+3. 米、マドゥロ氏と関係のベネズエラ実業家逮捕 資金洗浄容疑（Reuters）
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3FwaTI4RmlYMGluUmxnbVFzQnd2MEtSTkxPN0dnRFE2a3J6dVNaTjNwY2tMVDZ4SzhVX1hRd3pEX2UzT1ZoTzFfNm5MeXNkcGVBY285ZGk2Zmo3Z1lhVFhaSVRZMVhla2dfZF9qNHI1WkZBUWxMTG9IMnNpYlhfSkxwMEJkbGc?oc=5
+
+■ 学校教育
+1. 韓国、教育改革10カ年計画案を公表…小学3年から到達度評価、記述・論述式を拡大（AFPBB News）
+   https://news.google.com/rss/articles/CBMickFVX3lxTE5CRGNlQVYyVWF2bGdRXzYzb25KN3BYODAzaGVLREhuSHdaWDUzeVRNTUNLTlg4YkdQV0pmcHhGM25LRXFlOVpFb2c0dGVqeTQ0ZG8ycmpLWm9NZmNxOUJwbmpZZkFCYWUxVnNJbFpuVWtpd9IBVEFVX3lxTE5JVTcxRkpzckQ3VUZBVEhicWUwYWlUbzVnYmYtZ05YUEQ3YU5mN0c0REVSNzJMLXNxRFlNaUkzbjM4T0ZqZGxCbl9ycEZvY2NJbXNPRQ?oc=5
+2. 韓国、教育改革10カ年計画案を公表…小学3年から到達度評価、記述・論述式を拡大（KOREA WAVE）（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTFBGVWc5UzcxRTBudjNEdWFKQVNYd0V5NTNWWHZHZTlnYVRINFBiM0M2NVZnZlVKYUdJTldNT01IX19zNXVzdW1uaTZTeS05c3lCSV9ZX1lwbWRKLXRlVldNcDMzWkp4alg3SF80WXF3RktfeXBhR1kzbHlwUV91dzg?oc=5
+3. 東京女子大学の教育プログラムが、文部科学省の数理・データサイエンス・AI教育プログラム認定制度「応用基礎レベル」に認定！（北海道新聞デジタル）
+   https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHdCQzBYLXU1ejJpUUtKamlwNWdLSjVSWXhadHE0RVh1d1F1VWhNSnQzcTZFZXJZOEJOakFKY2Y2WDdfRmJyS2FUQWtSTWJCQUdVWGxBOTlLd0lacWZxWkxuemt5c0pqTUZfSmg5enFCMEY1aC1aX1E5c01uM2YwYllfYU91WGRn?oc=5
+
+■ 倉庫・工場・物流
+1. ＮＥＣ－続伸 工場の故障をAIで早期発見 正常時の画像10枚学習させるだけで異常検知＝読売(トレーダーズ・ウェブ)（Yahoo!ファイナンス）
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGJ2X04xeDBtNUl1TzFCVnUxM0Y4NDhaWkJUY1I0b0xveXZ2aWd2TXA3elJPd0VObndxb1JpdlpGblhwaGJiWFVDY296Q2FyWm54eVI3Q1U5SlRCdWdVdkRLcnZya2ZtS25ReWFfd3d4VjJmQWNxYW1vTUV3bGQtUENuY05JbjA?oc=5
+2. 【1月2日開催】松島蒲鉾本舗 多賀城工場で新春恒例の初売！福袋・福箱や4割増し商品券などお得な企画が盛りだくさん（PR TIMES）
+   https://news.google.com/rss/articles/CBMia0FVX3lxTE8ySk12bmhlek5GUTRkRWRTQ3Q1aTRMUTVJRnUxTzFfUHVrTnk1V1NyZWRfVG1CdmFKX1lReDVuc3lMM0JwRGU0TnRpU3Z2NXUwOEhYcUlmN2luYkMzQjJjVDZ3QkRfdTZrVC00?oc=5
+3. 半導体工場の宿泊需要を狙うスーパーホテル 広島は地酒無料…熊本・北海道への出店戦略（産経ニュース）
+   https://news.google.com/rss/articles/CBMidkFVX3lxTE9xSlF0Y3oyTXJqWW9qaEVxLVowLVpoVzJEeGpYYXA2clFZc0tVdU8yU000Vk9yYTlvMGZVZGhGcV9pMGFFYXFZdWNOdGY5Y2hJYXJRU1ZBUWltSWtvblRkdks5YXVDWmh0NVI1eGpQaEFISnlIbWc?oc=5
+
+■ 日本の社会
+1. なぜ日本では遺体の9割が解剖されないのか…地下鉄サリン事件の鑑定にも携わった法医学者が明かす“衝撃の実態”（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTFBKX0Z1dGgwYWZiQlBoRUlPaHdBMWdIV3ZVMDVLUnBFbXp4a0E5MTdwX3pWMks3Mk1URTljNThrejZ5WmhxVzNkYjJhSnYxY2Zsdk5DdGhkVjhFQWxvcmhlbDQ5bDBMak5NbWRvQkFNSGRhMjlNOUlFbnNoNU9xbjQ?oc=5
+2. なぜ日本では遺体の9割が解剖されないのか…地下鉄サリン事件の鑑定にも携わった法医学者が明かす"衝撃の実態"（東洋経済オンライン）
+   https://news.google.com/rss/articles/CBMiUkFVX3lxTE51X1llSzluVmRCV016UkhpQXNBcTJwb01rTVNYdWlVN1NwZGZLR1ZZakpRQnJXMFN6Y1VKb19QNVI1U1RCYnBXQmdGbnQyYUdFQnc?oc=5
+3. 「顔の青あざを少しでも隠してあげたいと化粧してあげた娘は、白無垢をまとった花嫁のようでした」闇サイト殺人事件 被害者遺族が向き合った過酷な現実【静岡での講演から】（TBS NEWS DIG）
+   https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwT1FOTkNmLVRfa2pkanJ5QmF2SnFYTmU4WnZXWlRiR3RjZUZrVlVhRTdQWXFKY3MzY3huWHcxZVZ3SV95T05PTFlyQVBjWFBCRlRPaGhaeE5qQQ?oc=5
+
+■ 政治
+1. 年末恒例年越しそば（選挙ドットコム）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MdEV2clMtbW5mUmN1X2o3OUE4T3JTbHY3aVdxUG5mTW1oUV8xYjM3aXpEVTA5QXRzMk1fcUhIZWcxckJNd3pUaFlpWThvSWpuMlZqUV9HY2xtakJybVhj?oc=5
+2. 元旦に大人食堂があります。（選挙ドットコム）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Rb2dvclpWMnlIN0JIQWs2b3I4RmtXWG44XzJUR2IwMzJBYWx4b01rZHRtNm9NV3Bhd3h3RFF2NTc4WjBOVzJtcFdZdUJ6MThObHFnblU2TkpTRnkxRWc?oc=5
+3. 金正恩氏「トランプ氏に良い感情」 キューバ攻撃批判も＝韓国は「無条件で排斥」（聯合ニュース）
+   https://news.google.com/rss/articles/CBMicEFVX3lxTE5LZmRBdmVFdmVZc3BjOENwc3NWeXIzeXNWN1VVQ25EdzM4ZmNPbEphaFhBc2txMW94VHZUcVFLLUp2bUJiS3VraU11VEl2OGFmRS1wTDVQc3ZZNE92VnptX09oM0l4cmJ4VThHdWtvVHU?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-30.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-30.mp3" length="1870560" type="audio/mpeg"/><pubDate>Wed, 30 Dec 2026 09:51:12 +0900</pubDate></item></channel></rss>
