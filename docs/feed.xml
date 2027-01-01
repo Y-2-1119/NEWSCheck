@@ -1,54 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Thu, 31 Dec 2026 00:33:35 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>12月18日のニュースブリーフィング</title><description>12月18日 ニュースブリーフィング
-
-■ 世界情勢
-1. 【国会中継・ライブ】衆議院・安全保障委員会 小泉防衛大臣を追及 “私的訓練”での死亡事件 陸自OBら5人逮捕めぐり（2026年12月18日午前9時～ LIVE配信）（TBS NEWS DIG）
-   https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUNHF5bzFsUkJQaFhNQ2p3YUkwWXpaSVFNdnRobkdWemtLU1g1U2RQLW9SMWh1UE9vUlFjTWk2S0dqd1F1WHl2ZmdsamJXYXdMSWZIZjFqZw?oc=5
-2. 【くすり未来塾】MCM薬価も原価方式を‐健康安全保障上の観点で（薬事日報）
-   https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yUFFRcjNNam51MlZWY1Rnc3JiTjBPTDZWcnk5UTNTQmRwZVYxOUNjQjEzM0E4c3RFN2Z1MkhZdEg5UnltUGxXcjNLVWZYOUJaOUxj?oc=5
-3. 高市流「地球儀を俯瞰する外交」【上昇気流】（世界日報DIGITAL）
-   https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jdTJQaWpLaTl6eVhzS3AwOFNldE5JQ2Y0aGJoOHlPVnJwbGRQMUtmUkNod1BUQTNnbnFYUUw1Zy1pY3pEb0VjbE5zb0FNSWdVbmFFdTBVdDJIbEVndmY2Ul9B?oc=5
-
-■ 学校教育
-1. Urth、N-E.X.T.ハイスクール構想向けメタバース活用資料を無料公開（教育家庭新聞社）
-   https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KV0dxbE5TLUdGSW5iNWllVHJESC1YajYySmZPZFp3VWx0RFhub0YwMWQzXzlNUXpLOGNYcGNpUHByNW1TcXlRQlU0N2J3WVJEZ19j?oc=5
-2. 摂津市×大阪学院大学、教職員の研修や大学生の参画を通じて教育連携 小学校で連携授業も実施（教育家庭新聞社）
-   https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GWDZRUXdYVnp2T24tMFIxZDB5YzdRdmF0ZWJvalNMOVdqUVEzRVJVcTVxbWNHRkM5d3Q3VnNZLTRiTjZSVEI4NXNGUU9oR0hTbHRj?oc=5
-3. デジタル教科書の選択、88.9％の高校教員が現場判断を希望（こどもとIT）（Yahoo!ニュース）
-   https://news.google.com/rss/articles/CBMif0FVX3lxTFBhYkFLN2pzVE16RVpGVkpUU3VWaDlfRnNTSDRBWHd2Zjk4bUl5dWlXMDNsb2Z1aDM1b3V2VkpYT0gzZ2p0NlVLeDBZamZiWlY0QlVKUXNYQkNjMjF4R3cycUZtZkJ1OHl3d0tUT2ExSUFlMXB6eVBoTjJ1ZU1fcEE?oc=5
-
-■ 倉庫・工場・物流
-1. 〈工場視察〉改めて知る｢ダンロップ｣の今と近未来 ――日本最大級のタイヤ生産拠点､住友ゴム工業白河工場の実態（東洋経済オンライン）
-   https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaeVA2MEkxTXFsWlBQcUNjYXVJeVFfRTNjQ2VmMHN1U3hqbkE0RW1aRzVQZHh0RXBhRVF1NDhFN3dCSWMtLXh2V1g5RTMtdEpYQ0E?oc=5
-2. 物流の最新用語30選、3段階の問題で理解度確認（LOGISTICS TODAY）
-   https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xcFJFMFdQVUpHWEhGaGtyOWdzb0pNMEduc29WbjcxOVZ3cUhuNTRiaHc3T01CT2V0R3QyWHljSTMtYUI4cWpjX0x3?oc=5
-3. Sapeet、国際物流DXのAncorを子会社化（LOGISTICS TODAY）
-   https://news.google.com/rss/articles/CBMiSkFVX3lxTE1qVVZGQjliVnYxMDU1Ty1tQWgyOVViMGZUQzNHSlpueFlLVHpCYzNSOFNzMjQ2dVVHanJVVk9wa0pERHpkVnpzaGRR?oc=5
-
-■ WMS・WES・WCS・RFID
-1. マスプロが倉庫や工場の入出庫管理効率化するUHF帯RFIDゲートで側面透明タイプを投入へ（LOGI-BIZ online）
-   https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEMzd2Vm5qbXN6YkN1X3kyY3FFY24wOUhENE9xR1NMZHlzY3dEdHFjazFXQzJsQXRodm41cTdvdFJsMXFHVThKWjZrMA?oc=5
-2. クラウドWMS「Air Logi（エアロジ）」、サービスサイトをリニューアル。トップページから機能ページまで刷新し、現場のお困りごとから機能を探せるように（PR TIMES）
-   https://news.google.com/rss/articles/CBMiakFVX3lxTE9aNGQyYWo2VEhCY3lpZ3I4MzFCR19rQk4zaXcyd1lGeVJ4dk1UUkdEY1BuWHVwcXQxMGl0aWwtTVUyRVNoRG8xdUQyWmRLbXpROXRtRmJ6ODBaNDVsa080dnQ5b1ZmVF8yaUE?oc=5
-3. RFIDデータコレクター市場規模レポート2026：760百万米ドル到達予測、年平均成長率5.8%で拡大（ドリームニュース）
-   https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nakNNYlBiVTVUdzYtSk1jRlJFdE1JRUlFQzJJZzk1QnE4OW5wQ1V5RlZ2czhwT0NEVHIwOGlYcFV5WFVxZ0NZbHhjMmdqb0dzSjBr?oc=5
-
-■ 日本の社会
-1. 当時16歳の日本人生徒が射殺された事件から34年 米留学中にハロウィンパーティーの会場と間違え住宅に…服部さんの両親が母校･旭丘高校で銃規制について考える（TBS NEWS DIG）
-   https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0N3hZSWFJZU9uMGFoY25ZelZEMU5sY2lNbkxld25IWXJnR3BpSVZLV0F3YWtzclBVaVFYTXJ3SzlWUDloQnEwQnFWMUszaURjcHo5MDRzbTg1WHJw?oc=5
-2. 日本人男性狙った詐欺事件、中国人31人に禁固8～14年判決［社会］（VIETJOベトナムニュース）
-   https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzSkpDbFJvZTh4OGpUeWllREdtWXctSWo2dS1vb19wRGE1WTRla3AxZWxOaTdseEJLcU8xYm1HcXo5Q3IyRFNyM21ocG5HUmE3aDhxMWl3em5vVnNEdjAtaExYTQ?oc=5
-3. 日本商工会議所の小山田労働専門委員長、東京商工会議所の矢口労働委員長が来訪されました。（選挙ドットコム）
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTE92Qm9hR3dFZTU4R0h1VXk4UVJNb3N6TzNZT3VpMGxxWWxfTFVRTEg2TlhJX0ZzRjZ3aXltcjJXRlVRNnVYRUFIS01CR28xQVAtWFVOWTRMdXg5bmJuNHc?oc=5
-
-■ 政治
-1. おはようございます！（選挙ドットコム）
-   https://news.google.com/rss/articles/CBMiX0FVX3lxTE90N0QyVlYzNE9wa0lzMDJRQkw1NnpBSDExdVBGdDhTLXRRaEJVVFVfcGhWVDQ0RzA0VzU0MG4weTVRaTlxUEJIU3M0X3lwZDZ1dHVpUHlmZTVRODlCQ1k4?oc=5
-2. 英首相が任命制の上院（貴族院）廃止方針を発表 次期総選挙から間接公選制の新上院に（産経ニュース）
-   https://news.google.com/rss/articles/CBMijAFBVV95cUxPTHFQeEFVck5ERjB3bk52eVY2QnkwOUhkVmhyVzFXaUZnLVhWXzFka3UzeFVHSEVGRzVQX1BXYWdYTWlxejllazhnaW9Zd2RQWk9fT2FWZUEwRnZ2M3BTQm4xc05UM21sNVRENXJEeXJJbEVoR2NiS0h4T1QtRlJkR2RTVWtTWXFaVVowYg?oc=5
-3. 石岡市｜茨城県議会議員選挙2026 選挙結果(12月13日投票)（NHKニュース）
-   https://news.google.com/rss/articles/CBMidkFVX3lxTE9KY3EyYnBoamFkUl8xcHotalUyTm9scFphNXRSVmo3VG15TDFZY04zYWtLakVobGRwdXYzNmFveTV2Yl9sbnhnRFlwSVBueXNueXNyRlIyVklxODA0ZEE5cGZsTFN5TjdrR09LazZjQWFlNGd3Q0E?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-18.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-18.mp3" length="2381472" type="audio/mpeg"/><pubDate>Fri, 18 Dec 2026 07:55:18 +0900</pubDate></item><item><title>12月19日のニュースブリーフィング</title><description>12月19日 ニュースブリーフィング
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>毎朝ニュースブリーフィング</title><link>https://Y-2-1119.github.io/NEWSCheck</link><description>世界情勢・教育・物流・WMS等・日本社会・政治の朝の要約</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Fri, 01 Jan 2027 00:51:26 +0000</lastBuildDate><itunes:author>Yuji</itunes:author><itunes:category text="News"/><itunes:explicit>no</itunes:explicit><item><title>12月19日のニュースブリーフィング</title><description>12月19日 ニュースブリーフィング
 
 ■ 世界情勢
 1. 安全保障関連3文書 原潜の必要性 検証を 県議会、国に求める意見書可決（東京新聞）
@@ -631,4 +582,51 @@
    https://news.google.com/rss/articles/CBMiYkFVX3lxTE9za3RSMzV4dzEtWnRyRkphY2xyMHdneWlqZE1oUUpYUm1IWWdaUk41bVMtOGNVNEVpVnh1U0RmUG13SGVuSWlwdE52bGdjRTZZMmxSTjMyRll2Q1dVendsOGFB?oc=5
 3. 青山中学校避難所開設訓練✨️（選挙ドットコム）
    https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLVndrLUxIemtBTHI0Wlo3cXhwTGludU1tS0FleVplanZlMENEZ2c4OXRhU2RjMThpX2Y2MWFjcTZ0ZFlzd1g5UDBnZ0lXalhJbGduYjUwcHB6TG4ydW5J?oc=5
-</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-31.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-31.mp3" length="1632096" type="audio/mpeg"/><pubDate>Thu, 31 Dec 2026 09:32:02 +0900</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-31.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2026-12-31.mp3" length="1632096" type="audio/mpeg"/><pubDate>Thu, 31 Dec 2026 09:32:02 +0900</pubDate></item><item><title>1月1日のニュースブリーフィング</title><description>1月1日 ニュースブリーフィング
+
+■ 世界情勢
+1. 仏首相ルコルニュ氏、サイバー攻撃の拡大がフランスの安全保障を脅かすと警告（IDNFinancials）
+   https://news.google.com/rss/articles/CBMipgFBVV95cUxOSW1HcVZ4VXdQeDFjTWMtQ21iaTRIX0NuS3BsRDgwWlNpeDJpTUlsQXB5blFYTVlDU083NzFvTklJMVJZWmVaVC00dDlkcC1IdDVKdEx5X2dtVHhvR1NXTHpwb0pxS3k5US1EcmE4emI3MlFobXVZTDhJT0FudHhuTFUwQS1MMUtJcEM1TzBHWWk4dDBocm1jQUoyWkF1XzhNa3VrSkdB?oc=5
+2. 「敵対的な二国家」と朝鮮半島の安全保障のジレンマ【寄稿】（ハンギョレ新聞）（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTE1YVUtISlg0UThwUmdScm1fSUJZZmZlMEQ1LWxFUE40dldIcEQ1dFpsZ1M5VnVrYWQtVlNYc0hlcG9uVmVjZGxiMzRSVVJYbEhtX2JTT2liUXNjUkpJcTBhWjloZ2s3WXhyRU15Y2VwNkEzNlNGZERiZVVsaS1SZFk?oc=5
+3. イラン攻撃再開めぐりイスラエルが安保閣議 緊張緩和へ外交の動きも（TBS NEWS DIG Powered by JNN）（Yahoo!ニュース）
+   https://news.google.com/rss/articles/CBMif0FVX3lxTE4wSzBBSHBRTTFHTi04SHdSRVdUQ1JaZVYtaFVDNmJLY0pOal90SHV1cjJKai1uQTF3cjdoVmk5c0pWTkMxaGxiSnZJSzduT3o5OU52RjFfRGFCOTlpSTZEakpkS3I4elFRY3c3MG96SzFfSkJ3blhkQVVOMjFKN1E?oc=5
+
+■ 学校教育
+1. 年の瀬の辞任表明、驚きと安堵 文科省、来年の通常国会法案抱え（山陽新聞）
+   https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1blFBdGtsUGdiMU9WaG4tRFh2aDF5LXpDZFF5cVNvU285YWlHR3ZWcHpBd3cxS1lsVnVFQ1hqMnlCc2hEQlJ3UkRHNERQZE5rekE?oc=5
+2. 【岡山大学】2026年度「プロジェクトマネジメント基礎研修」をスタート～文部科学省事業の研修提供機関として人材育成を推進～（山陽新聞）
+   https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tcDdwQ0dSX1FMWUdrck9lbE1jX2ZDcEcxRUZFMW1pcG9oTldYUFc1WUVKZm5kYm9Cdy0ybHFIN3hob3gzVUdYeXI2czVueWtIX0E?oc=5
+3. AI時代の学びを支える教育環境へ～文部科学省初等中等教育参事官 (デジタル学習基盤担当) 浅原 寛子（教育家庭新聞社）
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPUWFUMzVtVjhia1piUzd0UGVESzZrazBNVmNjUmtNR1hDOEhmZnlIdThiVVdPVi1qSGZPanlqcHNlb0V1R19SRFhpN211WG1DMkRxU3liT2VwWkZUeXc?oc=5
+
+■ 倉庫・工場・物流
+1. 自動高層コンテナ保管システムの世界市場（2026年～2032年）、市場規模（パレット保管、ケース保管、その他）・分析レポートを発表（アットプレス）
+   https://news.google.com/rss/articles/CBMiT0FVX3lxTE5haVB0dFVBZWM2MVJjZF9LZGJ2eXRKWnRPYW1uc0FxUEsxckZDWnN0djdqZkxfSlhwWGNha3pFbm9zdzNoZGE0RTN4WFd3TmM?oc=5
+2. 物流連・長澤会長「サイバー対策が最優先課題と痛感」（マテリアルフロー･プラス）
+   https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iSmh1MkJNZU5GVnhtNUJyejlGUVZzWXdtM3dwTm9pMnZkOEJSZ0tNYzhzUFBrU3pRM1Y2UDVka1Z1S2N4QnZ3?oc=5
+3. JSA岩崎会長「物流研究会は各社の成果や知見共有」（マテリアルフロー･プラス）
+   https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tNnVNYmtua29mNzRpSmxQdjlXbU05MVYydmR3SW4wSXhmRy1LX3ZtN3lYNElkdXlmNUI3ZVFSRFZ5T0N3ckxJ?oc=5
+
+■ WMS・WES・WCS・RFID
+1. 敷地面積3.9万㎡…イビデン産業、28年に新物流拠点（ニュースイッチ by 日刊工業新聞社）
+   https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ydDg1RzJnb0ZNVDZYR3N0aThidnNTdm5YeVk4SXhDNjVnX190Qi05bkpQZ1NVMEt0RkJSTWx6VTV3dw?oc=5
+2. ヘビーデューティー双方向シャトルの世界市場（2026年～2032年）、市場規模（積載容量：1.5t以下、積載容量：1.5t超）・分析レポートを発表（アットプレス）
+   https://news.google.com/rss/articles/CBMiT0FVX3lxTFByYW9DOUZQaXF4U3ZqWkV4cVRPWW53alhNdXMzRlJyOXJ5WmRsQ0preUJQZm1KbEF2aHFKZEZOZ05VQnYyXzJ6NG16OWdJQzQ?oc=5
+
+■ 日本の社会
+1. コロンビアの11月失業率、8.2%に上昇 農業部門で就業者が大きく減少（www.razonysaber.com）
+   https://news.google.com/rss/articles/CBMikwFBVV95cUxNeTNqOUNhTHlNaEVGTURuTGhWWHlJanUyZF9pS3RPaVQwOFlMZkFzd245QXltUHFrRnl6a1BxSk9vOFlyb1B5X3hmYUY4bFpNbnA1NElvTG1UZkt1UDJlZmpocmlPS0VQWU5XeTE1c3JWTVJWTUFPRnF1MjByWmdpZ1dvWTVET3ZoQ05yNVNjc1FXaVk?oc=5
+2. W杯優勝の表彰式が一転、性的暴行事件に……無断キスを「愛情の表れ」と主張した元スペイン協会会長、3年後に有罪確定（au Webポータル）
+   https://news.google.com/rss/articles/CBMibkFVX3lxTE50SVdOck51NkRZZndXTTFHQXdiaERoczZoX1JMdWdqMVM1WUl5MzZySUEtWEFrSF8wY2VMX1piMU9NS2FVOUp6cjF4UDJXSDU0Z3VjOHh1cmFjbEZzUFBWN19nNVhzOEhMdlp1WGFR?oc=5
+3. 【書方箋 この本、効キマス 諏訪康雄・能町みね子・塚越健司・斜線堂有紀 選集（2026年７〜９月）】『日本軍兵士／ 続・日本軍兵士』『渇愛』ほか（ｄメニューニュース）
+   https://news.google.com/rss/articles/CBMicEFVX3lxTE4tRloxSFFhbDJ1VUlaQUxnYjBtUV9vVndzMFE5S2xkeUt4NFY2RTQ1RjhNdFhRLXBmNFl1amJEaVlkTS0tam1faklJVXBIZ1N0TEMySWZEbjNUN1B3c0JQUFpMaXIwQ3FZR00xWjNiZWHSAXZBVV95cUxPV1dTWDl6cC04YUY0YTdVNGxtQWRHSXZ0ZkRscFBHSW0yUWx6OTdSS1lFd2xNTU4yZ0wyZzhIUkM3NzdzUVlZN0phNWN1V1k2T2NjaDdVbzZqREhWemNtZlNLNEpOUUhYcWpLbmNUTmE5NHVwQXdR?oc=5
+
+■ 政治
+1. ことしの選挙 一連の問題で批判集まる福岡県議選も（NHKニュース）
+   https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zd3A2WUxMV2p3LTNLMG5jXzYxcDVOaTQtQUYwM2paQ3B5WElyZHVPYTRWTFdNS083R0tXZVJBMkRhWXJ6eHFmQ0RCQV9fTUhvTEllOUN2Yi1MNUo0NVgw?oc=5
+2. 県議選能代山本選挙区、現元新5人が名乗り 3議席争い激戦の様相（北羽新報社）
+   https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hWmJkc0VSaUZGelZxOEpIRUtkenRhNDBIWFA3OGRBNnJfclVuZVJVN1pYN0phRlUybkdydFk3aUxnQXB6Si1V?oc=5
+3. 令和8年の国会質疑から【第4回】（日本教育新聞電子版 NIKKYOWEB）
+   https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nZzBFZ29IMlNIWTBvbUJDZHFNMzRFem1MOE5oMHRIZnB4YVBER09OR05MS3BlZFdxT2dkVGRLNDRESzBFZ3JfLURFblRDcjFzR05pVUU3QWU3dVdRd1UyMmVpRmM5dw?oc=5
+</description><guid isPermaLink="false">https://Y-2-1119.github.io/NEWSCheck/audio/2027-01-01.mp3</guid><enclosure url="https://Y-2-1119.github.io/NEWSCheck/audio/2027-01-01.mp3" length="2079792" type="audio/mpeg"/><pubDate>Fri, 01 Jan 2027 09:49:37 +0900</pubDate></item></channel></rss>
